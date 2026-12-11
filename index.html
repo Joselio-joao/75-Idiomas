@@ -2,61 +2,130 @@
 <html lang="pt">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#173f35">
-  <meta name="description" content="75 Idiomas — uma plataforma para aproximar o português, inglês e francês das línguas nacionais.">
-  <title>75 Idiomas — Traduzir aproxima</title>
+  <meta name="description" content="75 Idiomas — preservar, aprender e aproximar as línguas de Angola.">
+  <title>75 Idiomas — Línguas de Angola</title>
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/app.js" defer></script>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="75 Idiomas início"><span class="brand-mark">75</span><span>IDIOMAS</span></a>
-    <nav aria-label="Navegação principal"><a class="active" href="#tradutor">Tradutor</a><a href="#idiomas">Idiomas</a><a href="#contribuir">Contribuir</a></nav>
-    <span class="status">Projeto aberto</span>
-  </header>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#inicio" data-nav="inicio" aria-label="75 Idiomas — Início">
+        <span class="brand-mark">75</span>
+        <span class="brand-name">75 <b>IDIOMAS</b><small>ANGOLA · LÍNGUA · CULTURA</small></span>
+      </a>
+      <div class="topbar-meta"><span class="project-status"><i></i> Projeto em desenvolvimento</span><span class="independence-year">Desde 1975</span></div>
+    </header>
 
-  <main>
-    <section class="intro">
-      <p class="eyebrow">LINGUAGEM • CULTURA • CONEXÃO</p>
-      <h1>As palavras aproximam<br><span>as pessoas.</span></h1>
-      <p class="intro-copy">Uma plataforma em construção para ligar português, inglês e francês às línguas nacionais de Angola — com uma base de dados feita com cuidado e participação.</p>
-    </section>
+    <div class="workspace">
+      <aside class="sidebar" aria-label="Navegação principal">
+        <p class="nav-caption">ESPAÇO DE TRABALHO</p>
+        <button class="side-link active" type="button" data-nav="inicio"><span>⌂</span>Início</button>
+        <button class="side-link" type="button" data-nav="traduzir"><span>⇄</span>Traduzir</button>
+        <button class="side-link" type="button" data-nav="idiomas"><span>文</span>Idiomas</button>
+        <button class="side-link" type="button" data-nav="contribuir"><span>＋</span>Contribuir</button>
+        <button class="side-link" type="button" data-nav="projeto"><span>ⓘ</span>O projeto</button>
+        <div class="sidebar-note"><strong>Uma independência.</strong><br>Muitas línguas. Uma identidade.</div>
+      </aside>
 
-    <section class="translator" id="tradutor" aria-labelledby="translator-title">
-      <div class="section-heading"><div><p class="eyebrow">TRADUÇÃO</p><h2 id="translator-title">O que queres traduzir?</h2></div><span class="database-label"><i></i> Base de dados própria</span></div>
-      <div class="language-row">
-        <label>De<select id="source-language" aria-label="Idioma de origem"></select></label>
-        <button class="swap" id="swap-languages" type="button" aria-label="Trocar idiomas">⇄</button>
-        <label>Para<select id="target-language" aria-label="Idioma de destino"></select></label>
-      </div>
-      <label class="input-label" for="source-text">Texto original</label>
-      <textarea id="source-text" maxlength="500" placeholder="Escreve uma palavra ou expressão..." rows="4"></textarea>
-      <div class="translate-actions"><span id="character-count">0/500</span><button id="translate-button" class="primary-button" type="button">Traduzir <span>→</span></button></div>
-      <div class="result-area" id="result-area" aria-live="polite">
-        <p class="result-caption">TRADUÇÃO</p><p id="translation-result" class="result-text">A tua tradução aparecerá aqui.</p><p id="result-note" class="result-note">Escolhe os idiomas e escreve um texto para começar.</p>
-      </div>
-    </section>
+      <main id="main-content">
+        <section class="page active" id="page-inicio" data-page="inicio">
+          <div class="page-heading">
+            <p class="eyebrow">ANGOLA · 11 DE NOVEMBRO DE 1975</p>
+            <h1>As palavras aproximam<br><span>as pessoas.</span></h1>
+            <p class="lead">Um espaço para descobrir, registar e valorizar as línguas de Angola — ligando-as ao português, inglês e francês.</p>
+          </div>
+          <div class="welcome-line"><div><span class="small-label">75 IDIOMAS</span><h2>Conhecer. Preservar. Partilhar.</h2></div><button class="text-action" type="button" data-nav="traduzir">Abrir tradutor <span>→</span></button></div>
+          <div class="overview-grid">
+            <button class="overview-item" type="button" data-nav="traduzir"><span class="overview-number">01</span><strong>Traduzir</strong><span>Pesquisar palavras e expressões na base de dados.</span><em>Começar →</em></button>
+            <button class="overview-item" type="button" data-nav="idiomas"><span class="overview-number">02</span><strong>Explorar idiomas</strong><span>Conhecer o catálogo de línguas nacionais angolanas.</span><em>Ver catálogo →</em></button>
+            <button class="overview-item" type="button" data-nav="contribuir"><span class="overview-number">03</span><strong>Contribuir</strong><span>Registar propostas para futura revisão linguística.</span><em>Participar →</em></button>
+          </div>
+          <div class="section-heading"><div><p class="eyebrow">BASE LINGUÍSTICA</p><h2>Dados com responsabilidade</h2></div><span class="data-indicator"><i></i> Base própria</span></div>
+          <p class="section-copy">As traduções só aparecem quando existem registos correspondentes. Uma proposta ainda não é uma tradução validada e não será apresentada como tal.</p>
+          <div class="principle-row"><span>01 · Registar</span><span>02 · Rever</span><span>03 · Validar</span><span>04 · Publicar</span></div>
+        </section>
 
-    <section class="language-section" id="idiomas">
-      <div class="section-heading"><div><p class="eyebrow">PRIMEIRA ETAPA</p><h2>Idiomas em desenvolvimento</h2></div><span class="count" id="language-count">—</span></div>
-      <p class="section-copy">O catálogo começa pelas línguas nacionais de Angola. A grafia e as variantes serão documentadas com apoio de falantes e fontes linguísticas.</p>
-      <div id="language-list" class="language-list"></div>
-    </section>
+        <section class="page" id="page-traduzir" data-page="traduzir" hidden>
+          <div class="page-heading compact"><p class="eyebrow">FERRAMENTA DE TRADUÇÃO</p><h1>Traduzir</h1><p class="lead">Pesquisa na base de dados do 75 Idiomas. Não geramos traduções sem fonte registada.</p></div>
+          <div class="translator">
+            <div class="language-controls">
+              <label>De<select id="source-language" aria-label="Idioma de origem"></select></label>
+              <button class="swap-button" id="swap-languages" type="button" aria-label="Trocar idiomas">⇄</button>
+              <label>Para<select id="target-language" aria-label="Idioma de destino"></select></label>
+            </div>
+            <label class="field-label" for="source-text">Texto a traduzir</label>
+            <textarea id="source-text" maxlength="500" rows="5" placeholder="Escreve uma palavra, expressão ou frase..."></textarea>
+            <div class="input-footer"><span id="character-count">0 / 500</span><button class="primary-button" id="translate-button" type="button">Pesquisar tradução <span>→</span></button></div>
+            <div class="translation-output" aria-live="polite">
+              <p class="eyebrow">RESULTADO</p><p id="translation-result" class="result-text">A tradução aparecerá aqui.</p><p id="result-note" class="result-note">Seleciona os idiomas e introduz o texto.</p>
+            </div>
+          </div>
+          <p class="subtle-note">A pesquisa desta versão é exacta e depende das entradas existentes no ficheiro de dados. Textos longos e tradução automática serão fases futuras.</p>
+        </section>
 
-    <section class="contribute-section" id="contribuir">
-      <div><p class="eyebrow">CONSTRUIR EM CONJUNTO</p><h2>Conheces uma tradução?</h2><p>Ajuda a enriquecer o dicionário. As propostas ficam guardadas neste dispositivo e precisam de revisão antes de integrar a base oficial.</p></div>
-      <form id="contribution-form">
-        <label>Palavra ou expressão original<input id="proposal-source" required maxlength="120" placeholder="Ex.: Bom dia"></label>
-        <label>Idioma original<select id="proposal-source-language"></select></label>
-        <label>Tradução proposta<input id="proposal-translation" required maxlength="120" placeholder="Escreve a tradução"></label>
-        <label>Idioma da tradução<select id="proposal-target-language"></select></label>
-        <label>Contexto ou observação<textarea id="proposal-notes" rows="2" maxlength="300" placeholder="Variante, contexto de uso ou fonte (opcional)"></textarea></label>
-        <button class="primary-button" type="submit">Guardar proposta <span>→</span></button>
-        <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
-      </form>
-    </section>
-  </main>
-  <footer><a class="brand" href="#"><span class="brand-mark">75</span><span>IDIOMAS</span></a><p>Uma língua aproxima. Todas as línguas conectam.</p><small>Versão inicial · Dados em desenvolvimento</small></footer>
+        <section class="page" id="page-idiomas" data-page="idiomas" hidden>
+          <div class="page-heading compact"><p class="eyebrow">PATRIMÓNIO LINGUÍSTICO</p><h1>Idiomas de Angola</h1><p class="lead">Um catálogo de trabalho, aberto a correcções e documentação. A lista não é apresentada como inventário oficial completo.</p></div>
+          <div class="catalog-tools"><label class="search-field"><span>⌕</span><input id="language-search" type="search" placeholder="Pesquisar idioma ou nome alternativo..." aria-label="Pesquisar idiomas"></label><span id="language-count" class="catalog-count">—</span></div>
+          <div id="language-list" class="language-list" aria-live="polite"></div>
+          <p class="subtle-note">Os nomes, variedades, grafias e códigos de identificação precisam de validação documental e comunitária. Os identificadores internos não são códigos ISO.</p>
+        </section>
+
+        <section class="page" id="page-contribuir" data-page="contribuir" hidden>
+          <div class="page-heading compact"><p class="eyebrow">PARTICIPAÇÃO COMUNITÁRIA</p><h1>Contribuir</h1><p class="lead">Ajuda a construir a base linguística. Cada proposta fica identificada como pendente até existir revisão adequada.</p></div>
+          <form id="contribution-form" class="contribution-form">
+            <label>Palavra ou expressão original<input id="proposal-source" required maxlength="120" placeholder="Ex.: Bom dia"></label>
+            <label>Idioma original<select id="proposal-source-language" required></select></label>
+            <label>Tradução proposta<input id="proposal-translation" required maxlength="120" placeholder="Escreve a tradução proposta"></label>
+            <label>Idioma da tradução<select id="proposal-target-language" required></select></label>
+            <label class="full-field">Contexto, variante ou fonte<textarea id="proposal-notes" rows="3" maxlength="500" placeholder="Indica o contexto de uso, a região ou a fonte, se conhecida."></textarea></label>
+            <button class="primary-button" type="submit">Guardar proposta <span>→</span></button>
+            <p class="form-feedback full-field" id="form-feedback" aria-live="polite"></p>
+          </form>
+          <div class="privacy-note"><strong>Transparência:</strong> nesta versão, as propostas são guardadas apenas no navegador deste dispositivo. Não são enviadas para uma base central nem ficam visíveis para outros utilizadores.</div>
+        </section>
+
+        <section class="page" id="page-projeto" data-page="projeto" hidden>
+          <div class="page-heading compact"><p class="eyebrow">A ORIGEM DO NOME</p><h1>Uma data.<br><span>Uma identidade.</span></h1><p class="lead">O número 75 recorda 1975, ano em que Angola proclamou a sua Independência Nacional, a 11 de Novembro.</p></div>
+          <div class="project-statement"><p class="eyebrow">A NOSSA MISSÃO</p><h2>Valorizar as línguas de Angola através da tecnologia, documentação e participação.</h2></div>
+          <div class="project-details">
+            <div><span>Âmbito</span><strong>Exclusivamente Angola</strong></div>
+            <div><span>Idiomas de partida</span><strong>Português · Inglês · Francês</strong></div>
+            <div><span>Base inicial</span><strong>JSON versionado no GitHub</strong></div>
+            <div><span>Tecnologia</span><strong>HTML · CSS · JavaScript</strong></div>
+          </div>
+          <div class="section-heading"><div><p class="eyebrow">EVOLUÇÃO DO PROJECTO</p><h2>Etapas de desenvolvimento</h2></div></div>
+          <ol class="roadmap">
+            <li><b>01</b><div><strong>Estrutura e catálogo</strong><span>Interface, navegação e modelo de dados.</span></div><small>Em curso</small></li>
+            <li><b>02</b><div><strong>Dicionário validado</strong><span>Recolha, fontes, variantes e revisão linguística.</span></div><small>Planeado</small></li>
+            <li><b>03</b><div><strong>Base central</strong><span>API, PostgreSQL, contas e sincronização de propostas.</span></div><small>Planeado</small></li>
+            <li><b>04</b><div><strong>Experiência linguística</strong><span>Áudio, pronúncia, pesquisa avançada e aprendizagem.</span></div><small>Planeado</small></li>
+          </ol>
+          <p class="closing-line">Uma independência, muitas línguas, uma identidade.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Navegação móvel">
+    <button class="bottom-link active" type="button" data-nav="inicio" aria-label="Início" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Início</span>
+    </button>
+    <button class="bottom-link" type="button" data-nav="traduzir" aria-label="Traduzir">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h15m0 0-4-4m4 4-4 4M20 17H5m0 0 4 4m-4-4 4-4"/></svg><span>Traduzir</span>
+    </button>
+    <button class="bottom-link create-link" type="button" data-nav="contribuir" aria-label="Contribuir">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Contribuir</span>
+    </button>
+    <button class="bottom-link" type="button" data-nav="idiomas" aria-label="Idiomas">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22zM4 5.5v13A3.5 3.5 0 0 1 7.5 15H20"/></svg><span>Idiomas</span>
+    </button>
+    <button class="bottom-link" type="button" data-nav="projeto" aria-label="Projeto">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7h.01"/></svg><span>Projeto</span>
+    </button>
+  </nav>
+  <footer class="site-footer"><span>75 IDIOMAS</span><span>Angola · 1975</span><span>Dados em desenvolvimento</span></footer>
 </body>
 </html>

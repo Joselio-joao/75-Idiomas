@@ -1,31 +1,110 @@
 # 75 Idiomas
 
-Plataforma web para construir uma base de dados linguística própria e apoiar a tradução entre português, inglês, francês e línguas nacionais de Angola.
+**Uma independência, muitas línguas, uma identidade.**
 
-## Estado inicial
+O 75 Idiomas é um projecto digital dedicado exclusivamente às línguas de Angola. O número 75 homenageia 1975, ano da proclamação da Independência Nacional, a 11 de Novembro.
 
-- Interface em HTML, CSS e JavaScript puro.
-- Catálogo inicial de línguas nacionais angolanas, com variantes e nomes alternativos documentados.
-- Base de dados JSON versionada no próprio repositório.
-- Pesquisa de traduções apenas quando existe um registo; o sistema não inventa traduções.
-- Formulário de proposta de tradução, guardado localmente no navegador nesta primeira versão.
+## 1. Objectivo
 
-## Executar
+Construir uma plataforma para documentar, pesquisar e futuramente apoiar a tradução entre:
 
-Abra `index.html` num navegador ou publique a raiz do repositório com GitHub Pages.
+- **Idiomas de partida:** português, inglês e francês.
+- **Idiomas de destino:** línguas nacionais de Angola, com nomes, variedades e grafias documentados de forma responsável.
 
-## Estrutura
+O nome do projecto não representa uma contagem oficial de línguas. O catálogo actual é provisório e não deve ser interpretado como inventário linguístico completo.
 
-- `index.html`: aplicação.
-- `css/styles.css`: estilos.
-- `js/app.js`: pesquisa, seleção de idiomas e propostas locais.
-- `data/languages.json`: catálogo de idiomas.
-- `data/dictionary.json`: entradas validadas da base de dados.
+## 2. Princípios do produto
 
-## Qualidade dos dados
+1. **Angola como âmbito exclusivo.** Não incluir línguas de outros países como catálogo-alvo.
+2. **Dados antes de promessas.** A aplicação só apresenta traduções que existam na base de dados.
+3. **Validação humana.** Propostas não são traduções validadas. A publicação exige revisão por pessoas competentes e registo de fonte.
+4. **Transparência linguística.** Distinguir língua, variedade, nome alternativo, grafia e código interno. Não inventar códigos ISO.
+5. **Respeito pelas comunidades.** Registar contexto, variante, região e fonte quando essa informação for confirmada.
+6. **Acessibilidade e baixo consumo.** Interface responsiva, sem frameworks e sem dependências obrigatórias de terceiros.
 
-As traduções para línguas nacionais devem ser revistas por falantes competentes antes de serem publicadas como validadas. Propostas submetidas nesta versão ficam apenas no armazenamento local do dispositivo e não são partilhadas com outros utilizadores.
+## 3. Experiência da aplicação
 
-## Limitação técnica da versão estática
+A navegação principal contém cinco áreas:
 
-HTML, CSS e JavaScript sem servidor não oferecem uma base de dados central partilhada. O ficheiro JSON é a base de dados inicial versionada; uma próxima etapa poderá adicionar API e PostgreSQL para contas, moderação e sincronização de contribuições.
+- **Início:** apresentação, acesso rápido e princípios de qualidade.
+- **Traduzir:** pesquisa exacta entre idiomas seleccionados.
+- **Idiomas:** catálogo pesquisável das línguas nacionais em documentação.
+- **Contribuir:** formulário local de propostas linguísticas.
+- **Projeto:** missão, origem do nome e etapas de desenvolvimento.
+
+Em ecrãs pequenos, a navegação usa a barra móvel do Estuda+: painel flutuante de cinco posições, ícones SVG, estado activo, foco acessível e área segura do dispositivo. O atalho central leva directamente a Contribuir. Em ecrãs maiores, mantém-se a navegação lateral. A estrutura modular e a separação entre interface, dados e lógica inspiram-se no EarthTrend AI.
+
+## 4. Arquitectura actual
+
+Tecnologias: HTML5, CSS3 e JavaScript puro.
+
+```text
+75-Idiomas/
+├── index.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── app.js
+├── data/
+│   ├── languages.json
+│   └── dictionary.json
+├── docs/
+│   └── DATA-MODEL.md
+├── scripts/
+│   └── validate-data.mjs
+└── .github/
+    └── workflows/
+        └── quality.yml
+```
+
+### Dados
+
+- `data/languages.json`: catálogo e metadados dos idiomas.
+- `data/dictionary.json`: registos de tradução.
+- Os identificadores das línguas nacionais são internos até existir confirmação documental de um código normalizado.
+
+### Propostas
+
+Na versão estática, as propostas são guardadas no `localStorage` do navegador. Não são enviadas para o GitHub nem partilhadas com outros utilizadores. Não existe ainda autenticação, API ou base de dados central.
+
+## 5. Qualidade e segurança dos dados
+
+- Não preencher lacunas com traduções inventadas.
+- Cada entrada publicada deve indicar idioma, texto, contexto, variante quando aplicável, fonte e estado de revisão.
+- Distinguir estados `proposed`, `reviewed` e `validated`.
+- Registar alterações de grafia e variantes sem apagar a forma anteriormente documentada.
+- Rever o inventário com documentação linguística e participação de falantes.
+
+## 6. Executar localmente
+
+Como a aplicação carrega ficheiros JSON com `fetch`, deve ser aberta através de um servidor local, e não directamente por `file://`.
+
+Com Python instalado:
+
+```bash
+python -m http.server 8000
+```
+
+Depois abrir `http://localhost:8000`.
+
+## 7. Validação
+
+Executar:
+
+```bash
+node scripts/validate-data.mjs
+```
+
+O validador verifica a estrutura JSON, identificadores duplicados, idiomas de referência e integridade básica das entradas do dicionário.
+
+## 8. Roteiro
+
+1. Estrutura funcional, navegação e modelo de dados.
+2. Inventário linguístico documentado e revisto.
+3. Dicionário inicial com entradas verificadas.
+4. API e PostgreSQL para dados partilhados, contas e fluxo de revisão.
+5. Áudio, pronúncia, pesquisa avançada e ferramentas de aprendizagem.
+
+## Estado actual
+
+A aplicação é uma fundação funcional de front-end. O dicionário começa vazio por opção de qualidade: não serão apresentadas traduções sem registo verificado. A lista inicial de idiomas é provisória e precisa de validação.

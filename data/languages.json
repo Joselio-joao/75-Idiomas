@@ -1,15 +1,137 @@
 [
-  {"code":"pt","name":"Português","group":"base"},
-  {"code":"en","name":"English (Inglês)","group":"base"},
-  {"code":"fr","name":"Français (Francês)","group":"base"},
-  {"code":"umb","name":"Umbundu","group":"national","aliases":["Ovimbundu"]},
-  {"code":"kmb","name":"Kimbundu","group":"national"},
-  {"code":"kik","name":"Kikongo","group":"national"},
-  {"code":"cjk","name":"Cokwe (Tchokwe)","group":"national"},
-  {"code":"ngg","name":"Ngangela","group":"national"},
-  {"code":"kua","name":"Kwanyama (Oshikwanyama)","group":"national"},
-  {"code":"nkh","name":"Nyaneka (Olunyaneka)","group":"national"},
-  {"code":"fiote","name":"Fiote","group":"national"},
-  {"code":"lue","name":"Luvale","group":"national"},
-  {"code":"mbu","name":"Mbunda","group":"national"}
+  {
+    "code": "pt",
+    "name": "Português",
+    "group": "base",
+    "identifierType": "iso-639-1",
+    "validationStatus": "reference",
+    "validationLabel": "Idioma de partida"
+  },
+  {
+    "code": "en",
+    "name": "Inglês",
+    "group": "base",
+    "identifierType": "iso-639-1",
+    "validationStatus": "reference",
+    "validationLabel": "Idioma de partida"
+  },
+  {
+    "code": "fr",
+    "name": "Francês",
+    "group": "base",
+    "identifierType": "iso-639-1",
+    "validationStatus": "reference",
+    "validationLabel": "Idioma de partida"
+  },
+  {
+    "code": "umbundu",
+    "name": "Umbundu",
+    "group": "national",
+    "aliases": ["Ovimbundu"],
+    "identifierType": "internal",
+    "iso639": null,
+    "validationStatus": "candidate",
+    "validationLabel": "Identificação por validar",
+    "scope": "Angola"
+  },
+  {
+    "code": "kimbundu",
+    "name": "Kimbundu",
+    "group": "national",
+    "aliases": [],
+    "identifierType": "internal",
+    "iso639": null,
+    "validationStatus": "candidate",
+    "validationLabel": "Identificação por validar",
+    "scope": "Angola"
+  },
+  {
+    "code": "kikongo",
+    "name": "Kikongo",
+    "group": "national",
+    "aliases": [],
+    "identifierType": "internal",
+    "iso639": null,
+    "validationStatus": "candidate",
+    "validationLabel": "Identificação por validar",
+    "scope": "Angola"
+  },
+  {
+    "code": "cokwe",
+    "name": "Cokwe (Tchokwe)",
+    "group": "national",
+    "aliases": ["Tchokwe", "Chokwe"],
+    "identifierType": "internal",
+    "iso639": null,
+    "validationStatus": "candidate",
+    "validationLabel": "Identificação por validar",
+    "scope": "Angola"
+  },
+  {
+    "code": "ngangela",
+    "name": "Ngangela",
+    "group": "national",
+    "aliases": [],
+    "identifierType": "internal",
+    "iso639": null,
+    "validationStatus": "candidate",
+    "validationLabel": "Identificação por validar",
+    "scope": "Angola"
+  },
+  {
+    "code": "kwanyama",
+    "name": "Kwanyama (Oshikwanyama)",
+    "group": "national",
+    "aliases": ["Oshikwanyama"],
+    "identifierType": "internal",
+    "iso639": null,
+    "validationStatus": "candidate",
+    "validationLabel": "Identificação por validar",
+    "scope": "Angola"
+  },
+  {
+    "code": "nyaneka",
+    "name": "Nyaneka (Olunyaneka)",
+    "group": "national",
+    "aliases": ["Olunyaneka"],
+    "identifierType": "internal",
+    "iso639": null,
+    "validationStatus": "candidate",
+    "validationLabel": "Identificação por validar",
+    "scope": "Angola"
+  },
+  {
+    "code": "fiote",
+    "name": "Fiote",
+    "group": "national",
+    "aliases": [],
+    "identifierType": "internal",
+    "iso639": null,
+    "validationStatus": "candidate",
+    "validationLabel": "Identificação por validar",
+    "scope": "Angola",
+    "notes": "Designação ampla; confirmar a delimitação linguística antes de criar entradas."
+  },
+  {
+    "code": "luvale",
+    "name": "Luvale",
+    "group": "national",
+    "aliases": [],
+    "identifierType": "internal",
+    "iso639": null,
+    "validationStatus": "candidate",
+    "validationLabel": "Identificação por validar",
+    "scope": "Angola"
+  },
+  {
+    "code": "mbunda",
+    "name": "Mbunda",
+    "group": "national",
+    "aliases": [],
+    "identifierType": "internal",
+    "iso639": null,
+    "validationStatus": "candidate",
+    "validationLabel": "Identificação por validar",
+    "scope": "Angola"
+  }
 ]
