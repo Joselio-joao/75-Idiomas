@@ -1,0 +1,15 @@
+[
+  {"code":"pt","name":"Português","group":"base"},
+  {"code":"en","name":"English (Inglês)","group":"base"},
+  {"code":"fr","name":"Français (Francês)","group":"base"},
+  {"code":"umb","name":"Umbundu","group":"national","aliases":["Ovimbundu"]},
+  {"code":"kmb","name":"Kimbundu","group":"national"},
+  {"code":"kik","name":"Kikongo","group":"national"},
+  {"code":"cjk","name":"Cokwe (Tchokwe)","group":"national"},
+  {"code":"ngg","name":"Ngangela","group":"national"},
+  {"code":"kua","name":"Kwanyama (Oshikwanyama)","group":"national"},
+  {"code":"nkh","name":"Nyaneka (Olunyaneka)","group":"national"},
+  {"code":"fiote","name":"Fiote","group":"national"},
+  {"code":"lue","name":"Luvale","group":"national"},
+  {"code":"mbu","name":"Mbunda","group":"national"}
+]
