@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#173f35">
+  <meta name="theme-color" content="#171717">
   <meta name="description" content="75 Idiomas — preservar, aprender e aproximar as línguas de Angola.">
   <title>75 Idiomas — Línguas de Angola</title>
+  <link rel="icon" type="image/svg+xml" href="assets/75-idiomas-mark.svg">
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/app.js" defer></script>
 </head>
@@ -13,27 +14,27 @@
   <div class="app-shell">
     <header class="topbar">
       <a class="brand" href="#inicio" data-nav="inicio" aria-label="75 Idiomas — Início">
-        <span class="brand-mark">75</span>
-        <span class="brand-name">75 <b>IDIOMAS</b><small>ANGOLA · LÍNGUA · CULTURA</small></span>
+        <img class="brand-logo" src="assets/75-idiomas-mark.svg" alt="">
+        <span class="brand-name">75 <b>IDIOMAS</b><small>LÍNGUAS DE ANGOLA</small></span>
       </a>
-      <div class="topbar-meta"><span class="project-status"><i></i> Projeto em desenvolvimento</span><span class="independence-year">Desde 1975</span></div>
+      <div class="topbar-meta"><span class="project-status"><i></i> Projeto em desenvolvimento</span></div>
     </header>
 
     <div class="workspace">
       <aside class="sidebar" aria-label="Navegação principal">
         <p class="nav-caption">ESPAÇO DE TRABALHO</p>
-        <button class="side-link active" type="button" data-nav="inicio"><span>⌂</span>Início</button>
-        <button class="side-link" type="button" data-nav="traduzir"><span>⇄</span>Traduzir</button>
-        <button class="side-link" type="button" data-nav="idiomas"><span>文</span>Idiomas</button>
-        <button class="side-link" type="button" data-nav="contribuir"><span>＋</span>Contribuir</button>
-        <button class="side-link" type="button" data-nav="projeto"><span>ⓘ</span>O projeto</button>
+        <button class="side-link active" type="button" data-nav="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>Início</button>
+        <button class="side-link" type="button" data-nav="traduzir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h15m0 0-4-4m4 4-4 4M20 17H5m0 0 4 4m-4-4 4-4"/></svg>Traduzir</button>
+        <button class="side-link" type="button" data-nav="idiomas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22zM4 5.5v13A3.5 3.5 0 0 1 7.5 15H20"/><path d="M9 6h7M9 9h7"/></svg>Idiomas</button>
+        <button class="side-link" type="button" data-nav="contribuir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Contribuir</button>
+        <button class="side-link" type="button" data-nav="projeto"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7h.01"/></svg>O projeto</button>
         <div class="sidebar-note"><strong>Uma independência.</strong><br>Muitas línguas. Uma identidade.</div>
       </aside>
 
       <main id="main-content">
         <section class="page active" id="page-inicio" data-page="inicio">
           <div class="page-heading">
-            <p class="eyebrow">ANGOLA · 11 DE NOVEMBRO DE 1975</p>
+            <p class="eyebrow">ANGOLA · LÍNGUA · CULTURA</p>
             <h1>As palavras aproximam<br><span>as pessoas.</span></h1>
             <p class="lead">Um espaço para descobrir, registar e valorizar as línguas de Angola — ligando-as ao português, inglês e francês.</p>
           </div>
@@ -105,6 +106,19 @@
           </ol>
           <p class="closing-line">Uma independência, muitas línguas, uma identidade.</p>
         </section>
+
+        <section class="page legal-page" id="page-termos" data-page="termos" hidden>
+          <div class="page-heading compact"><p class="eyebrow">INFORMAÇÃO LEGAL</p><h1>Termos e condições</h1><p class="lead">Regras básicas de utilização do 75 Idiomas.</p></div>
+          <div class="legal-content"><h2>1. Sobre o serviço</h2><p>O 75 Idiomas é um projecto em desenvolvimento dedicado à documentação e pesquisa de línguas de Angola. As funcionalidades, o catálogo e os dados podem ser alterados à medida que o projecto evolui.</p><h2>2. Utilização responsável</h2><p>O utilizador compromete-se a fornecer informações de boa-fé, respeitar as comunidades linguísticas e não submeter conteúdo ilegal, ofensivo, enganador ou que viole direitos de terceiros.</p><h2>3. Propostas linguísticas</h2><p>As contribuições são propostas para revisão. O envio ou registo local de uma proposta não garante publicação, validação ou exactidão linguística. Nesta versão, as propostas ficam apenas no armazenamento local do navegador e não são transmitidas ao projecto.</p><h2>4. Exactidão e disponibilidade</h2><p>O catálogo é provisório e não constitui um inventário oficial ou completo. Não garantimos que todos os registos estejam completos, actualizados ou disponíveis sem interrupções. Não uses a aplicação como única fonte para decisões oficiais, académicas ou profissionais.</p><h2>5. Conteúdo e propriedade intelectual</h2><p>Respeita direitos de autor, licenças e atribuição de fontes. Não submetas materiais de terceiros sem autorização ou fundamento legítimo. Os créditos e fontes associados aos registos devem ser preservados.</p><h2>6. Alterações e contacto</h2><p>Estes termos podem ser actualizados quando as funcionalidades mudarem. Como o projecto ainda não disponibiliza um canal oficial de contacto, não apresentamos um endereço de contacto fictício.</p><p class="legal-updated">Última actualização: 11 de Dezembro de 2026.</p></div>
+        </section>
+        <section class="page legal-page" id="page-privacidade" data-page="privacidade" hidden>
+          <div class="page-heading compact"><p class="eyebrow">INFORMAÇÃO LEGAL</p><h1>Privacidade</h1><p class="lead">O que esta versão da aplicação guarda — e o que não recolhe.</p></div>
+          <div class="legal-content"><h2>1. Dados introduzidos</h2><p>O texto que escreves no campo de pesquisa é utilizado no próprio navegador para procurar correspondências nos ficheiros públicos da aplicação. Nesta versão não existe conta de utilizador nem envio desse texto para um servidor de tradução.</p><h2>2. Propostas</h2><p>As propostas submetidas são guardadas no armazenamento local (localStorage) do navegador e permanecem neste dispositivo e perfil do navegador. Não são enviadas para uma base de dados central nem ficam acessíveis a outros utilizadores. Limpar os dados do navegador pode apagá-las.</p><h2>3. Cookies e tecnologias locais</h2><p>A aplicação não utiliza actualmente cookies de publicidade, análise ou rastreamento. Pode guardar localmente a tua escolha sobre o aviso de cookies. O localStorage é um mecanismo do navegador e não é, tecnicamente, um cookie.</p><h2>4. Terceiros e partilha</h2><p>Esta versão não integra ferramentas de publicidade ou análise. O alojamento GitHub Pages pode processar dados técnicos de acesso segundo as políticas próprias do fornecedor. Consulta as informações de privacidade do GitHub para detalhes sobre a infraestrutura de alojamento.</p><h2>5. Controlo</h2><p>Podes apagar propostas e preferências locais limpando os dados do site nas definições do navegador. Não introduzas dados pessoais sensíveis nos campos de contribuição.</p><p class="legal-updated">Última actualização: 11 de Dezembro de 2026.</p></div>
+        </section>
+        <section class="page legal-page" id="page-cookies" data-page="cookies" hidden>
+          <div class="page-heading compact"><p class="eyebrow">INFORMAÇÃO LEGAL</p><h1>Política de cookies</h1><p class="lead">Transparência sobre cookies e armazenamento no dispositivo.</p></div>
+          <div class="legal-content"><h2>1. Cookies utilizados</h2><p>Actualmente, o 75 Idiomas não instala cookies de publicidade, marketing, análise ou rastreamento. Não existem cookies opcionais de terceiros configurados nesta versão.</p><h2>2. Preferência do aviso</h2><p>Quando fechas o aviso, a tua escolha é guardada no localStorage para não voltar a mostrar o mesmo aviso em cada visita. Esta preferência é armazenada no teu navegador, não num cookie.</p><h2>3. Propostas locais</h2><p>As propostas linguísticas também podem ser guardadas no localStorage. Isto permite manter os dados neste dispositivo, mas não sincroniza as propostas com outros dispositivos.</p><h2>4. Gerir dados</h2><p>Podes apagar o armazenamento local através das definições do navegador. Se no futuro forem introduzidos cookies opcionais, esta política e os controlos de consentimento serão actualizados antes da sua utilização.</p><p class="legal-updated">Última actualização: 11 de Dezembro de 2026.</p></div>
+        </section>
       </main>
     </div>
   </div>
@@ -126,6 +140,7 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7h.01"/></svg><span>Projeto</span>
     </button>
   </nav>
-  <footer class="site-footer"><span>75 IDIOMAS</span><span>Angola · 1975</span><span>Dados em desenvolvimento</span></footer>
+  <footer class="site-footer"><span>75 IDIOMAS</span><span>Feito para Angola</span><span>Dados em desenvolvimento</span><nav class="legal-links" aria-label="Informações legais"><button type="button" data-nav="termos">Termos e condições</button><button type="button" data-nav="privacidade">Privacidade</button><button type="button" data-nav="cookies">Cookies</button></nav></footer>
+  <aside class="cookie-notice" id="cookie-notice" aria-label="Aviso de cookies" hidden><div><strong>Cookies e armazenamento local</strong><p>Esta versão não usa cookies de publicidade ou análise. Guarda apenas a tua escolha deste aviso no navegador. <button type="button" class="cookie-policy-link" data-nav="cookies">Saber mais</button></p></div><button type="button" class="cookie-dismiss" id="cookie-dismiss">Entendi</button></aside>
 </body>
 </html>
