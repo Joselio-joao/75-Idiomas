@@ -3,6 +3,7 @@
 
   const DATA_PATH = "data/";
   const PROPOSALS_KEY = "75idiomas-proposals-v1";
+  const COOKIE_NOTICE_KEY = "75idiomas-cookie-notice-v1";
   const $ = (id) => document.getElementById(id);
   const normalize = (value) => String(value || "")
     .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
@@ -12,7 +13,7 @@
   let dictionary = [];
 
   function setPage(pageName) {
-    const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto"];
+    const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto", "termos", "privacidade", "cookies"];
     const page = knownPages.includes(pageName) ? pageName : "inicio";
     document.querySelectorAll("[data-page]").forEach((section) => {
       const active = section.dataset.page === page;
@@ -195,6 +196,19 @@
     }
   }
 
+  function bindCookieNotice() {
+    const notice = $("cookie-notice");
+    const dismiss = $("cookie-dismiss");
+    if (!notice || !dismiss) return;
+    try {
+      if (localStorage.getItem(COOKIE_NOTICE_KEY) !== "dismissed") notice.hidden = false;
+    } catch (_) { notice.hidden = false; }
+    dismiss.addEventListener("click", () => {
+      notice.hidden = true;
+      try { localStorage.setItem(COOKIE_NOTICE_KEY, "dismissed"); } catch (_) { /* armazenamento indisponível */ }
+    });
+  }
+
   function bindControls() {
     $("translate-button").addEventListener("click", translate);
     $("swap-languages").addEventListener("click", swapLanguages);
@@ -210,6 +224,7 @@
 
   bindNavigation();
   bindControls();
+  bindCookieNotice();
   loadDatabase();
   setPage(window.location.hash.slice(1) || "inicio");
 })();
