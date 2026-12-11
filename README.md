@@ -32,7 +32,7 @@ A navegação principal contém cinco áreas:
 - **Contribuir:** formulário local de propostas linguísticas.
 - **Projeto:** missão, origem do nome e etapas de desenvolvimento.
 
-Em ecrãs pequenos, a navegação passa para uma barra inferior fixa. Em ecrãs maiores, é apresentada numa barra lateral. A barra inferior segue a lógica de navegação móvel usada nos outros projectos do autor; a estrutura modular e a separação entre interface, dados e lógica inspiram-se no EarthTrend AI.
+Em ecrãs pequenos, a navegação usa a barra móvel do Estuda+: painel flutuante de cinco posições, ícones SVG, estado activo, foco acessível e área segura do dispositivo. O atalho central leva directamente a Contribuir. Em ecrãs maiores, mantém-se a navegação lateral. A estrutura modular e a separação entre interface, dados e lógica inspiram-se no EarthTrend AI.
 
 ## 4. Arquitectura actual
 
