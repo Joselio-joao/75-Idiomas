@@ -1,147 +1,215 @@
-const DATA_PATH = "data/";
-let languages = [];
-let dictionary = [];
+(() => {
+  "use strict";
 
-const byId = (id) => document.getElementById(id);
-const normalize = (value) => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().toLocaleLowerCase();
+  const DATA_PATH = "data/";
+  const PROPOSALS_KEY = "75idiomas-proposals-v1";
+  const $ = (id) => document.getElementById(id);
+  const normalize = (value) => String(value || "")
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .trim().toLocaleLowerCase("pt");
 
-async function loadDatabase() {
-  try {
-    const [languageResponse, dictionaryResponse] = await Promise.all([
-      fetch(DATA_PATH + "languages.json"),
-      fetch(DATA_PATH + "dictionary.json")
-    ]);
-    if (!languageResponse.ok || !dictionaryResponse.ok) throw new Error("Não foi possível carregar a base de dados.");
-    languages = await languageResponse.json();
-    dictionary = await dictionaryResponse.json();
-    populateLanguageSelects();
-    renderLanguages();
-    showMessage("A base de dados está pronta. Pesquisa disponível apenas para traduções registadas.");
-  } catch (error) {
-    showMessage("Não foi possível carregar os dados. Abre a aplicação através do GitHub Pages ou de um servidor local.");
-    console.error(error);
+  let languages = [];
+  let dictionary = [];
+
+  function setPage(pageName) {
+    const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto"];
+    const page = knownPages.includes(pageName) ? pageName : "inicio";
+    document.querySelectorAll("[data-page]").forEach((section) => {
+      const active = section.dataset.page === page;
+      section.classList.toggle("active", active);
+      section.hidden = !active;
+    });
+    document.querySelectorAll("[data-nav]").forEach((control) => {
+      const active = control.dataset.nav === page;
+      control.classList.toggle("active", active);
+      if (control.classList.contains("bottom-link")) {
+        if (active) control.setAttribute("aria-current", "page");
+        else control.removeAttribute("aria-current");
+      }
+    });
+    if (window.location.hash !== "#" + page) history.replaceState(null, "", "#" + page);
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
-}
 
-function populateLanguageSelects() {
-  const options = languages.map(language => {
-    const group = language.group === "base" ? "Idiomas de partida" : "Línguas nacionais de Angola";
-    return { ...language, group };
-  });
-  ["source-language", "target-language", "proposal-source-language", "proposal-target-language"].forEach(id => {
-    const select = byId(id);
-    select.innerHTML = "";
-    const groups = [...new Set(options.map(item => item.group))];
-    groups.forEach(groupName => {
+  function bindNavigation() {
+    document.querySelectorAll("[data-nav]").forEach((control) => {
+      control.addEventListener("click", () => setPage(control.dataset.nav));
+    });
+    window.addEventListener("hashchange", () => setPage(window.location.hash.slice(1)));
+  }
+
+  function groupedLanguages() {
+    return [
+      { label: "Idiomas de partida", items: languages.filter((item) => item.group === "base") },
+      { label: "Línguas nacionais de Angola", items: languages.filter((item) => item.group === "national") }
+    ];
+  }
+
+  function fillSelect(id, defaultValue) {
+    const select = $(id);
+    if (!select) return;
+    select.replaceChildren();
+    groupedLanguages().forEach((groupData) => {
+      if (!groupData.items.length) return;
       const group = document.createElement("optgroup");
-      group.label = groupName;
-      options.filter(item => item.group === groupName).forEach(item => {
+      group.label = groupData.label;
+      groupData.items.forEach((language) => {
         const option = document.createElement("option");
-        option.value = item.code;
-        option.textContent = item.name;
+        option.value = language.code;
+        option.textContent = language.name;
         group.append(option);
       });
       select.append(group);
     });
-  });
-  byId("source-language").value = "pt";
-  byId("target-language").value = "umb";
-  byId("proposal-source-language").value = "pt";
-  byId("proposal-target-language").value = "umb";
-}
-
-function renderLanguages() {
-  const national = languages.filter(item => item.group === "national");
-  byId("language-count").textContent = String(national.length).padStart(2, "0") + " línguas";
-  const list = byId("language-list");
-  list.innerHTML = "";
-  national.forEach(language => {
-    const item = document.createElement("div");
-    item.className = "language-item";
-    const name = document.createElement("strong");
-    name.textContent = language.name;
-    const status = document.createElement("span");
-    status.textContent = "Em desenvolvimento";
-    item.append(name, status);
-    list.append(item);
-  });
-}
-
-function showMessage(message) {
-  byId("translation-result").textContent = "Tradução ainda não disponível.";
-  byId("result-note").textContent = message;
-}
-
-function translate() {
-  const sourceCode = byId("source-language").value;
-  const targetCode = byId("target-language").value;
-  const input = byId("source-text").value.trim();
-  if (!input) {
-    showMessage("Escreve uma palavra ou expressão.");
-    return;
+    if (defaultValue && languages.some((item) => item.code === defaultValue)) select.value = defaultValue;
   }
-  if (sourceCode === targetCode) {
-    byId("translation-result").textContent = input;
-    byId("result-note").textContent = "Os idiomas de origem e destino são iguais.";
-    return;
-  }
-  const query = normalize(input);
-  const entry = dictionary.find(item =>
-    item.translations?.[sourceCode] &&
-    item.translations?.[targetCode] &&
-    normalize(item.translations[sourceCode]) === query
-  );
-  if (entry) {
-    byId("translation-result").textContent = entry.translations[targetCode];
-    const detail = [entry.context, entry.variant ? "Variante: " + entry.variant : "", entry.status === "reviewed" ? "Tradução revista" : "Registo por rever"].filter(Boolean).join(" · ");
-    byId("result-note").textContent = detail || "Registo encontrado na base de dados própria.";
-  } else {
-    byId("translation-result").textContent = "Ainda não temos esta tradução.";
-    byId("result-note").textContent = "Esta combinação não existe na base de dados validada. Podes propor uma tradução na secção Contribuir.";
-  }
-}
 
-function swapLanguages() {
-  const source = byId("source-language");
-  const target = byId("target-language");
-  const previous = source.value;
-  source.value = target.value;
-  target.value = previous;
-  translate();
-}
-
-function saveProposal(event) {
-  event.preventDefault();
-  const proposal = {
-    source: byId("proposal-source").value.trim(),
-    sourceLanguage: byId("proposal-source-language").value,
-    translation: byId("proposal-translation").value.trim(),
-    targetLanguage: byId("proposal-target-language").value,
-    notes: byId("proposal-notes").value.trim(),
-    status: "pending-local-review",
-    createdAt: new Date().toISOString()
-  };
-  if (proposal.sourceLanguage === proposal.targetLanguage) {
-    byId("form-feedback").textContent = "Escolhe dois idiomas diferentes.";
-    return;
+  function renderCatalog(searchTerm = "") {
+    const list = $("language-list");
+    if (!list) return;
+    const query = normalize(searchTerm);
+    const national = languages.filter((item) => item.group === "national");
+    const filtered = national.filter((item) => {
+      const searchable = [item.name, ...(item.aliases || []), item.family || ""].join(" ");
+      return normalize(searchable).includes(query);
+    });
+    $("language-count").textContent = filtered.length + " de " + national.length;
+    list.replaceChildren();
+    if (!filtered.length) {
+      const empty = document.createElement("p");
+      empty.className = "empty-state";
+      empty.textContent = "Não foram encontrados idiomas com esse termo.";
+      list.append(empty);
+      return;
+    }
+    filtered.forEach((language) => {
+      const row = document.createElement("div");
+      row.className = "language-item";
+      const name = document.createElement("strong");
+      name.textContent = language.name;
+      const status = document.createElement("span");
+      status.textContent = language.validationLabel || "Identificação por validar";
+      row.append(name, status);
+      list.append(row);
+    });
   }
-  const key = "75idiomas-proposals";
-  const saved = JSON.parse(localStorage.getItem(key) || "[]");
-  saved.push(proposal);
-  localStorage.setItem(key, JSON.stringify(saved));
-  byId("form-feedback").textContent = "Proposta guardada neste dispositivo. Ainda não foi enviada para a base central.";
-  event.target.reset();
-  byId("proposal-source-language").value = "pt";
-  byId("proposal-target-language").value = "umb";
-}
 
-byId("translate-button").addEventListener("click", translate);
-byId("swap-languages").addEventListener("click", swapLanguages);
-byId("source-text").addEventListener("input", event => {
-  byId("character-count").textContent = event.target.value.length + "/500";
-});
-byId("source-text").addEventListener("keydown", event => {
-  if ((event.ctrlKey || event.metaKey) && event.key === "Enter") translate();
-});
-byId("contribution-form").addEventListener("submit", saveProposal);
-loadDatabase();
+  function renderMessage(title, detail) {
+    $("translation-result").textContent = title;
+    $("result-note").textContent = detail;
+  }
+
+  function translate() {
+    const sourceCode = $("source-language").value;
+    const targetCode = $("target-language").value;
+    const input = $("source-text").value.trim();
+    if (!input) {
+      renderMessage("Escreve algo para pesquisar.", "A pesquisa consulta apenas os registos existentes na base de dados.");
+      return;
+    }
+    if (sourceCode === targetCode) {
+      renderMessage(input, "Selecionaste o mesmo idioma de origem e destino.");
+      return;
+    }
+    const query = normalize(input);
+    const entry = dictionary.find((item) => {
+      const translations = item.translations || {};
+      return normalize(translations[sourceCode]) === query && Boolean(translations[targetCode]);
+    });
+    if (!entry) {
+      renderMessage("Tradução não encontrada.", "Esta combinação ainda não existe na base de dados. Podes registar uma proposta na área Contribuir.");
+      return;
+    }
+    const review = entry.status === "validated" ? "Registo validado" : "Registo ainda não validado";
+    const notes = [entry.context, entry.variant ? "Variante: " + entry.variant : "", review].filter(Boolean);
+    renderMessage(entry.translations[targetCode], notes.join(" · ") || "Registo encontrado na base de dados.");
+  }
+
+  function swapLanguages() {
+    const source = $("source-language");
+    const target = $("target-language");
+    const previous = source.value;
+    source.value = target.value;
+    target.value = previous;
+    translate();
+  }
+
+  function readProposals() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(PROPOSALS_KEY) || "[]");
+      return Array.isArray(saved) ? saved : [];
+    } catch (_) {
+      return [];
+    }
+  }
+
+  function saveProposal(event) {
+    event.preventDefault();
+    const proposal = {
+      source: $("proposal-source").value.trim(),
+      sourceLanguage: $("proposal-source-language").value,
+      translation: $("proposal-translation").value.trim(),
+      targetLanguage: $("proposal-target-language").value,
+      notes: $("proposal-notes").value.trim(),
+      status: "pending-review",
+      createdAt: new Date().toISOString()
+    };
+    if (!proposal.source || !proposal.translation) return;
+    if (proposal.sourceLanguage === proposal.targetLanguage) {
+      $("form-feedback").textContent = "Escolhe dois idiomas diferentes.";
+      return;
+    }
+    try {
+      const proposals = readProposals();
+      proposals.push(proposal);
+      localStorage.setItem(PROPOSALS_KEY, JSON.stringify(proposals));
+      $("form-feedback").textContent = "Proposta guardada neste dispositivo. Ainda não foi enviada para uma base central.";
+      event.currentTarget.reset();
+      $("proposal-source-language").value = "pt";
+      $("proposal-target-language").value = "umbundu";
+    } catch (_) {
+      $("form-feedback").textContent = "Não foi possível guardar. Verifica o espaço disponível no navegador.";
+    }
+  }
+
+  async function loadDatabase() {
+    try {
+      const [languageResponse, dictionaryResponse] = await Promise.all([
+        fetch(DATA_PATH + "languages.json"),
+        fetch(DATA_PATH + "dictionary.json")
+      ]);
+      if (!languageResponse.ok || !dictionaryResponse.ok) throw new Error("Falha ao carregar os ficheiros JSON.");
+      const loadedLanguages = await languageResponse.json();
+      const loadedDictionary = await dictionaryResponse.json();
+      if (!Array.isArray(loadedLanguages) || !Array.isArray(loadedDictionary)) throw new Error("Formato de dados inválido.");
+      languages = loadedLanguages;
+      dictionary = loadedDictionary;
+      fillSelect("source-language", "pt");
+      fillSelect("target-language", "umbundu");
+      fillSelect("proposal-source-language", "pt");
+      fillSelect("proposal-target-language", "umbundu");
+      renderCatalog();
+    } catch (error) {
+      renderMessage("Base de dados indisponível.", "Abre o projeto através de um servidor web ou GitHub Pages e confirma os ficheiros em /data.");
+      console.error(error);
+    }
+  }
+
+  function bindControls() {
+    $("translate-button").addEventListener("click", translate);
+    $("swap-languages").addEventListener("click", swapLanguages);
+    $("source-text").addEventListener("input", (event) => {
+      $("character-count").textContent = event.target.value.length + " / 500";
+    });
+    $("source-text").addEventListener("keydown", (event) => {
+      if ((event.ctrlKey || event.metaKey) && event.key === "Enter") translate();
+    });
+    $("language-search").addEventListener("input", (event) => renderCatalog(event.target.value));
+    $("contribution-form").addEventListener("submit", saveProposal);
+  }
+
+  bindNavigation();
+  bindControls();
+  loadDatabase();
+  setPage(window.location.hash.slice(1) || "inicio");
+})();
