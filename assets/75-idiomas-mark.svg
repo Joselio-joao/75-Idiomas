@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">75 Idiomas</title>
+<rect x="4" y="4" width="120" height="120" rx="27" fill="#171717"/>
+<path d="M22 35h37c8 0 14 6 14 14v44c-4-7-10-10-18-10H22z" fill="none" stroke="#E2B84F" stroke-width="5" stroke-linejoin="round"/>
+<path d="M106 35H82c-5 0-9 4-9 9v49c4-7 10-10 18-10h15z" fill="none" stroke="#F2D77F" stroke-width="5" stroke-linejoin="round"/>
+<path d="M31 49h24M31 61h18M85 49h11M85 61h11" stroke="#F2D77F" stroke-width="4" stroke-linecap="round"/>
+<path d="M30 95c9-6 18-7 29-4M98 95c-9-6-18-7-25-4" fill="none" stroke="#B98B2B" stroke-width="4" stroke-linecap="round"/>
+<path d="M64 24v74" stroke="#E2B84F" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+</svg>
