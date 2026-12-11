@@ -69,3 +69,116 @@ h1 span{color:var(--green-2)}.lead{max-width:620px;margin:18px 0 0;color:var(--m
 .cookie-notice strong{font-size:12px}.cookie-notice p{margin:5px 0 0;color:var(--muted);font-size:10px;line-height:1.6}
 .cookie-dismiss{flex:0 0 auto;border:0;background:var(--green);color:#fff;padding:10px 15px;font-size:10px;font-weight:700}
 @media(max-width:600px){.site-footer{gap:12px}.legal-links{width:100%;padding-top:6px}.cookie-notice{left:10px;right:10px;bottom:calc(94px + env(safe-area-inset-bottom));align-items:flex-start;padding:14px}.cookie-dismiss{padding:9px 11px}}
+
+
+/* Sistema visual 75 Idiomas — identidade linguística */
+:root{
+  --ink:#171717;
+  --muted:#706b61;
+  --green:#171717;
+  --green-2:#98721f;
+  --paper:#fbfaf7;
+  --white:#ffffff;
+  --line:#e8e2d6;
+  --soft:#f5efdf;
+  --accent:#f0d47d;
+  --gold:#c49a35;
+  --gold-light:#f2d77f;
+  --shadow:0 16px 42px rgba(25,22,15,.07);
+}
+body{font-family:"Aptos","Segoe UI Variable","Segoe UI",system-ui,sans-serif;letter-spacing:-.01em}
+.topbar{height:76px;padding-inline:max(22px,calc((100vw - 1180px)/2));background:rgba(255,255,255,.96)}
+.brand{gap:12px;color:var(--ink)}
+.brand-logo{display:block;width:46px;height:46px;flex:0 0 46px}
+.brand-name{font-size:13px;letter-spacing:1.65px;color:var(--ink);line-height:1.1}
+.brand-name b{font-weight:900}
+.brand-name small{font-size:8px;letter-spacing:1.8px;color:#8b7953;margin-top:5px}
+.workspace{max-width:1180px;grid-template-columns:205px minmax(0,1fr);gap:54px;padding-top:48px}
+#main-content{max-width:850px}
+.sidebar{top:104px}
+.nav-caption{color:#a29373;letter-spacing:1.8px}
+.side-link{border-radius:8px;padding:12px 14px;transition:background .18s,color .18s}
+.side-link:hover,.side-link.active{background:#f5efdf;color:#171717}
+.side-link.active{font-weight:750}
+.sidebar-note{border-color:var(--line);line-height:1.9}
+.sidebar-note strong{color:#98721f}
+.page-heading{margin:34px 0 58px}
+.page-heading.compact{margin:12px 0 34px}
+.eyebrow{color:#98721f;letter-spacing:2px;font-size:9px}
+h1{font-size:clamp(42px,5.1vw,64px);line-height:1.04;letter-spacing:-3px;font-weight:760}
+h1 span{color:#98721f}
+.lead{font-size:14px;line-height:1.85;max-width:600px;color:#706b61}
+.welcome-line{padding-bottom:23px}
+.welcome-line h2,.section-heading h2{font-weight:720;letter-spacing:-.65px}
+.small-label{color:#98721f;letter-spacing:1.8px}
+.text-action{color:#98721f}
+.overview-grid{gap:30px;padding:28px 0 52px}
+.overview-item{padding:8px 0 20px;transition:border-color .18s,transform .18s}
+.overview-item:hover{border-color:#c49a35;transform:translateY(-2px)}
+.overview-number{color:#b69a5d;margin-bottom:25px}
+.overview-item strong{font-size:16px;letter-spacing:-.25px}
+.overview-item>span:not(.overview-number){font-size:12px;line-height:1.75;min-height:62px}
+.overview-item em{color:#98721f;letter-spacing:.1px}
+.section-heading{margin-top:8px}
+.section-heading h2{font-size:20px}
+.section-copy{font-size:13px;line-height:1.9}
+.data-indicator i{background:#c49a35}
+.principle-row{padding:17px 0;border-color:var(--line)}
+.principle-row span{color:#98721f;font-size:11px}
+.translator{border:1px solid var(--line);border-radius:10px;padding:32px;box-shadow:var(--shadow)}
+.language-controls select,.contribution-form input,.contribution-form select,.contribution-form textarea,.search-field input,#source-text{border-color:#e4ddcf;border-radius:7px}
+.language-controls select:focus,.contribution-form input:focus,.contribution-form select:focus,.contribution-form textarea:focus,.search-field:focus-within,#source-text:focus{border-color:#b58b2b;box-shadow:0 0 0 3px rgba(196,154,53,.12)}
+.swap-button{border-radius:7px;background:#f8f4e9;color:#98721f}
+.primary-button{border-radius:7px;background:#171717;padding:14px 19px}
+.primary-button:hover{background:#98721f}
+.result-text{font-size:23px;letter-spacing:-.5px}
+.catalog-tools{margin:25px 0 14px}
+.search-field{border-radius:7px}
+.language-list{column-gap:42px}
+.language-item{padding:18px 0}
+.language-item strong{font-size:13px}
+.language-item span{color:#8a7956}
+.contribution-form{gap:20px 24px}
+.contribution-form label{font-size:12px}
+.contribution-form input,.contribution-form select,.contribution-form textarea{padding:14px}
+.privacy-note{line-height:1.9}
+.project-statement{padding:28px 0}
+.project-statement h2{font-weight:700}
+.roadmap li{padding:19px 0}
+.roadmap li>b{color:#98721f}
+.site-footer{max-width:1180px;color:#817969}
+.site-footer span:first-child{color:#171717}
+.legal-links button,.cookie-policy-link{color:#98721f}
+.cookie-notice{border-radius:9px;border-left:3px solid #c49a35}
+.cookie-dismiss{border-radius:6px;background:#171717}
+.mobile-nav{border-radius:18px!important;border-color:#e8e2d6!important;box-shadow:0 8px 28px rgba(25,22,15,.13)!important}
+.mobile-nav .bottom-link{color:#817969!important}
+.mobile-nav .bottom-link.active{background:#f5efdf!important;color:#171717!important}
+.mobile-nav .bottom-link.create-link{color:#98721f!important}
+.mobile-nav .bottom-link.create-link.active{background:#f0d47d!important;color:#171717!important}
+.mobile-nav .bottom-link:focus-visible{outline-color:#b58b2b!important}
+@media(max-width:900px){
+ .workspace{padding:30px 28px 105px;gap:0}
+ .topbar{padding-inline:28px}
+ .page-heading{margin-top:22px}
+ .mobile-nav .bottom-link.active{border-radius:11px}
+}
+@media(max-width:600px){
+ .topbar{height:66px;padding-inline:17px}
+ .brand-logo{width:40px;height:40px;flex-basis:40px}
+ .brand-name{font-size:11px;letter-spacing:1.4px}
+ .brand-name small{font-size:7px;letter-spacing:1.5px}
+ .workspace{padding:24px 18px 105px}
+ .page-heading{margin:14px 0 38px}
+ .page-heading.compact{margin:4px 0 27px}
+ h1{font-size:clamp(37px,10vw,49px);letter-spacing:-2px}
+ .lead{font-size:12px;line-height:1.8}
+ .overview-grid{gap:0;padding:15px 0 36px}
+ .overview-item{padding:17px 0}
+ .overview-item strong{font-size:14px}
+ .overview-item>span:not(.overview-number){font-size:11px;line-height:1.7}
+ .translator{padding:21px 16px;border-radius:8px}
+ .result-text{font-size:20px}
+ .site-footer{padding-bottom:112px}
+ .cookie-notice{bottom:calc(94px + env(safe-area-inset-bottom))}
+}
