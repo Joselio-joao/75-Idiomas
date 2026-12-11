@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173f35">
+  <meta name="description" content="75 Idiomas — uma plataforma para aproximar o português, inglês e francês das línguas nacionais.">
+  <title>75 Idiomas — Traduzir aproxima</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="75 Idiomas início"><span class="brand-mark">75</span><span>IDIOMAS</span></a>
+    <nav aria-label="Navegação principal"><a class="active" href="#tradutor">Tradutor</a><a href="#idiomas">Idiomas</a><a href="#contribuir">Contribuir</a></nav>
+    <span class="status">Projeto aberto</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">LINGUAGEM • CULTURA • CONEXÃO</p>
+      <h1>As palavras aproximam<br><span>as pessoas.</span></h1>
+      <p class="intro-copy">Uma plataforma em construção para ligar português, inglês e francês às línguas nacionais de Angola — com uma base de dados feita com cuidado e participação.</p>
+    </section>
+
+    <section class="translator" id="tradutor" aria-labelledby="translator-title">
+      <div class="section-heading"><div><p class="eyebrow">TRADUÇÃO</p><h2 id="translator-title">O que queres traduzir?</h2></div><span class="database-label"><i></i> Base de dados própria</span></div>
+      <div class="language-row">
+        <label>De<select id="source-language" aria-label="Idioma de origem"></select></label>
+        <button class="swap" id="swap-languages" type="button" aria-label="Trocar idiomas">⇄</button>
+        <label>Para<select id="target-language" aria-label="Idioma de destino"></select></label>
+      </div>
+      <label class="input-label" for="source-text">Texto original</label>
+      <textarea id="source-text" maxlength="500" placeholder="Escreve uma palavra ou expressão..." rows="4"></textarea>
+      <div class="translate-actions"><span id="character-count">0/500</span><button id="translate-button" class="primary-button" type="button">Traduzir <span>→</span></button></div>
+      <div class="result-area" id="result-area" aria-live="polite">
+        <p class="result-caption">TRADUÇÃO</p><p id="translation-result" class="result-text">A tua tradução aparecerá aqui.</p><p id="result-note" class="result-note">Escolhe os idiomas e escreve um texto para começar.</p>
+      </div>
+    </section>
+
+    <section class="language-section" id="idiomas">
+      <div class="section-heading"><div><p class="eyebrow">PRIMEIRA ETAPA</p><h2>Idiomas em desenvolvimento</h2></div><span class="count" id="language-count">—</span></div>
+      <p class="section-copy">O catálogo começa pelas línguas nacionais de Angola. A grafia e as variantes serão documentadas com apoio de falantes e fontes linguísticas.</p>
+      <div id="language-list" class="language-list"></div>
+    </section>
+
+    <section class="contribute-section" id="contribuir">
+      <div><p class="eyebrow">CONSTRUIR EM CONJUNTO</p><h2>Conheces uma tradução?</h2><p>Ajuda a enriquecer o dicionário. As propostas ficam guardadas neste dispositivo e precisam de revisão antes de integrar a base oficial.</p></div>
+      <form id="contribution-form">
+        <label>Palavra ou expressão original<input id="proposal-source" required maxlength="120" placeholder="Ex.: Bom dia"></label>
+        <label>Idioma original<select id="proposal-source-language"></select></label>
+        <label>Tradução proposta<input id="proposal-translation" required maxlength="120" placeholder="Escreve a tradução"></label>
+        <label>Idioma da tradução<select id="proposal-target-language"></select></label>
+        <label>Contexto ou observação<textarea id="proposal-notes" rows="2" maxlength="300" placeholder="Variante, contexto de uso ou fonte (opcional)"></textarea></label>
+        <button class="primary-button" type="submit">Guardar proposta <span>→</span></button>
+        <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">75</span><span>IDIOMAS</span></a><p>Uma língua aproxima. Todas as línguas conectam.</p><small>Versão inicial · Dados em desenvolvimento</small></footer>
+</body>
+</html>
