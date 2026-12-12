@@ -32,6 +32,48 @@
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
+  function closeSidebar() {
+    document.body.classList.remove("sidebar-open");
+    const toggle = $("menu-toggle");
+    const sidebar = $("main-sidebar");
+    if (toggle) {
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Abrir navegação");
+    }
+    if (sidebar) sidebar.setAttribute("aria-hidden", window.matchMedia("(min-width: 901px)").matches ? "false" : "true");
+  }
+
+  function bindSidebar() {
+    const toggle = $("menu-toggle");
+    const close = $("sidebar-close");
+    const backdrop = $("sidebar-backdrop");
+    if (!toggle || !close || !backdrop) return;
+    toggle.addEventListener("click", () => {
+      const opening = !document.body.classList.contains("sidebar-open");
+      document.body.classList.toggle("sidebar-open", opening);
+      toggle.setAttribute("aria-expanded", String(opening));
+      toggle.setAttribute("aria-label", opening ? "Fechar navegação" : "Abrir navegação");
+      $("main-sidebar").setAttribute("aria-hidden", String(!opening && !window.matchMedia("(min-width: 901px)").matches));
+    });
+    close.addEventListener("click", closeSidebar);
+    backdrop.addEventListener("click", closeSidebar);
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeSidebar();
+    });
+    document.querySelectorAll("#main-sidebar [data-nav]").forEach((control) => {
+      control.addEventListener("click", closeSidebar);
+    });
+    window.addEventListener("resize", () => {
+      if (window.matchMedia("(min-width: 901px)").matches) {
+        document.body.classList.remove("sidebar-open");
+        $("main-sidebar").setAttribute("aria-hidden", "false");
+        toggle.setAttribute("aria-expanded", "false");
+      } else if (!document.body.classList.contains("sidebar-open")) {
+        $("main-sidebar").setAttribute("aria-hidden", "true");
+      }
+    });
+  }
+
   function bindNavigation() {
     document.querySelectorAll("[data-nav]").forEach((control) => {
       control.addEventListener("click", () => setPage(control.dataset.nav));
@@ -223,6 +265,7 @@
   }
 
   bindNavigation();
+  bindSidebar();
   bindControls();
   bindCookieNotice();
   loadDatabase();
