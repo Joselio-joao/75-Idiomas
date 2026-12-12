@@ -13,7 +13,7 @@
   let dictionary = [];
 
   function setPage(pageName) {
-    const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto", "termos", "privacidade", "cookies"];
+    const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto", "definicoes", "termos", "privacidade", "cookies"];
     const page = knownPages.includes(pageName) ? pageName : "inicio";
     document.querySelectorAll("[data-page]").forEach((section) => {
       const active = section.dataset.page === page;
@@ -249,6 +249,14 @@
       notice.hidden = true;
       try { localStorage.setItem(COOKIE_NOTICE_KEY, "dismissed"); } catch (_) { /* armazenamento indisponível */ }
     });
+    const resetNotice = $("settings-cookie-reset");
+    if (resetNotice) {
+      resetNotice.addEventListener("click", () => {
+        try { localStorage.removeItem(COOKIE_NOTICE_KEY); } catch (_) { /* armazenamento indisponível */ }
+        notice.hidden = false;
+        setPage("cookies");
+      });
+    }
   }
 
   function bindControls() {
