@@ -14,6 +14,7 @@
   let sidebarScrollY = 0;
 
   function setPage(pageName) {
+    if (document.body.classList.contains("sidebar-open")) closeSidebar();
     const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto", "definicoes", "termos", "privacidade", "cookies"];
     const page = knownPages.includes(pageName) ? pageName : "inicio";
     document.querySelectorAll("[data-page]").forEach((section) => {
