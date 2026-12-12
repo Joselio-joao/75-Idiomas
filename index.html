@@ -7,12 +7,15 @@
   <meta name="description" content="75 Idiomas — preservar, aprender e aproximar as línguas de Angola.">
   <title>75 Idiomas — Línguas de Angola</title>
   <link rel="icon" type="image/svg+xml" href="assets/75-idiomas-mark.svg">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261212-ux2">
   <script src="js/app.js" defer></script>
 </head>
 <body>
   <div class="app-shell">
     <header class="topbar">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir navegação" aria-controls="main-sidebar" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
       <a class="brand" href="#inicio" data-nav="inicio" aria-label="75 Idiomas — Início">
         <img class="brand-logo" src="assets/75-idiomas-mark.svg" alt="">
         <span class="brand-name">75 <b>IDIOMAS</b><small>LÍNGUAS DE ANGOLA</small></span>
@@ -20,12 +23,12 @@
       <div class="topbar-meta"><span class="project-status"><i></i> Projeto em desenvolvimento</span></div>
     </header>
 
-    <div class="workspace">
-      <aside class="sidebar" aria-label="Navegação principal">
+    <button class="sidebar-backdrop" id="sidebar-backdrop" type="button" aria-label="Fechar navegação" tabindex="-1"></button>\n    <div class="workspace">
+      <aside class="sidebar" id="main-sidebar" aria-label="Navegação principal" aria-hidden="true">\n        <button class="sidebar-close" id="sidebar-close" type="button" aria-label="Fechar navegação">×</button>
         <p class="nav-caption">ESPAÇO DE TRABALHO</p>
         <button class="side-link active" type="button" data-nav="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>Início</button>
         <button class="side-link" type="button" data-nav="traduzir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h15m0 0-4-4m4 4-4 4M20 17H5m0 0 4 4m-4-4 4-4"/></svg>Traduzir</button>
-        <button class="side-link" type="button" data-nav="idiomas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22zM4 5.5v13A3.5 3.5 0 0 1 7.5 15H20"/><path d="M9 6h7M9 9h7"/></svg>Idiomas</button>
+        <button class="side-link" type="button" data-nav="idiomas"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 4.3 4.3"/></svg>Idiomas</button>
         <button class="side-link" type="button" data-nav="contribuir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Contribuir</button>
         <button class="side-link" type="button" data-nav="projeto"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7h.01"/></svg>O projeto</button>
         <div class="sidebar-note"><strong>Uma independência.</strong><br>Muitas línguas. Uma identidade.</div>
@@ -134,7 +137,7 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Contribuir</span>
     </button>
     <button class="bottom-link" type="button" data-nav="idiomas" aria-label="Idiomas">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22zM4 5.5v13A3.5 3.5 0 0 1 7.5 15H20"/></svg><span>Idiomas</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 4.3 4.3"/></svg><span>Idiomas</span>
     </button>
     <button class="bottom-link" type="button" data-nav="projeto" aria-label="Projeto">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7h.01"/></svg><span>Projeto</span>
