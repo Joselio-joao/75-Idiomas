@@ -49,7 +49,11 @@
     const toggle = $("menu-toggle");
     const close = $("sidebar-close");
     const backdrop = $("sidebar-backdrop");
-    if (!toggle || !close || !backdrop) return;
+    const sidebar = $("main-sidebar");
+    if (!toggle || !close || !backdrop || !sidebar) return;
+    const desktop = window.matchMedia("(min-width: 901px)").matches;
+    sidebar.setAttribute("aria-hidden", String(!desktop));
+    backdrop.setAttribute("aria-hidden", "true");
     toggle.addEventListener("click", (event) => {
       event.preventDefault();
       event.stopPropagation();
