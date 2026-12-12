@@ -40,7 +40,9 @@
       toggle.setAttribute("aria-expanded", "false");
       toggle.setAttribute("aria-label", "Abrir navegação");
     }
-    if (sidebar) sidebar.setAttribute("aria-hidden", window.matchMedia("(min-width: 901px)").matches ? "false" : "true");
+    if (sidebar) sidebar.setAttribute("aria-hidden", "true");
+    const backdrop = $("sidebar-backdrop");
+    if (backdrop) backdrop.setAttribute("aria-hidden", "true");
   }
 
   function bindSidebar() {
@@ -48,12 +50,15 @@
     const close = $("sidebar-close");
     const backdrop = $("sidebar-backdrop");
     if (!toggle || !close || !backdrop) return;
-    toggle.addEventListener("click", () => {
+    toggle.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
       const opening = !document.body.classList.contains("sidebar-open");
       document.body.classList.toggle("sidebar-open", opening);
       toggle.setAttribute("aria-expanded", String(opening));
       toggle.setAttribute("aria-label", opening ? "Fechar navegação" : "Abrir navegação");
-      $("main-sidebar").setAttribute("aria-hidden", String(!opening && !window.matchMedia("(min-width: 901px)").matches));
+      $("main-sidebar").setAttribute("aria-hidden", String(!opening));
+      backdrop.setAttribute("aria-hidden", String(!opening));
     });
     close.addEventListener("click", closeSidebar);
     backdrop.addEventListener("click", closeSidebar);
