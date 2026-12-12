@@ -11,6 +11,7 @@
 
   let languages = [];
   let dictionary = [];
+  let sidebarScrollY = 0;
 
   function setPage(pageName) {
     const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto", "definicoes", "termos", "privacidade", "cookies"];
@@ -29,20 +30,40 @@
       }
     });
     if (window.location.hash !== "#" + page) history.replaceState(null, "", "#" + page);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function lockPageScroll() {
+    sidebarScrollY = window.scrollY || window.pageYOffset || 0;
+    document.body.style.position = "fixed";
+    document.body.style.top = "-" + sidebarScrollY + "px";
+    document.body.style.left = "0";
+    document.body.style.right = "0";
+    document.body.style.width = "100%";
+  }
+
+  function unlockPageScroll() {
+    document.body.style.position = "";
+    document.body.style.top = "";
+    document.body.style.left = "";
+    document.body.style.right = "";
+    document.body.style.width = "";
+    window.scrollTo(0, sidebarScrollY);
   }
 
   function closeSidebar() {
+    const wasOpen = document.body.classList.contains("sidebar-open");
     document.body.classList.remove("sidebar-open");
     const toggle = $("menu-toggle");
     const sidebar = $("main-sidebar");
+    const backdrop = $("sidebar-backdrop");
     if (toggle) {
       toggle.setAttribute("aria-expanded", "false");
       toggle.setAttribute("aria-label", "Abrir navegação");
     }
     if (sidebar) sidebar.setAttribute("aria-hidden", "true");
-    const backdrop = $("sidebar-backdrop");
     if (backdrop) backdrop.setAttribute("aria-hidden", "true");
+    if (wasOpen) unlockPageScroll();
   }
 
   function bindSidebar() {
@@ -51,34 +72,41 @@
     const backdrop = $("sidebar-backdrop");
     const sidebar = $("main-sidebar");
     if (!toggle || !close || !backdrop || !sidebar) return;
+
     const desktop = window.matchMedia("(min-width: 901px)").matches;
     sidebar.setAttribute("aria-hidden", String(!desktop));
     backdrop.setAttribute("aria-hidden", "true");
+
     toggle.addEventListener("click", (event) => {
       event.preventDefault();
       event.stopPropagation();
-      const opening = !document.body.classList.contains("sidebar-open");
-      document.body.classList.toggle("sidebar-open", opening);
-      toggle.setAttribute("aria-expanded", String(opening));
-      toggle.setAttribute("aria-label", opening ? "Fechar navegação" : "Abrir navegação");
-      $("main-sidebar").setAttribute("aria-hidden", String(!opening));
-      backdrop.setAttribute("aria-hidden", String(!opening));
+      if (document.body.classList.contains("sidebar-open")) {
+        closeSidebar();
+        return;
+      }
+      lockPageScroll();
+      document.body.classList.add("sidebar-open");
+      toggle.setAttribute("aria-expanded", "true");
+      toggle.setAttribute("aria-label", "Fechar navegação");
+      sidebar.setAttribute("aria-hidden", "false");
+      backdrop.setAttribute("aria-hidden", "false");
     });
+
     close.addEventListener("click", closeSidebar);
     backdrop.addEventListener("click", closeSidebar);
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") closeSidebar();
     });
-    document.querySelectorAll("#main-sidebar [data-nav]").forEach((control) => {
+    sidebar.querySelectorAll("[data-nav]").forEach((control) => {
       control.addEventListener("click", closeSidebar);
     });
+
     window.addEventListener("resize", () => {
       if (window.matchMedia("(min-width: 901px)").matches) {
-        document.body.classList.remove("sidebar-open");
-        $("main-sidebar").setAttribute("aria-hidden", "false");
-        toggle.setAttribute("aria-expanded", "false");
+        closeSidebar();
+        sidebar.setAttribute("aria-hidden", "false");
       } else if (!document.body.classList.contains("sidebar-open")) {
-        $("main-sidebar").setAttribute("aria-hidden", "true");
+        sidebar.setAttribute("aria-hidden", "true");
       }
     });
   }
