@@ -52,7 +52,7 @@ Cada entrada futura deverá seguir esta estrutura:
 - `reviewed`: revisto, mas ainda sem validação editorial final.
 - `validated`: validado segundo o processo editorial do projecto.
 
-Uma proposta local do navegador não é uma entrada do dicionário. A versão estática não tem mecanismo de sincronização nem identidade verificada dos revisores.
+As propostas submetidas pela aplicação são registadas como Issues públicas no repositório GitHub. As Issues formam a fila central de revisão; não são automaticamente entradas do dicionário nem traduções validadas. O dicionário publicado continua em `data/dictionary.json`, com histórico de versões no Git. A aplicação não guarda tokens de escrita.
 
 ## Regras editoriais
 
