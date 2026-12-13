@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#171717">
   <meta name="description" content="75 Idiomas — preservar, aprender e aproximar as línguas de Angola.">
   <title>75 Idiomas — Línguas de Angola</title>
-  <link rel="icon" type="image/svg+xml" href="assets/75-idiomas-mark.svg?v=20261213-icon-nav7">
+  <link rel="icon" type="image/svg+xml" href="assets/75-idiomas-mark.svg?v=20261213-sidebar8">
   <link rel="stylesheet" href="css/styles.css?v=20261213-icon-nav7">
   <script src="js/app.js?v=20261213-icon-nav7" defer></script>
 </head>
@@ -16,10 +16,10 @@
       <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir navegação" aria-controls="main-sidebar" aria-expanded="false">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
-      <a class="brand" href="#inicio" data-nav="inicio" aria-label="75 Idiomas — Início">
+      <div class="brand" aria-label="75 Idiomas">
         <img class="brand-logo" src="assets/75-idiomas-mark.svg?v=20261213-icon-nav7" alt="">
         <span class="brand-name">75 <b>IDIOMAS</b><small>LÍNGUAS DE ANGOLA</small></span>
-      </a>
+      </div>
       <div class="topbar-meta"><span class="project-status"><i></i> Projeto em desenvolvimento</span></div>
     </header>
 
@@ -49,11 +49,11 @@
             <h1>As palavras aproximam<br><span>as pessoas.</span></h1>
             <p class="lead">Um espaço para descobrir, registar e valorizar as línguas de Angola — ligando-as ao português, inglês e francês.</p>
           </div>
-          <div class="welcome-line"><div><span class="small-label">75 IDIOMAS</span><h2>Conhecer. Preservar. Partilhar.</h2></div><button class="text-action" type="button" data-nav="traduzir">Abrir tradutor <span>→</span></button></div>
+          <div class="welcome-line"><div><span class="small-label">75 IDIOMAS</span><h2>Conhecer. Preservar. Partilhar.</h2></div></div>
           <div class="overview-grid">
-            <button class="overview-item" type="button" data-nav="traduzir"><span class="overview-number">01</span><strong>Traduzir</strong><span>Pesquisar palavras e expressões na base de dados.</span><em>Começar →</em></button>
-            <button class="overview-item" type="button" data-nav="idiomas"><span class="overview-number">02</span><strong>Explorar idiomas</strong><span>Conhecer o catálogo de línguas nacionais angolanas.</span><em>Ver catálogo →</em></button>
-            <button class="overview-item" type="button" data-nav="contribuir"><span class="overview-number">03</span><strong>Contribuir</strong><span>Registar propostas para futura revisão linguística.</span><em>Participar →</em></button>
+            <div class="overview-item"><span class="overview-number">01</span><strong>Traduzir</strong><span>Pesquisar palavras e expressões na base de dados.</span><em>Começar →</em></div>
+            <div class="overview-item"><span class="overview-number">02</span><strong>Explorar idiomas</strong><span>Conhecer o catálogo de línguas nacionais angolanas.</span><em>Ver catálogo →</em></button>
+            <div class="overview-item"><span class="overview-number">03</span><strong>Contribuir</strong><span>Registar propostas para futura revisão linguística.</span><em>Participar →</em></button>
           </div>
           <div class="section-heading"><div><p class="eyebrow">BASE LINGUÍSTICA</p><h2>Dados com responsabilidade</h2></div><span class="data-indicator"><i></i> Base própria</span></div>
           <p class="section-copy">As traduções só aparecem quando existem registos correspondentes. Uma proposta ainda não é uma tradução validada e não será apresentada como tal.</p>
@@ -154,23 +154,6 @@
     </div>
   </div>
 
-  <nav class="mobile-nav" aria-label="Navegação móvel">
-    <button class="bottom-link active" type="button" data-nav="inicio" aria-label="Início" aria-current="page">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Início</span>
-    </button>
-    <button class="bottom-link" type="button" data-nav="traduzir" aria-label="Traduzir">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h15m0 0-4-4m4 4-4 4M20 17H5m0 0 4 4m-4-4 4-4"/></svg><span>Traduzir</span>
-    </button>
-    <button class="bottom-link create-link" type="button" data-nav="contribuir" aria-label="Contribuir">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Contribuir</span>
-    </button>
-    <button class="bottom-link" type="button" data-nav="idiomas" aria-label="Idiomas">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 4.3 4.3"/></svg><span>Idiomas</span>
-    </button>
-    <button class="bottom-link" type="button" data-nav="projeto" aria-label="Projeto">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7h.01"/></svg><span>Projeto</span>
-    </button>
-  </nav>
   <footer class="site-footer"><span>75 IDIOMAS</span><span>Feito para Angola</span><span>Dados em desenvolvimento</span></footer>
   <aside class="cookie-notice" id="cookie-notice" aria-label="Aviso de cookies" hidden><div><strong>Cookies e armazenamento local</strong><p>Esta versão não usa cookies de publicidade ou análise. Guarda apenas a tua escolha deste aviso no navegador.</p></div><button type="button" class="cookie-dismiss" id="cookie-dismiss">Entendi</button></aside>
 </body>
