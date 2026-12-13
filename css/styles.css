@@ -1134,3 +1134,42 @@ input::placeholder, textarea::placeholder { color: var(--ui-muted) !important; o
   .menu-toggle { width: 36px; height: 36px; flex: 0 0 36px; }
   .workspace { padding-inline: 16px; }
 }
+
+
+/* 75 Idiomas — identidade azul-marinho e vermelho + tradução em dois campos */
+:root {
+  --ui-accent: #c4142b;
+  --ui-accent-soft: #fff0f2;
+  --brand-navy: #071735;
+}
+:root[data-theme="dark"] {
+  --ui-accent: #ff6678;
+  --ui-accent-soft: #35151c;
+  --brand-navy: #f4f6ff;
+}
+.brand-logo { width: 54px !important; height: 42px !important; flex-basis: 54px !important; object-fit: contain; }
+.brand-name, .brand-name b { color: var(--brand-navy) !important; }
+.topbar { border-bottom-color: var(--ui-border) !important; }
+.eyebrow, h1 span, .small-label, .overview-item em, .text-action { color: var(--ui-accent) !important; }
+.primary-button, .cookie-dismiss { background: #c4142b !important; border-color: #c4142b !important; color: #fff !important; }
+:root[data-theme="dark"] .primary-button, :root[data-theme="dark"] .cookie-dismiss { background: #d92b40 !important; border-color: #d92b40 !important; }
+.translation-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin:4px 0 18px; }
+.translation-field { min-width:0; display:flex; flex-direction:column; gap:9px; }
+.translation-field .field-label { margin:0; font-size:12px; font-weight:750; color:var(--ui-text) !important; }
+.translation-field textarea {
+  width:100%; min-height:190px; resize:vertical; padding:15px;
+  border:1px solid var(--ui-border) !important; border-radius:9px !important;
+  background:var(--ui-soft) !important; color:var(--ui-text) !important;
+  font:inherit; font-size:14px; line-height:1.7; outline:none;
+}
+.translation-field textarea:focus { border-color:var(--ui-accent) !important; }
+.translation-field textarea[readonly] { cursor:text; opacity:1; }
+.field-meta { display:flex; justify-content:space-between; gap:10px; color:var(--ui-muted); font-size:10px; }
+.translated-field textarea { border-left:3px solid var(--ui-accent) !important; }
+.input-footer { align-items:center; }
+.input-footer .result-note { flex:1; min-width:0; }
+@media(max-width:680px) {
+  .translation-fields { grid-template-columns:1fr; gap:16px; }
+  .translation-field textarea { min-height:150px; }
+  .brand-logo { width:48px !important; flex-basis:48px !important; }
+}

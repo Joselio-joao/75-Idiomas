@@ -7,8 +7,8 @@
   <meta name="description" content="75 Idiomas — preservar, aprender e aproximar as línguas de Angola.">
   <title>75 Idiomas — Línguas de Angola</title>
   <link rel="icon" type="image/svg+xml" href="assets/75-idiomas-mark.svg">
-  <link rel="stylesheet" href="css/styles.css?v=20261213-estuda-ui5">
-  <script src="js/app.js?v=20261213-estuda-ui5" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261213-dual-brand6">
+  <script src="js/app.js?v=20261213-dual-brand6" defer></script>
 </head>
 <body>
   <div class="app-shell">
@@ -68,12 +68,19 @@
               <button class="swap-button" id="swap-languages" type="button" aria-label="Trocar idiomas">⇄</button>
               <label>Para<select id="target-language" aria-label="Idioma de destino"></select></label>
             </div>
-            <label class="field-label" for="source-text">Texto a traduzir</label>
-            <textarea id="source-text" maxlength="500" rows="5" placeholder="Escreve uma palavra, expressão ou frase..."></textarea>
-            <div class="input-footer"><span id="character-count">0 / 500</span><button class="primary-button" id="translate-button" type="button">Pesquisar tradução <span>→</span></button></div>
-            <div class="translation-output" aria-live="polite">
-              <p class="eyebrow">RESULTADO</p><p id="translation-result" class="result-text">A tradução aparecerá aqui.</p><p id="result-note" class="result-note">Seleciona os idiomas e introduz o texto.</p>
+            <div class="translation-fields">
+              <div class="translation-field">
+                <label class="field-label" for="source-text">Texto a traduzir</label>
+                <textarea id="source-text" maxlength="500" rows="7" placeholder="Escreve aqui o texto original..."></textarea>
+                <div class="field-meta"><span id="character-count">0 / 500</span><span>Texto original</span></div>
+              </div>
+              <div class="translation-field translated-field">
+                <label class="field-label" for="translated-text">Texto traduzido</label>
+                <textarea id="translated-text" rows="7" placeholder="A tradução aparecerá aqui..." readonly aria-live="polite"></textarea>
+                <div class="field-meta"><span id="translation-state">À espera de tradução</span><span>Resultado</span></div>
+              </div>
             </div>
+            <div class="input-footer"><span id="result-note" class="result-note">Selecciona os idiomas e introduz o texto original.</span><button class="primary-button" id="translate-button" type="button">Traduzir <span>→</span></button></div>
           </div>
           <p class="subtle-note">A pesquisa desta versão é exacta e depende das entradas existentes no ficheiro de dados. Textos longos e tradução automática serão fases futuras.</p>
         </section>

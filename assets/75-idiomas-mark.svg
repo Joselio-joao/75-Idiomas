@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
-<title id="title">75 Idiomas — livro e diálogo</title>
-<rect x="4" y="4" width="120" height="120" rx="27" fill="#171717"/>
-<path d="M20 28h88v53c0 9-7 16-16 16H36c-9 0-16-7-16-16z" fill="none" stroke="#C49A35" stroke-width="4.5" stroke-linejoin="round"/>
-<path d="M20 42h88M20 81h88" fill="none" stroke="#F2D77F" stroke-width="2.5" opacity=".75"/>
-<text x="64" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="45" font-weight="800" letter-spacing="-4" fill="#F2D77F">75</text>
-<path d="M39 105h50M49 113h30" stroke="#C49A35" stroke-width="3.5" stroke-linecap="round"/>
-<path d="M100 22h8v8" fill="none" stroke="#F2D77F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" role="img" aria-labelledby="title">
+<title id="title">75 — 75 Idiomas</title>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M34 76 C49 21 89 13 143 27 C196 41 230 35 264 3 C251 51 219 65 171 57 C112 47 65 47 34 76Z" fill="#071735"/>
+  <path d="M22 113 C43 58 83 49 139 63 C193 76 232 69 263 20 C252 76 217 91 169 84 C106 75 55 82 22 113Z" fill="#C4142B"/>
+  <path d="M59 174 L91 112 L140 70 L113 158Z" fill="#071735"/>
+  <path d="M151 52 H259 C255 67 242 78 221 78 H184 L174 106 C193 94 215 93 236 102 C260 113 270 139 257 159 C244 179 211 184 184 173 C168 167 157 156 151 142 L177 137 C185 154 204 163 220 155 C235 148 236 128 223 118 C207 106 184 112 165 126 L141 133Z" fill="#071735" stroke="none"/>
+</g>
 </svg>
