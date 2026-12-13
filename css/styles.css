@@ -619,3 +619,20 @@ h1 span,.eyebrow,.small-label,.overview-item em,.principle-row span{color:#b51f2
 @media(max-width:900px){
   :root[data-theme="dark"] #main-sidebar{background:#101010!important;border-color:#333!important}
 }
+
+
+/* Separação consistente entre frames de informação */
+.overview-item,
+.language-item,
+.settings-row,
+.roadmap li,
+.database-proposal{
+  margin-block-end:6px;
+}
+.overview-item,
+.language-item,
+.settings-row,
+.roadmap li,
+.database-proposal{
+  padding-block-end:6px;
+}
