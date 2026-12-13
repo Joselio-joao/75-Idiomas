@@ -28,13 +28,13 @@ jobs:
           node-version: 22
       - name: Validate and add reviewed entry
         env:
-          ENTRY_JSON: ${{ inputs.entry_json }}
-          ISSUE_NUMBER: ${{ inputs.issue_number }}
+          ENTRY_JSON: \${{ inputs.entry_json }}
+          ISSUE_NUMBER: \${{ inputs.issue_number }}
         run: |
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
-          if (!/^\\d+$/.test(process.env.ISSUE_NUMBER || '')) throw new Error('Número de Issue inválido.');
-const entry = JSON.parse(process.env.ENTRY_JSON);
+          if (!/^\d+$/.test(process.env.ISSUE_NUMBER || '')) throw new Error('Número de Issue inválido.');
+          const entry = JSON.parse(process.env.ENTRY_JSON);
           const languages = JSON.parse(fs.readFileSync('data/languages.json', 'utf8'));
           const dictionary = JSON.parse(fs.readFileSync('data/dictionary.json', 'utf8'));
           const known = new Set(languages.map(item => item.code));
@@ -58,17 +58,17 @@ const entry = JSON.parse(process.env.ENTRY_JSON);
       - name: Open pull request for publication
         uses: peter-evans/create-pull-request@v7
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          branch: data/reviewed-entry-${{ inputs.issue_number }}
+          token: \${{ secrets.GITHUB_TOKEN }}
+          branch: data/reviewed-entry-\${{ inputs.issue_number }}
           delete-branch: true
-          commit-message: "data: add reviewed dictionary entry from issue #${{ inputs.issue_number }}"
-          title: "Publicar entrada linguística revista — Issue #${{ inputs.issue_number }}"
+          commit-message: "data: add reviewed dictionary entry from issue #\${{ inputs.issue_number }}"
+          title: "Publicar entrada linguística revista — Issue #\${{ inputs.issue_number }}"
           body: |
             Entrada preparada pelo fluxo de revisão manual.
 
-            - Issue de origem: #${{ inputs.issue_number }}
-            - O registo exige estado `validated`, fonte e idiomas existentes.
-            - A publicação depende da revisão deste PR e da sua integração em `main`.
+            - Issue de origem: #\${{ inputs.issue_number }}
+            - O registo exige estado \`validated\`, fonte e idiomas existentes.
+            - A publicação depende da revisão deste PR e da sua integração em \`main\`.
 
             Não integrar sem confirmar a fonte e a validação linguística.
           add-paths: data/dictionary.json
