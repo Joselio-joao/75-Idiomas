@@ -404,3 +404,18 @@ body{overscroll-behavior-y:none}
   html{scroll-behavior:auto!important}
   .page,#main-sidebar,#sidebar-backdrop,.mobile-nav .bottom-link{animation:none!important;transition:none!important}
 }
+
+/* GitHub-backed linguistic proposal registry */
+.database-panel{max-width:760px;margin:28px 0 0;padding-top:22px;border-top:1px solid var(--line)}
+.database-panel-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.database-panel-heading h2{margin:4px 0 0;font-size:19px;letter-spacing:-.35px}
+.database-panel .section-copy{margin:10px 0 8px}
+.database-panel .data-indicator{white-space:nowrap}
+.database-panel .data-indicator.connected{color:var(--green-2)}
+.database-proposals{display:grid;margin:8px 0 16px}
+.database-proposal{display:grid;gap:5px;padding:13px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.database-proposal strong{font-size:12px;font-weight:650}
+.database-proposal span{font-size:10px;color:var(--muted)}
+.database-proposal:hover strong{color:var(--green-2)}
+.database-panel>.text-action{display:inline-block;margin-top:2px}
+@media(max-width:640px){.database-panel-heading{align-items:flex-start;flex-direction:column;gap:9px}}
