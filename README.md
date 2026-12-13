@@ -114,7 +114,11 @@ A aplicação é uma fundação funcional de front-end. O dicionário começa va
 
 A aplicação inclui páginas informativas de Termos e Condições, Privacidade e Política de Cookies. Nesta versão não existem cookies de publicidade, análise ou rastreamento. O aviso de cookies guarda apenas a preferência de fecho em localStorage; as propostas linguísticas são registadas como Issues públicas no GitHub. Estas páginas descrevem o comportamento técnico actual e devem ser revistas juridicamente antes de uma utilização institucional ou comercial.
 
-## 10. Verificações automáticas
+## 10. Revisão e publicação de propostas
+
+O procedimento de revisão humana e publicação assistida do dicionário está documentado em [docs/REVIEW-WORKFLOW.md](docs/REVIEW-WORKFLOW.md). A publicação gera um pull request; não altera directamente a versão principal nem faz deploy.
+
+## 11. Verificações automáticas
 
 Antes de integrar alterações, executar com Node.js 22:
 
