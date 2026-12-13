@@ -7,8 +7,8 @@
   <meta name="description" content="75 Idiomas — preservar, aprender e aproximar as línguas de Angola.">
   <title>75 Idiomas — Línguas de Angola</title>
   <link rel="icon" type="image/svg+xml" href="assets/75-idiomas-mark.svg">
-  <link rel="stylesheet" href="css/styles.css?v=20261213-redwhite1">
-  <script src="js/app.js?v=20261212-motion4" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261213-theme-toggle2">
+  <script src="js/app.js?v=20261213-theme-toggle2" defer></script>
 </head>
 <body>
   <div class="app-shell">
@@ -127,10 +127,8 @@
         <section class="page legal-page" id="page-definicoes" data-page="definicoes" hidden>
           <div class="page-heading compact"><p class="eyebrow">PREFERÊNCIAS</p><h1>Definições</h1><p class="lead">Controla as preferências guardadas neste navegador.</p></div>
           <div class="settings-content">
-            <section class="settings-row"><div><h2>Aviso de cookies</h2><p>Reabre o aviso informativo para consultares a utilização de cookies e armazenamento local.</p></div><button class="secondary-button" id="settings-cookie-reset" type="button">Gerir aviso</button></section>
-            <section class="settings-row"><div><h2>Privacidade e dados</h2><p>Consulta como as propostas e preferências são guardadas neste dispositivo.</p></div><button class="secondary-button" type="button" data-nav="privacidade">Ver política</button></section>
-            <section class="settings-row"><div><h2>Termos de utilização</h2><p>Consulta as regras de utilização e as condições do projecto.</p></div><button class="secondary-button" type="button" data-nav="termos">Ler termos</button></section>
-            <section class="settings-row"><div><h2>Política de cookies</h2><p>Consulta os detalhes sobre armazenamento local e cookies.</p></div><button class="secondary-button" type="button" data-nav="cookies">Ler política</button></section>
+            <section class="settings-row theme-setting"><div><h2>Aparência</h2><p>Escolhe o tema da aplicação. A tua preferência fica guardada neste dispositivo.</p></div><label class="theme-select-label" for="theme-select"><span>Tema</span><select id="theme-select" class="theme-select"><option value="light">Modo claro</option><option value="dark">Modo escuro</option></select></label></section>
+            <section class="settings-row"><div><h2>Aviso de cookies</h2><p>Volta a apresentar o aviso informativo sobre o armazenamento local.</p></div><button class="secondary-button" id="settings-cookie-reset" type="button">Reabrir aviso</button></section>
           </div>
         </section>
         <section class="page legal-page" id="page-termos" data-page="termos" hidden>
@@ -166,7 +164,7 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7h.01"/></svg><span>Projeto</span>
     </button>
   </nav>
-  <footer class="site-footer"><span>75 IDIOMAS</span><span>Feito para Angola</span><span>Dados em desenvolvimento</span><nav class="legal-links" aria-label="Informações legais"><button type="button" data-nav="termos">Termos e condições</button><button type="button" data-nav="privacidade">Privacidade</button><button type="button" data-nav="cookies">Cookies</button></nav></footer>
-  <aside class="cookie-notice" id="cookie-notice" aria-label="Aviso de cookies" hidden><div><strong>Cookies e armazenamento local</strong><p>Esta versão não usa cookies de publicidade ou análise. Guarda apenas a tua escolha deste aviso no navegador. <button type="button" class="cookie-policy-link" data-nav="cookies">Saber mais</button></p></div><button type="button" class="cookie-dismiss" id="cookie-dismiss">Entendi</button></aside>
+  <footer class="site-footer"><span>75 IDIOMAS</span><span>Feito para Angola</span><span>Dados em desenvolvimento</span></footer>
+  <aside class="cookie-notice" id="cookie-notice" aria-label="Aviso de cookies" hidden><div><strong>Cookies e armazenamento local</strong><p>Esta versão não usa cookies de publicidade ou análise. Guarda apenas a tua escolha deste aviso no navegador.</p></div><button type="button" class="cookie-dismiss" id="cookie-dismiss">Entendi</button></aside>
 </body>
 </html>
