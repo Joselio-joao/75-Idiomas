@@ -261,7 +261,7 @@
       "**Estado inicial:** pendente de revisão. Esta proposta não é uma tradução validada.",
       "**Origem:** formulário público do 75 Idiomas."
     ].join("\n");
-    const url = "https://github.com/" + GITHUB_REPO + "/issues/new?title="
+    const url = "https://github.com/" + GITHUB_REPO + "/issues/new?template=proposta-linguistica.md&title="
       + encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
     $("form-feedback").textContent = "A abrir o GitHub para confirmares a criação pública da proposta…";
     window.location.assign(url);
