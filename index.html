@@ -93,10 +93,16 @@
             <label>Tradução proposta<input id="proposal-translation" required maxlength="120" placeholder="Escreve a tradução proposta"></label>
             <label>Idioma da tradução<select id="proposal-target-language" required></select></label>
             <label class="full-field">Contexto, variante ou fonte<textarea id="proposal-notes" rows="3" maxlength="500" placeholder="Indica o contexto de uso, a região ou a fonte, se conhecida."></textarea></label>
-            <button class="primary-button" type="submit">Guardar proposta <span>→</span></button>
+            <button class="primary-button" type="submit">Enviar para revisão <span>→</span></button>
             <p class="form-feedback full-field" id="form-feedback" aria-live="polite"></p>
           </form>
-          <div class="privacy-note"><strong>Transparência:</strong> nesta versão, as propostas são guardadas apenas no navegador deste dispositivo. Não são enviadas para uma base central nem ficam visíveis para outros utilizadores.</div>
+          <div class="privacy-note"><strong>Base central no GitHub:</strong> ao enviar, a aplicação prepara uma proposta pública no repositório. A submissão é concluída no GitHub e exige conta. Não incluas dados pessoais ou informação confidencial.</div>
+          <div class="database-panel">
+            <div class="database-panel-heading"><div><p class="eyebrow">REGISTO CENTRAL</p><h2>Propostas da comunidade</h2></div><span id="database-connection" class="data-indicator">A ligar ao GitHub…</span></div>
+            <p id="database-summary" class="section-copy">A consultar o registo público de propostas.</p>
+            <div id="database-proposals" class="database-proposals" aria-live="polite"><p class="empty-state">A carregar propostas…</p></div>
+            <a class="text-action" href="https://github.com/Joselio-joao/75-Idiomas/issues" target="_blank" rel="noopener noreferrer">Abrir base de propostas no GitHub →</a>
+          </div>
         </section>
 
         <section class="page" id="page-projeto" data-page="projeto" hidden>
