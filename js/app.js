@@ -3,6 +3,7 @@
 
   const DATA_PATH = "data/";
   const COOKIE_NOTICE_KEY = "75idiomas-cookie-notice-v1";
+  const THEME_KEY = "75idiomas-theme-v1";
   const GITHUB_REPO = "Joselio-joao/75-Idiomas";
   const GITHUB_ISSUES_API = "https://api.github.com/search/issues?q=" + encodeURIComponent("repo:" + GITHUB_REPO + " is:issue in:title \"[75 Idiomas] Proposta linguística\"") + "&sort=created&order=desc&per_page=8";
   const $ = (id) => document.getElementById(id);
@@ -351,6 +352,23 @@
     }
   }
 
+  function applyTheme(theme) {
+    const selected = theme === "dark" ? "dark" : "light";
+    document.documentElement.dataset.theme = selected;
+    document.documentElement.style.colorScheme = selected;
+    const selector = $("theme-select");
+    if (selector && selector.value !== selected) selector.value = selected;
+    try { localStorage.setItem(THEME_KEY, selected); } catch (_) { /* armazenamento indisponível */ }
+  }
+
+  function bindThemeControl() {
+    let saved = "light";
+    try { saved = localStorage.getItem(THEME_KEY) || "light"; } catch (_) { /* usa o tema claro */ }
+    applyTheme(saved);
+    const selector = $("theme-select");
+    if (selector) selector.addEventListener("change", () => applyTheme(selector.value));
+  }
+
   function bindCookieNotice() {
     const notice = $("cookie-notice");
     const dismiss = $("cookie-dismiss");
@@ -367,7 +385,6 @@
       resetNotice.addEventListener("click", () => {
         try { localStorage.removeItem(COOKIE_NOTICE_KEY); } catch (_) { /* armazenamento indisponível */ }
         notice.hidden = false;
-        setPage("cookies");
       });
     }
   }
@@ -388,6 +405,7 @@
   bindNavigation();
   bindSidebar();
   bindControls();
+  bindThemeControl();
   bindCookieNotice();
   loadDatabase();
   loadGitHubProposals();
