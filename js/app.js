@@ -178,7 +178,10 @@
   }
 
   function renderMessage(title, detail) {
-    $("translation-result").textContent = title;
+    const output = $("translated-text");
+    const state = $("translation-state");
+    if (output) output.value = title;
+    if (state) state.textContent = title === "Tradução não encontrada." ? "Sem correspondência" : "Resultado da pesquisa";
     $("result-note").textContent = detail;
   }
 
