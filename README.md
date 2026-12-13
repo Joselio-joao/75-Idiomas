@@ -65,7 +65,7 @@ Tecnologias: HTML5, CSS3 e JavaScript puro.
 
 ### Propostas
 
-O GitHub funciona como base de dados inicial: `languages.json` e `dictionary.json` são os registos centrais versionados; cada proposta enviada pela aplicação abre uma Issue pública no repositório. A aplicação consulta a API pública do GitHub para mostrar as propostas mais recentes. A submissão final é confirmada no GitHub pelo utilizador; não existe token privado no navegador. As propostas permanecem pendentes até revisão humana.
+O GitHub funciona como base de dados inicial: `languages.json` e `dictionary.json` são os registos centrais versionados; cada proposta enviada pela aplicação abre uma Issue pública no repositório. A aplicação consulta a API pública do GitHub para mostrar as propostas mais recentes. A submissão final é confirmada no GitHub pelo utilizador; não existe token privado no navegador. Como o repositório é público, as Issues e os dados versionados podem ser vistos e reutilizados por terceiros. As propostas permanecem pendentes até revisão humana.
 
 ## 5. Qualidade e segurança dos dados
 
