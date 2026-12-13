@@ -195,7 +195,10 @@
     const query = normalize(input);
     const entry = dictionary.find((item) => {
       const translations = item.translations || {};
-      return normalize(translations[sourceCode]) === query && Boolean(translations[targetCode]);
+      const hasVerifiedSource = item.source && typeof item.source === "object"
+        && String(item.source.reference || "").trim();
+      return item.status === "validated" && hasVerifiedSource
+        && normalize(translations[sourceCode]) === query && Boolean(translations[targetCode]);
     });
     if (!entry) {
       renderMessage("Tradução não encontrada.", "Esta combinação ainda não existe na base de dados. Podes registar uma proposta na área Contribuir.");
@@ -236,12 +239,21 @@
       createdAt: new Date().toISOString()
     };
     if (!proposal.source || !proposal.translation) return;
+    const knownCodes = new Set(languages.map((language) => language.code));
+    if (!knownCodes.has(proposal.sourceLanguage) || !knownCodes.has(proposal.targetLanguage)) {
+      $("form-feedback").textContent = "Seleciona idiomas existentes no catálogo.";
+      return;
+    }
     if (proposal.sourceLanguage === proposal.targetLanguage) {
       $("form-feedback").textContent = "Escolhe dois idiomas diferentes.";
       return;
     }
     try {
       const proposals = readProposals();
+      if (proposals.length >= 1000) {
+        $("form-feedback").textContent = "Limite local de propostas atingido. Exporta ou remove dados antes de continuar.";
+        return;
+      }
       proposals.push(proposal);
       localStorage.setItem(PROPOSALS_KEY, JSON.stringify(proposals));
       $("form-feedback").textContent = "Proposta guardada neste dispositivo. Ainda não foi enviada para uma base central.";
