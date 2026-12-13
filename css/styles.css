@@ -1238,3 +1238,47 @@ input::placeholder, textarea::placeholder { color: var(--ui-muted) !important; o
   .sidebar .side-link { width:48px !important; min-width:48px !important; }
   .brand-logo { width:52px !important; height:42px !important; flex-basis:52px !important; }
 }
+
+
+/* Navegação única: sidebar como ponto principal de acesso */
+.overview-item {
+  cursor:default !important;
+  pointer-events:none;
+  transform:none !important;
+}
+.overview-item:hover {
+  background:transparent !important;
+  border-bottom-color:var(--ui-border) !important;
+  box-shadow:none !important;
+}
+.database-proposal {
+  display:flex;
+  width:100%;
+  text-align:left;
+  font:inherit;
+  cursor:pointer;
+  color:var(--ui-text) !important;
+  background:transparent !important;
+  border:0 !important;
+  border-bottom:1px solid var(--ui-border) !important;
+  border-radius:0 !important;
+  padding:14px 0 !important;
+}
+.database-proposal:hover {
+  color:var(--ui-accent) !important;
+  background:transparent !important;
+}
+#open-proposals {
+  appearance:none;
+  border:0;
+  padding:0;
+  background:transparent;
+  color:var(--ui-accent);
+  font:inherit;
+  font-weight:650;
+  cursor:pointer;
+}
+#open-proposals:hover { text-decoration:underline; }
+.sidebar .side-link[title] { position:relative; }
+.sidebar .side-link:focus-visible { outline-offset:2px; }
+.mobile-nav, .bottom-nav { display:none !important; }
