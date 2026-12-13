@@ -113,3 +113,15 @@ A aplicação é uma fundação funcional de front-end. O dicionário começa va
 ## 9. Termos, privacidade e cookies
 
 A aplicação inclui páginas informativas de Termos e Condições, Privacidade e Política de Cookies. Nesta versão não existem cookies de publicidade, análise ou rastreamento. O aviso de cookies guarda apenas a preferência de fecho em localStorage; as propostas linguísticas também permanecem localmente no navegador. Estas páginas descrevem o comportamento técnico actual e devem ser revistas juridicamente antes de uma utilização institucional ou comercial.
+
+## 10. Verificações automáticas
+
+Antes de integrar alterações, executar com Node.js 22:
+
+```bash
+node scripts/validate-data.mjs
+node --check js/app.js
+node --test scripts/test-quality.mjs
+```
+
+O GitHub Actions executa as mesmas verificações em pull requests para `main`. Os testes verificam a integridade do catálogo e do dicionário, colisões de nomes/aliases, estados de revisão, referências de origem e destinos da navegação. Uma tradução só é apresentada pelo tradutor quando está marcada como `validated` e tem uma referência de fonte.
