@@ -636,3 +636,105 @@ h1 span,.eyebrow,.small-label,.overview-item em,.principle-row span{color:#b51f2
 .database-proposal{
   padding-block-end:6px;
 }
+
+
+/* Sincronização integral dos elementos com o tema seleccionado */
+:root{
+  color-scheme:light;
+  --surface:#fff;
+  --surface-raised:#fff;
+  --surface-muted:#f7f7f7;
+  --text-primary:#171717;
+  --text-secondary:#626262;
+  --border-color:#e5e5e5;
+  --accent-color:#b51f2b;
+  --accent-soft:#fff0f1;
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --surface:#101010;
+  --surface-raised:#181818;
+  --surface-muted:#222;
+  --text-primary:#fff;
+  --text-secondary:#c4c4c4;
+  --border-color:#383838;
+  --accent-color:#ff707a;
+  --accent-soft:#35191d;
+}
+html,body,.app-shell,#main-content,.workspace,
+.page,.legal-page,.page-heading,.overview-grid,
+.project-details,.settings-content,.legal-content{
+  background-color:var(--surface);
+  color:var(--text-primary);
+}
+.topbar,.sidebar,.mobile-nav,.translator,.translation-output,
+.cookie-notice,.settings-row,.database-panel,.project-statement{
+  background-color:var(--surface-raised);
+  color:var(--text-primary);
+  border-color:var(--border-color);
+}
+h1,h2,h3,h4,strong,b,.brand,.brand-name,.result-text,
+.overview-item,.language-item strong,.roadmap li strong,
+.project-details strong,.legal-content h2,.settings-row h2,
+.cookie-notice strong,.sidebar-note strong{
+  color:var(--text-primary);
+}
+p,.lead,.section-copy,.subtle-note,.result-note,
+.legal-content p,.settings-row p,.language-item span,
+.roadmap li span,.roadmap li small,.project-details span,
+.project-status,.nav-caption,.sidebar-note,.data-indicator,
+.input-footer>span,.theme-select-label,.catalog-count{
+  color:var(--text-secondary);
+}
+.eyebrow,h1 span,.small-label,.overview-item em,
+.principle-row span,.text-action,.side-link svg,
+.side-link.active svg,.mobile-nav .bottom-link.create-link{
+  color:var(--accent-color);
+}
+.overview-item,.language-item,.roadmap li,.settings-row,
+.database-proposal,.welcome-line,.principle-row,
+.translation-output,.privacy-note,.project-statement,
+.site-footer,.sidebar-note{
+  border-color:var(--border-color);
+}
+.overview-item:hover,.side-link:hover,.side-link.active,
+.mobile-nav .bottom-link:hover,.mobile-nav .bottom-link.active,
+.secondary-button:hover{
+  background-color:var(--accent-soft);
+  color:var(--text-primary);
+}
+.side-link,.mobile-nav .bottom-link{color:var(--text-secondary)}
+.translator,.search-field,.contribution-form input,
+.contribution-form select,.contribution-form textarea,
+.language-controls select,#source-text,.theme-select,.secondary-button{
+  background-color:var(--surface-muted);
+  color:var(--text-primary);
+  border-color:var(--border-color);
+}
+input,textarea,select{color:var(--text-primary)}
+input::placeholder,textarea::placeholder{color:var(--text-secondary);opacity:.8}
+.primary-button,.cookie-dismiss{background:var(--accent-color);color:#fff}
+.swap-button{background:var(--surface-muted);color:var(--accent-color);border-color:var(--border-color)}
+.cookie-notice p{color:var(--text-secondary)}
+:focus-visible{outline-color:var(--accent-color)}
+.brand-name small{color:var(--text-secondary)}
+.project-status i,.data-indicator i{background:var(--accent-color)}
+:root[data-theme="dark"] .brand-logo{filter:brightness(0) invert(1)}
+:root[data-theme="dark"] .menu-toggle{color:#fff;border-color:var(--border-color)}
+:root[data-theme="dark"] .theme-select option,
+:root[data-theme="dark"] select option,
+:root[data-theme="dark"] select optgroup{
+  background:#181818;color:#fff;
+}
+:root[data-theme="dark"] .mobile-nav{
+  box-shadow:0 5px 22px rgba(0,0,0,.4);
+}
+:root[data-theme="dark"] .primary-button:hover,
+:root[data-theme="dark"] .cookie-dismiss:hover{background:#d93643}
+@media(prefers-reduced-motion:no-preference){
+  body,.topbar,.sidebar,.mobile-nav,.translator,.cookie-notice,
+  .settings-row,.overview-item,.side-link,.bottom-link,
+  input,textarea,select,button{
+    transition:background-color .18s ease,color .18s ease,border-color .18s ease;
+  }
+}
