@@ -69,3 +69,11 @@ test("HTML does not contain the exposed literal newline escape defect", () => {
   const literalNewline = String.fromCharCode(92) + "n    <div class=";
   assert.ok(!html.includes(literalNewline));
 });
+
+
+test("contribution interface points to the shared GitHub registry", () => {
+  assert.ok(html.includes("database-proposals"));
+  assert.ok(html.includes("https://github.com/Joselio-joao/75-Idiomas/issues"));
+  assert.ok(html.includes("Enviar para revisão"));
+  assert.ok(!html.includes("Guardar proposta"));
+});
