@@ -66,5 +66,6 @@ test("navigation targets resolve to an existing page", () => {
 });
 
 test("HTML does not contain the exposed literal newline escape defect", () => {
-  assert.ok(!html.includes("\\n    <div class=\\"workspace\\""));
+  const literalNewline = String.fromCharCode(92) + "n    <div class=";
+  assert.ok(!html.includes(literalNewline));
 });
