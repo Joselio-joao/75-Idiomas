@@ -2,7 +2,6 @@
 name: Proposta linguística — 75 Idiomas
 about: Registar uma palavra ou expressão para revisão comunitária
 title: "[75 Idiomas] Proposta linguística"
-labels: ["proposta-linguistica"]
 assignees: []
 ---
 
