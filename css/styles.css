@@ -1575,3 +1575,7 @@ html[data-theme="dark"] .section-copy,html[data-theme="dark"] .principle-row{bor
   .mobile-nav .bottom-link,.mobile-nav .bottom-link span{font-size:8px}
 }
 @media(prefers-reduced-motion:reduce){.sidebar{transition:none}}
+
+@media(max-width:900px){
+  .mobile-nav{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
+}
