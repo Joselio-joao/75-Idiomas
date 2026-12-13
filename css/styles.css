@@ -1173,3 +1173,68 @@ input::placeholder, textarea::placeholder { color: var(--ui-muted) !important; o
   .translation-field textarea { min-height:150px; }
   .brand-logo { width:48px !important; flex-basis:48px !important; }
 }
+
+
+/* Marca 75: o símbolo mantém sempre as cores oficiais, sem inversão por tema */
+.brand-logo {
+  width:58px !important;
+  height:46px !important;
+  flex:0 0 58px !important;
+  object-fit:contain;
+  filter:none !important;
+  opacity:1 !important;
+  mix-blend-mode:normal !important;
+}
+:root[data-theme="dark"] .brand-logo { filter:none !important; }
+:root[data-theme="dark"] { --brand-navy:#071735; }
+.brand-name, .brand-name b { color:var(--ui-text) !important; }
+
+/* Navegação lateral compacta: apenas ícones, com nomes acessíveis e tooltips */
+.workspace { grid-template-columns:76px minmax(0,1fr) !important; }
+.sidebar {
+  width:76px !important;
+  min-width:76px !important;
+  padding:14px 8px !important;
+  align-items:center !important;
+  gap:7px !important;
+}
+.sidebar .nav-caption, .sidebar .sidebar-note { display:none !important; }
+.sidebar .side-link {
+  width:48px !important;
+  min-width:48px !important;
+  height:46px !important;
+  min-height:46px !important;
+  padding:0 !important;
+  margin:0 auto !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:0 !important;
+  overflow:hidden;
+  white-space:nowrap;
+  font-size:0 !important;
+  line-height:0 !important;
+  border-radius:10px !important;
+}
+.sidebar .side-link svg {
+  display:block !important;
+  width:21px !important;
+  height:21px !important;
+  min-width:21px !important;
+  margin:0 !important;
+  color:currentColor !important;
+  stroke:currentColor !important;
+}
+.sidebar .sidebar-close {
+  align-self:center;
+  margin:0 0 8px !important;
+}
+@media(max-width:900px) {
+  .workspace { grid-template-columns:1fr !important; }
+  .sidebar {
+    width:76px !important;
+    min-width:76px !important;
+  }
+  .sidebar .side-link { width:48px !important; min-width:48px !important; }
+  .brand-logo { width:52px !important; height:42px !important; flex-basis:52px !important; }
+}
