@@ -2,8 +2,9 @@
   "use strict";
 
   const DATA_PATH = "data/";
-  const PROPOSALS_KEY = "75idiomas-proposals-v1";
   const COOKIE_NOTICE_KEY = "75idiomas-cookie-notice-v1";
+  const GITHUB_REPO = "Joselio-joao/75-Idiomas";
+  const GITHUB_ISSUES_API = "https://api.github.com/search/issues?q=" + encodeURIComponent("repo:" + GITHUB_REPO + " is:issue in:title \"[75 Idiomas] Proposta linguística\"") + "&sort=created&order=desc&per_page=8";
   const $ = (id) => document.getElementById(id);
   const normalize = (value) => String(value || "")
     .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
@@ -11,9 +12,11 @@
 
   let languages = [];
   let dictionary = [];
+  let sidebarScrollY = 0;
 
   function setPage(pageName) {
-    const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto", "termos", "privacidade", "cookies"];
+    if (document.body.classList.contains("sidebar-open")) closeSidebar();
+    const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto", "definicoes", "termos", "privacidade", "cookies"];
     const page = knownPages.includes(pageName) ? pageName : "inicio";
     document.querySelectorAll("[data-page]").forEach((section) => {
       const active = section.dataset.page === page;
@@ -29,47 +32,83 @@
       }
     });
     if (window.location.hash !== "#" + page) history.replaceState(null, "", "#" + page);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function lockPageScroll() {
+    sidebarScrollY = window.scrollY || window.pageYOffset || 0;
+    document.body.style.position = "fixed";
+    document.body.style.top = "-" + sidebarScrollY + "px";
+    document.body.style.left = "0";
+    document.body.style.right = "0";
+    document.body.style.width = "100%";
+  }
+
+  function unlockPageScroll() {
+    document.body.style.position = "";
+    document.body.style.top = "";
+    document.body.style.left = "";
+    document.body.style.right = "";
+    document.body.style.width = "";
+    window.scrollTo(0, sidebarScrollY);
   }
 
   function closeSidebar() {
+    const wasOpen = document.body.classList.contains("sidebar-open");
     document.body.classList.remove("sidebar-open");
     const toggle = $("menu-toggle");
     const sidebar = $("main-sidebar");
+    const backdrop = $("sidebar-backdrop");
     if (toggle) {
       toggle.setAttribute("aria-expanded", "false");
       toggle.setAttribute("aria-label", "Abrir navegação");
     }
-    if (sidebar) sidebar.setAttribute("aria-hidden", window.matchMedia("(min-width: 901px)").matches ? "false" : "true");
+    if (sidebar) sidebar.setAttribute("aria-hidden", "true");
+    if (backdrop) backdrop.setAttribute("aria-hidden", "true");
+    if (wasOpen) unlockPageScroll();
   }
 
   function bindSidebar() {
     const toggle = $("menu-toggle");
     const close = $("sidebar-close");
     const backdrop = $("sidebar-backdrop");
-    if (!toggle || !close || !backdrop) return;
-    toggle.addEventListener("click", () => {
-      const opening = !document.body.classList.contains("sidebar-open");
-      document.body.classList.toggle("sidebar-open", opening);
-      toggle.setAttribute("aria-expanded", String(opening));
-      toggle.setAttribute("aria-label", opening ? "Fechar navegação" : "Abrir navegação");
-      $("main-sidebar").setAttribute("aria-hidden", String(!opening && !window.matchMedia("(min-width: 901px)").matches));
+    const sidebar = $("main-sidebar");
+    if (!toggle || !close || !backdrop || !sidebar) return;
+
+    const desktop = window.matchMedia("(min-width: 901px)").matches;
+    sidebar.setAttribute("aria-hidden", String(!desktop));
+    backdrop.setAttribute("aria-hidden", "true");
+
+    toggle.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      if (document.body.classList.contains("sidebar-open")) {
+        closeSidebar();
+        return;
+      }
+      lockPageScroll();
+      document.body.classList.add("sidebar-open");
+      toggle.setAttribute("aria-expanded", "true");
+      toggle.setAttribute("aria-label", "Fechar navegação");
+      sidebar.setAttribute("aria-hidden", "false");
+      backdrop.setAttribute("aria-hidden", "false");
     });
+
     close.addEventListener("click", closeSidebar);
     backdrop.addEventListener("click", closeSidebar);
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") closeSidebar();
     });
-    document.querySelectorAll("#main-sidebar [data-nav]").forEach((control) => {
+    sidebar.querySelectorAll("[data-nav]").forEach((control) => {
       control.addEventListener("click", closeSidebar);
     });
+
     window.addEventListener("resize", () => {
       if (window.matchMedia("(min-width: 901px)").matches) {
-        document.body.classList.remove("sidebar-open");
-        $("main-sidebar").setAttribute("aria-hidden", "false");
-        toggle.setAttribute("aria-expanded", "false");
+        closeSidebar();
+        sidebar.setAttribute("aria-hidden", "false");
       } else if (!document.body.classList.contains("sidebar-open")) {
-        $("main-sidebar").setAttribute("aria-hidden", "true");
+        sidebar.setAttribute("aria-hidden", "true");
       }
     });
   }
@@ -157,7 +196,10 @@
     const query = normalize(input);
     const entry = dictionary.find((item) => {
       const translations = item.translations || {};
-      return normalize(translations[sourceCode]) === query && Boolean(translations[targetCode]);
+      const hasVerifiedSource = item.source && typeof item.source === "object"
+        && String(item.source.reference || "").trim();
+      return item.status === "validated" && hasVerifiedSource
+        && normalize(translations[sourceCode]) === query && Boolean(translations[targetCode]);
     });
     if (!entry) {
       renderMessage("Tradução não encontrada.", "Esta combinação ainda não existe na base de dados. Podes registar uma proposta na área Contribuir.");
@@ -177,15 +219,6 @@
     translate();
   }
 
-  function readProposals() {
-    try {
-      const saved = JSON.parse(localStorage.getItem(PROPOSALS_KEY) || "[]");
-      return Array.isArray(saved) ? saved : [];
-    } catch (_) {
-      return [];
-    }
-  }
-
   function saveProposal(event) {
     event.preventDefault();
     const proposal = {
@@ -193,25 +226,105 @@
       sourceLanguage: $("proposal-source-language").value,
       translation: $("proposal-translation").value.trim(),
       targetLanguage: $("proposal-target-language").value,
-      notes: $("proposal-notes").value.trim(),
-      status: "pending-review",
-      createdAt: new Date().toISOString()
+      notes: $("proposal-notes").value.trim()
     };
     if (!proposal.source || !proposal.translation) return;
+    const knownCodes = new Set(languages.map((language) => language.code));
+    if (!knownCodes.has(proposal.sourceLanguage) || !knownCodes.has(proposal.targetLanguage)) {
+      $("form-feedback").textContent = "Seleciona idiomas existentes no catálogo.";
+      return;
+    }
     if (proposal.sourceLanguage === proposal.targetLanguage) {
       $("form-feedback").textContent = "Escolhe dois idiomas diferentes.";
       return;
     }
+
+    const languageName = (code) => languages.find((language) => language.code === code)?.name || code;
+    const title = "[75 Idiomas] Proposta linguística: " + proposal.source.slice(0, 70);
+    const body = [
+      "## Palavra ou expressão original",
+      proposal.source,
+      "",
+      "## Idioma original",
+      languageName(proposal.sourceLanguage) + " (" + proposal.sourceLanguage + ")",
+      "",
+      "## Tradução proposta",
+      proposal.translation,
+      "",
+      "## Idioma da tradução",
+      languageName(proposal.targetLanguage) + " (" + proposal.targetLanguage + ")",
+      "",
+      "## Contexto, variante ou fonte",
+      proposal.notes || "Não indicado.",
+      "",
+      "---",
+      "**Estado inicial:** pendente de revisão. Esta proposta não é uma tradução validada.",
+      "**Origem:** formulário público do 75 Idiomas."
+    ].join("\n");
+    const url = "https://github.com/" + GITHUB_REPO + "/issues/new?template=proposta-linguistica.md&title="
+      + encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
+    $("form-feedback").textContent = "A abrir o GitHub para confirmares a criação pública da proposta…";
+    window.location.assign(url);
+  }
+
+  function renderDatabaseProposals(items, totalCount) {
+    const list = $("database-proposals");
+    const summary = $("database-summary");
+    const connection = $("database-connection");
+    if (!list || !summary || !connection) return;
+    connection.textContent = "GitHub ligado";
+    connection.classList.add("connected");
+    summary.textContent = totalCount + " propostas registadas no repositório. A lista apresenta as mais recentes.";
+    list.replaceChildren();
+    if (!items.length) {
+      const empty = document.createElement("p");
+      empty.className = "empty-state";
+      empty.textContent = "Ainda não existem propostas registadas. Sê o primeiro a contribuir.";
+      list.append(empty);
+      return;
+    }
+    items.forEach((item) => {
+      const row = document.createElement("a");
+      row.className = "database-proposal";
+      row.href = item.html_url;
+      row.target = "_blank";
+      row.rel = "noopener noreferrer";
+      const title = document.createElement("strong");
+      title.textContent = item.title.replace(/^\[75 Idiomas\]\s*/i, "");
+      const meta = document.createElement("span");
+      const state = item.state === "open" ? "Pendente" : "Fechada";
+      const date = new Date(item.created_at);
+      meta.textContent = state + " · " + date.toLocaleDateString("pt-PT") + " · " + (item.user?.login || "Contribuidor");
+      row.append(title, meta);
+      list.append(row);
+    });
+  }
+
+  async function loadGitHubProposals() {
+    const connection = $("database-connection");
+    const summary = $("database-summary");
+    const list = $("database-proposals");
     try {
-      const proposals = readProposals();
-      proposals.push(proposal);
-      localStorage.setItem(PROPOSALS_KEY, JSON.stringify(proposals));
-      $("form-feedback").textContent = "Proposta guardada neste dispositivo. Ainda não foi enviada para uma base central.";
-      event.currentTarget.reset();
-      $("proposal-source-language").value = "pt";
-      $("proposal-target-language").value = "umbundu";
-    } catch (_) {
-      $("form-feedback").textContent = "Não foi possível guardar. Verifica o espaço disponível no navegador.";
+      const response = await fetch(GITHUB_ISSUES_API, {
+        headers: { Accept: "application/vnd.github+json" },
+        cache: "no-store"
+      });
+      if (!response.ok) throw new Error("GitHub API indisponível (" + response.status + ").");
+      const data = await response.json();
+      renderDatabaseProposals(data.items || [], Number(data.total_count || 0));
+    } catch (error) {
+      if (connection) connection.textContent = "Ligação indisponível";
+      if (summary) summary.textContent = "Não foi possível consultar agora o registo central. Podes abrir o repositório directamente.";
+      if (list) {
+        list.replaceChildren();
+        const link = document.createElement("a");
+        link.href = "https://github.com/" + GITHUB_REPO + "/issues";
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Consultar propostas no GitHub";
+        list.append(link);
+      }
+      console.warn(error);
     }
   }
 
@@ -249,6 +362,14 @@
       notice.hidden = true;
       try { localStorage.setItem(COOKIE_NOTICE_KEY, "dismissed"); } catch (_) { /* armazenamento indisponível */ }
     });
+    const resetNotice = $("settings-cookie-reset");
+    if (resetNotice) {
+      resetNotice.addEventListener("click", () => {
+        try { localStorage.removeItem(COOKIE_NOTICE_KEY); } catch (_) { /* armazenamento indisponível */ }
+        notice.hidden = false;
+        setPage("cookies");
+      });
+    }
   }
 
   function bindControls() {
@@ -269,5 +390,6 @@
   bindControls();
   bindCookieNotice();
   loadDatabase();
+  loadGitHubProposals();
   setPage(window.location.hash.slice(1) || "inicio");
 })();

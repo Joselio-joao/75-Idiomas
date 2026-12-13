@@ -21,3 +21,7 @@ jobs:
           node-version: 22
       - name: Validate linguistic data
         run: node scripts/validate-data.mjs
+      - name: Check JavaScript syntax
+        run: node --check js/app.js
+      - name: Run quality tests
+        run: node --test scripts/test-quality.mjs

@@ -29,7 +29,7 @@ A navegação principal contém cinco áreas:
 - **Início:** apresentação, acesso rápido e princípios de qualidade.
 - **Traduzir:** pesquisa exacta entre idiomas seleccionados.
 - **Idiomas:** catálogo pesquisável das línguas nacionais em documentação.
-- **Contribuir:** formulário local de propostas linguísticas.
+- **Contribuir:** formulário ligado à fila pública de propostas no GitHub.
 - **Projeto:** missão, origem do nome e etapas de desenvolvimento.
 
 Em ecrãs pequenos, a navegação usa a barra móvel do Estuda+: painel flutuante de cinco posições, ícones SVG, estado activo, foco acessível e área segura do dispositivo. O atalho central leva directamente a Contribuir. Em ecrãs maiores, mantém-se a navegação lateral. A estrutura modular e a separação entre interface, dados e lógica inspiram-se no EarthTrend AI.
@@ -65,7 +65,7 @@ Tecnologias: HTML5, CSS3 e JavaScript puro.
 
 ### Propostas
 
-Na versão estática, as propostas são guardadas no `localStorage` do navegador. Não são enviadas para o GitHub nem partilhadas com outros utilizadores. Não existe ainda autenticação, API ou base de dados central.
+O GitHub funciona como base de dados inicial: `languages.json` e `dictionary.json` são os registos centrais versionados; cada proposta enviada pela aplicação abre uma Issue pública no repositório. A aplicação consulta a API pública do GitHub para mostrar as propostas mais recentes. A submissão final é confirmada no GitHub pelo utilizador; não existe token privado no navegador. Como o repositório é público, as Issues e os dados versionados podem ser vistos e reutilizados por terceiros. As propostas permanecem pendentes até revisão humana.
 
 ## 5. Qualidade e segurança dos dados
 
@@ -102,7 +102,7 @@ O validador verifica a estrutura JSON, identificadores duplicados, idiomas de re
 1. Estrutura funcional, navegação e modelo de dados.
 2. Inventário linguístico documentado e revisto.
 3. Dicionário inicial com entradas verificadas.
-4. API e PostgreSQL para dados partilhados, contas e fluxo de revisão.
+4. Evoluir o fluxo de revisão e, quando necessário, migrar para uma API e PostgreSQL para contas e dados privados.
 5. Áudio, pronúncia, pesquisa avançada e ferramentas de aprendizagem.
 
 ## Estado actual
@@ -112,4 +112,20 @@ A aplicação é uma fundação funcional de front-end. O dicionário começa va
 
 ## 9. Termos, privacidade e cookies
 
-A aplicação inclui páginas informativas de Termos e Condições, Privacidade e Política de Cookies. Nesta versão não existem cookies de publicidade, análise ou rastreamento. O aviso de cookies guarda apenas a preferência de fecho em localStorage; as propostas linguísticas também permanecem localmente no navegador. Estas páginas descrevem o comportamento técnico actual e devem ser revistas juridicamente antes de uma utilização institucional ou comercial.
+A aplicação inclui páginas informativas de Termos e Condições, Privacidade e Política de Cookies. Nesta versão não existem cookies de publicidade, análise ou rastreamento. O aviso de cookies guarda apenas a preferência de fecho em localStorage; as propostas linguísticas são registadas como Issues públicas no GitHub. Estas páginas descrevem o comportamento técnico actual e devem ser revistas juridicamente antes de uma utilização institucional ou comercial.
+
+## 10. Revisão e publicação de propostas
+
+O procedimento de revisão humana e publicação assistida do dicionário está documentado em [docs/REVIEW-WORKFLOW.md](docs/REVIEW-WORKFLOW.md). A publicação gera um pull request; não altera directamente a versão principal nem faz deploy.
+
+## 11. Verificações automáticas
+
+Antes de integrar alterações, executar com Node.js 22:
+
+```bash
+node scripts/validate-data.mjs
+node --check js/app.js
+node --test scripts/test-quality.mjs
+```
+
+O GitHub Actions executa as mesmas verificações em pull requests para `main`. Os testes verificam a integridade do catálogo e do dicionário, colisões de nomes/aliases, estados de revisão, referências de origem e destinos da navegação. Uma tradução só é apresentada pelo tradutor quando está marcada como `validated` e tem uma referência de fonte.
