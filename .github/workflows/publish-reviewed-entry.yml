@@ -33,7 +33,8 @@ jobs:
         run: |
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
-          const entry = JSON.parse(process.env.ENTRY_JSON);
+          if (!/^\\d+$/.test(process.env.ISSUE_NUMBER || '')) throw new Error('Número de Issue inválido.');
+const entry = JSON.parse(process.env.ENTRY_JSON);
           const languages = JSON.parse(fs.readFileSync('data/languages.json', 'utf8'));
           const dictionary = JSON.parse(fs.readFileSync('data/dictionary.json', 'utf8'));
           const known = new Set(languages.map(item => item.code));
