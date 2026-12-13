@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Consultar o catálogo e o dicionário
+    url: https://github.com/Joselio-joao/75-Idiomas/tree/main/data
+    about: Os dados publicados e o histórico de alterações estão no repositório.
