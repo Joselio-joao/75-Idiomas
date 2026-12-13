@@ -288,11 +288,10 @@
       return;
     }
     items.forEach((item) => {
-      const row = document.createElement("a");
+      const row = document.createElement("button");
+      row.type = "button";
       row.className = "database-proposal";
-      row.href = item.html_url;
-      row.target = "_blank";
-      row.rel = "noopener noreferrer";
+      row.addEventListener("click", () => window.open(item.html_url, "_blank", "noopener,noreferrer"));
       const title = document.createElement("strong");
       title.textContent = item.title.replace(/^\[75 Idiomas\]\s*/i, "");
       const meta = document.createElement("span");
@@ -321,11 +320,11 @@
       if (summary) summary.textContent = "Não foi possível consultar agora o registo central. Podes abrir o repositório directamente.";
       if (list) {
         list.replaceChildren();
-        const link = document.createElement("a");
-        link.href = "https://github.com/" + GITHUB_REPO + "/issues";
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
+        const link = document.createElement("button");
+        link.type = "button";
+        link.className = "database-proposal";
         link.textContent = "Consultar propostas no GitHub";
+        link.addEventListener("click", () => window.open("https://github.com/" + GITHUB_REPO + "/issues", "_blank", "noopener,noreferrer"));
         list.append(link);
       }
       console.warn(error);
@@ -393,6 +392,8 @@
   }
 
   function bindControls() {
+    const proposalsButton = $("open-proposals");
+    if (proposalsButton) proposalsButton.addEventListener("click", () => window.open("https://github.com/" + GITHUB_REPO + "/issues", "_blank", "noopener,noreferrer"));
     $("translate-button").addEventListener("click", translate);
     $("swap-languages").addEventListener("click", swapLanguages);
     $("source-text").addEventListener("input", (event) => {
