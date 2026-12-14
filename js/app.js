@@ -478,6 +478,9 @@
     const selected = theme === "dark" ? "dark" : "light";
     document.documentElement.dataset.theme = selected;
     document.documentElement.style.colorScheme = selected;
+    document.querySelectorAll("[data-logo]").forEach((logo) => {
+      logo.src = "assets/75-idiomas-logo-" + (selected === "dark" ? "dark" : "light") + ".svg?v=20261214-identity24";
+    });
     const selector = $("theme-select");
     if (selector && selector.value !== selected) selector.value = selected;
     try { localStorage.setItem(THEME_KEY, selected); } catch (_) { /* armazenamento indisponível */ }
