@@ -128,7 +128,7 @@
     let previousY = Math.max(0, window.scrollY || 0);
     let ticking = false;
     let typing = false;
-    const threshold = 7;
+    const threshold = 1;
 
     const hide = () => document.body.classList.add("mobile-nav-hidden");
     const show = () => {
@@ -138,11 +138,11 @@
     const onScroll = () => {
       const currentY = Math.max(0, window.scrollY || 0);
       const delta = currentY - previousY;
-      if (currentY < 24) {
-        show();
-      } else if (Math.abs(delta) >= threshold) {
-        if (delta < 0) hide();
-        else if (!typing) show();
+
+      if (Math.abs(delta) >= threshold) {
+        // Descer: esconder. Subir: revelar. Mantém o estado entre movimentos.
+        if (delta > 0) hide();
+        else show();
       }
       previousY = currentY;
       ticking = false;
@@ -177,8 +177,8 @@
     document.addEventListener("focusout", (event) => {
       if (!isTextEntry(event.target)) return;
       window.setTimeout(() => {
+        // Não revelar ao fechar o teclado: só o movimento contrário pode revelar.
         typing = isTextEntry(document.activeElement);
-        if (!typing) show();
       }, 0);
     });
   }
