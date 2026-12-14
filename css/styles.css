@@ -1766,3 +1766,23 @@ html[data-theme="dark"] .mobile-nav .bottom-link.active{background:rgba(255,90,1
 @media(prefers-reduced-motion:reduce){
   .mobile-nav{transition:none!important}
 }
+
+
+/* Restaura o estilo anterior da navegação inferior; mantém apenas o controlo direccional. */
+@media(max-width:900px){
+  .mobile-nav{
+    background:rgba(255,255,255,.98)!important;
+    border:1px solid #E1E7F0!important;
+    border-radius:18px!important;
+    box-shadow:0 7px 24px rgba(7,23,53,.14)!important;
+    -webkit-backdrop-filter:none!important;
+    backdrop-filter:none!important;
+  }
+  .mobile-nav .bottom-link.active{background:#FCEDEF!important}
+  html[data-theme="dark"] .mobile-nav{
+    background:rgba(29,28,31,.98)!important;
+    border-color:#34343A!important;
+    box-shadow:0 7px 24px rgba(0,0,0,.28)!important;
+  }
+  html[data-theme="dark"] .mobile-nav .bottom-link.active{background:#3A1D22!important}
+}
