@@ -125,10 +125,14 @@
   function bindSmartMobileNavigation() {
     const nav = document.querySelector(".mobile-nav");
     if (!nav) return;
+
     let previousY = Math.max(0, window.scrollY || 0);
-    let ticking = false;
+    let accumulated = 0;
+    let lastDirection = 0;
     let typing = false;
-    const threshold = 1;
+    let ticking = false;
+    const HIDE_DISTANCE = 14;
+    const SHOW_DISTANCE = 22;
 
     const hide = () => document.body.classList.add("mobile-nav-hidden");
     const show = () => {
@@ -138,13 +142,30 @@
     const onScroll = () => {
       const currentY = Math.max(0, window.scrollY || 0);
       const delta = currentY - previousY;
-
-      if (Math.abs(delta) >= threshold) {
-        // Descer: esconder. Subir: revelar. Mantém o estado entre movimentos.
-        if (delta > 0) hide();
-        else show();
-      }
       previousY = currentY;
+
+      // No topo, a navegação permanece acessível.
+      if (currentY <= 2) {
+        accumulated = 0;
+        lastDirection = 0;
+        show();
+        ticking = false;
+        return;
+      }
+
+      if (Math.abs(delta) >= 0.5) {
+        const direction = delta < 0 ? -1 : 1; // subir = -1; descer = +1
+        if (direction !== lastDirection) {
+          accumulated = 0;
+          lastDirection = direction;
+        }
+        accumulated += Math.abs(delta);
+
+        // Esconder ao subir exige um movimento mínimo contínuo.
+        if (direction === -1 && accumulated >= HIDE_DISTANCE) hide();
+        // Só revelar ao descer após um movimento contrário mais deliberado.
+        if (direction === 1 && accumulated >= SHOW_DISTANCE) show();
+      }
       ticking = false;
     };
 
@@ -177,8 +198,8 @@
     document.addEventListener("focusout", (event) => {
       if (!isTextEntry(event.target)) return;
       window.setTimeout(() => {
-        // Não revelar ao fechar o teclado: só o movimento contrário pode revelar.
         typing = isTextEntry(document.activeElement);
+        // Não reabrir automaticamente: a direção oposta deve ser percorrida.
       }, 0);
     });
   }
