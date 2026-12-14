@@ -1473,7 +1473,7 @@ html[data-theme="dark"] .app-shell,html[data-theme="dark"] .workspace,
 html[data-theme="dark"] .main-column,html[data-theme="dark"] #main-content{background:#171719;color:#F2F0F2}
 html[data-theme="dark"] .sidebar{background:#101012;border-color:#34343A}
 html[data-theme="dark"] .sidebar .brand{background:transparent}
-html[data-theme="dark"] .sidebar .brand-logo{background:#FFFFFF;border-radius:4px}
+html[data-theme="dark"] .sidebar .brand-logo{background:transparent!important;border-radius:0!important;filter:none!important}
 html[data-theme="dark"] .sidebar .brand-name{color:#F7F4F5}
 html[data-theme="dark"] .sidebar .brand-name small{color:#B9B1B4}
 html[data-theme="dark"] .sidebar .nav-caption{color:#B5A1A5}
