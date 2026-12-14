@@ -121,6 +121,68 @@
     window.addEventListener("hashchange", () => setPage(window.location.hash.slice(1)));
   }
 
+
+  function bindSmartMobileNavigation() {
+    const nav = document.querySelector(".mobile-nav");
+    if (!nav) return;
+    let previousY = Math.max(0, window.scrollY || 0);
+    let ticking = false;
+    let typing = false;
+    const threshold = 7;
+
+    const hide = () => document.body.classList.add("mobile-nav-hidden");
+    const show = () => {
+      if (!typing) document.body.classList.remove("mobile-nav-hidden");
+    };
+
+    const onScroll = () => {
+      const currentY = Math.max(0, window.scrollY || 0);
+      const delta = currentY - previousY;
+      if (currentY < 24) {
+        show();
+      } else if (Math.abs(delta) >= threshold) {
+        if (delta < 0) hide();
+        else if (!typing) show();
+      }
+      previousY = currentY;
+      ticking = false;
+    };
+
+    window.addEventListener("scroll", () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(onScroll);
+      }
+    }, { passive: true });
+
+    const isTextEntry = (element) => {
+      if (!(element instanceof HTMLElement)) return false;
+      if (element.isContentEditable || element.tagName === "TEXTAREA") return true;
+      if (element.tagName !== "INPUT") return false;
+      return !["button", "checkbox", "radio", "submit", "reset", "range", "color", "file"].includes((element.type || "text").toLowerCase());
+    };
+
+    document.addEventListener("focusin", (event) => {
+      if (isTextEntry(event.target)) {
+        typing = true;
+        hide();
+      }
+    });
+    document.addEventListener("input", (event) => {
+      if (isTextEntry(event.target)) {
+        typing = true;
+        hide();
+      }
+    });
+    document.addEventListener("focusout", (event) => {
+      if (!isTextEntry(event.target)) return;
+      window.setTimeout(() => {
+        typing = isTextEntry(document.activeElement);
+        if (!typing) show();
+      }, 0);
+    });
+  }
+
   function groupedLanguages() {
     return [
       { label: "Idiomas de partida", items: languages.filter((item) => item.group === "base") },
@@ -407,6 +469,7 @@
   }
 
   bindNavigation();
+  bindSmartMobileNavigation();
   bindSidebar();
   bindControls();
   bindThemeControl();
