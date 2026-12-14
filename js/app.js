@@ -126,53 +126,90 @@
     const nav = document.querySelector(".mobile-nav");
     if (!nav) return;
 
-    let previousY = Math.max(0, window.scrollY || 0);
-    let direction = 0;
-    let distance = 0;
     let typing = false;
-    let framePending = false;
-    const HIDE_AFTER = 12;
-    const SHOW_AFTER = 24;
-    const NOISE = 0.75;
+    let touchStartY = null;
+    let touchLastY = null;
+    let touchDirection = 0;
+    let touchDistance = 0;
+    let wheelDirection = 0;
+    let wheelDistance = 0;
+    const GESTURE_THRESHOLD = 22;
+    const WHEEL_THRESHOLD = 28;
 
     const hide = () => document.body.classList.add("mobile-nav-hidden");
     const show = () => {
       if (!typing) document.body.classList.remove("mobile-nav-hidden");
     };
 
-    const onScroll = () => {
-      const y = Math.max(0, window.scrollY || 0);
-      const delta = y - previousY;
-      previousY = y;
-
-      if (y <= 2) {
-        direction = 0;
-        distance = 0;
-        show();
-        framePending = false;
+    const applyGesture = (fingerDelta, source) => {
+      if (Math.abs(fingerDelta) < 0.5) return;
+      // O dedo sobe: esconder. O dedo desce: mostrar.
+      const nextDirection = fingerDelta < 0 ? -1 : 1;
+      if (source === "touch") {
+        if (nextDirection !== touchDirection) {
+          touchDirection = nextDirection;
+          touchDistance = 0;
+        }
+        touchDistance += Math.abs(fingerDelta);
+        if (touchDistance >= GESTURE_THRESHOLD) {
+          if (touchDirection < 0) hide();
+          else show();
+        }
         return;
       }
-
-      if (Math.abs(delta) > NOISE) {
-        // scrollY a aumentar = gesto de deslizar para cima (descer a página).
-        // scrollY a diminuir = gesto de deslizar para baixo (subir a página).
-        const nextDirection = delta > 0 ? 1 : -1;
-        if (nextDirection !== direction) {
-          direction = nextDirection;
-          distance = 0;
-        }
-        distance += Math.abs(delta);
-
-        if (direction === 1 && distance >= HIDE_AFTER) hide();
-        if (direction === -1 && distance >= SHOW_AFTER) show();
+      if (nextDirection !== wheelDirection) {
+        wheelDirection = nextDirection;
+        wheelDistance = 0;
       }
-      framePending = false;
+      wheelDistance += Math.abs(fingerDelta);
+      if (wheelDistance >= WHEEL_THRESHOLD) {
+        // Roda para baixo = esconder; roda para cima = mostrar.
+        if (wheelDirection < 0) hide();
+        else show();
+      }
     };
 
-    window.addEventListener("scroll", () => {
-      if (!framePending) {
-        framePending = true;
-        window.requestAnimationFrame(onScroll);
+    document.addEventListener("touchstart", (event) => {
+      if (!event.touches || event.touches.length !== 1) {
+        touchStartY = touchLastY = null;
+        touchDirection = 0;
+        touchDistance = 0;
+        return;
+      }
+      touchStartY = touchLastY = event.touches[0].clientY;
+      touchDirection = 0;
+      touchDistance = 0;
+    }, { passive: true });
+
+    document.addEventListener("touchmove", (event) => {
+      if (typing || touchLastY === null || !event.touches || event.touches.length !== 1) return;
+      const currentY = event.touches[0].clientY;
+      const delta = currentY - touchLastY;
+      touchLastY = currentY;
+      applyGesture(delta, "touch");
+    }, { passive: true });
+
+    const resetTouch = () => {
+      touchStartY = touchLastY = null;
+      touchDirection = 0;
+      touchDistance = 0;
+    };
+    document.addEventListener("touchend", resetTouch, { passive: true });
+    document.addEventListener("touchcancel", resetTouch, { passive: true });
+
+    window.addEventListener("wheel", (event) => {
+      if (typing) return;
+      // deltaY positivo é rolagem para baixo; negativo é rolagem para cima.
+      const delta = Math.abs(event.deltaY) < 0.5 ? 0 : event.deltaY;
+      if (!delta) return;
+      if (Math.sign(delta) !== wheelDirection) {
+        wheelDirection = Math.sign(delta);
+        wheelDistance = 0;
+      }
+      wheelDistance += Math.abs(delta);
+      if (wheelDistance >= WHEEL_THRESHOLD) {
+        if (wheelDirection > 0) hide();
+        else show();
       }
     }, { passive: true });
 
@@ -199,7 +236,7 @@
       if (!isTextEntry(event.target)) return;
       window.setTimeout(() => {
         typing = isTextEntry(document.activeElement);
-        // Sair do campo não mostra a barra; exige o gesto oposto completo.
+        // Sair do campo nunca mostra a navegação automaticamente.
       }, 0);
     });
   }
