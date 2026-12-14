@@ -127,12 +127,13 @@
     if (!nav) return;
 
     let previousY = Math.max(0, window.scrollY || 0);
-    let accumulated = 0;
-    let lastDirection = 0;
+    let direction = 0;
+    let distance = 0;
     let typing = false;
-    let ticking = false;
-    const HIDE_DISTANCE = 14;
-    const SHOW_DISTANCE = 22;
+    let framePending = false;
+    const HIDE_AFTER = 12;
+    const SHOW_AFTER = 24;
+    const NOISE = 0.75;
 
     const hide = () => document.body.classList.add("mobile-nav-hidden");
     const show = () => {
@@ -140,38 +141,37 @@
     };
 
     const onScroll = () => {
-      const currentY = Math.max(0, window.scrollY || 0);
-      const delta = currentY - previousY;
-      previousY = currentY;
+      const y = Math.max(0, window.scrollY || 0);
+      const delta = y - previousY;
+      previousY = y;
 
-      // No topo, a navegação permanece acessível.
-      if (currentY <= 2) {
-        accumulated = 0;
-        lastDirection = 0;
+      if (y <= 2) {
+        direction = 0;
+        distance = 0;
         show();
-        ticking = false;
+        framePending = false;
         return;
       }
 
-      if (Math.abs(delta) >= 0.5) {
-        const direction = delta < 0 ? -1 : 1; // subir = -1; descer = +1
-        if (direction !== lastDirection) {
-          accumulated = 0;
-          lastDirection = direction;
+      if (Math.abs(delta) > NOISE) {
+        // scrollY a aumentar = gesto de deslizar para cima (descer a página).
+        // scrollY a diminuir = gesto de deslizar para baixo (subir a página).
+        const nextDirection = delta > 0 ? 1 : -1;
+        if (nextDirection !== direction) {
+          direction = nextDirection;
+          distance = 0;
         }
-        accumulated += Math.abs(delta);
+        distance += Math.abs(delta);
 
-        // Esconder ao subir exige um movimento mínimo contínuo.
-        if (direction === -1 && accumulated >= HIDE_DISTANCE) hide();
-        // Só revelar ao descer após um movimento contrário mais deliberado.
-        if (direction === 1 && accumulated >= SHOW_DISTANCE) show();
+        if (direction === 1 && distance >= HIDE_AFTER) hide();
+        if (direction === -1 && distance >= SHOW_AFTER) show();
       }
-      ticking = false;
+      framePending = false;
     };
 
     window.addEventListener("scroll", () => {
-      if (!ticking) {
-        ticking = true;
+      if (!framePending) {
+        framePending = true;
         window.requestAnimationFrame(onScroll);
       }
     }, { passive: true });
@@ -199,7 +199,7 @@
       if (!isTextEntry(event.target)) return;
       window.setTimeout(() => {
         typing = isTextEntry(document.activeElement);
-        // Não reabrir automaticamente: a direção oposta deve ser percorrida.
+        // Sair do campo não mostra a barra; exige o gesto oposto completo.
       }, 0);
     });
   }
