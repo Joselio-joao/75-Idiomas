@@ -84,6 +84,6 @@ test("contribution interface points to the shared GitHub registry", () => {
 
 test("mobile navigation uses three destinations and dark drawer stays dark", () => {
   assert.match(css, /grid-template-columns:\s*repeat\(3,minmax\(0,1fr\)\)/);
-  assert.match(css, /html\[data-theme="dark"\] \.sidebar\{background:rgba\(18,17,20,\.97\)!important\}/);
-  assert.match(css, /html\[data-theme="dark"\] \.topbar \.menu-toggle\{background:#242326!important/);
+  assert.ok(css.includes('html[data-theme="dark"] .sidebar{background:rgba(18,17,20,.97)!important;border-color:#34343A!important}'));
+  assert.ok(css.includes('html[data-theme="dark"] .topbar .menu-toggle{background:#242326!important'));
 });
