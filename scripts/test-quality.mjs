@@ -6,7 +6,7 @@ const read = (path) => readFile(new URL(path, import.meta.url), "utf8");
 const languages = JSON.parse(await read("../data/languages.json"));
 const dictionary = JSON.parse(await read("../data/dictionary.json"));
 const html = await read("../index.html");
-const css = await read("../css/styles.css");
+const css = (await Promise.all(["01-core-and-legacy.css", "02-visual-system.css", "03-identity-and-navigation.css", "04-glass-and-motion.css"].map((file) => read("../css/" + file)))).join("\n");
 const app = await read("../js/app.js");
 const normalize = (value) => String(value).normalize("NFD").replace(/\p{M}/gu, "").trim().toLocaleLowerCase("pt");
 
@@ -131,4 +131,18 @@ test("gesture tracker respects threshold, direction changes and explicit reset",
   tracker.reset();
   assert.equal(tracker.push(10), true);
   assert.deepEqual(calls, ["negative", "positive", "positive"]);
+});
+
+
+test("stylesheets are split into ordered layers without loading the legacy monolith", () => {
+  const paths = [...html.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)].map((match) => match[1].split("?")[0]);
+  assert.deepEqual(paths, [
+    "css/01-core-and-legacy.css",
+    "css/02-visual-system.css",
+    "css/03-identity-and-navigation.css",
+    "css/04-glass-and-motion.css"
+  ]);
+  assert.ok(!html.includes("css/styles.css"));
+  assert.ok(css.includes("Navegação inferior inteligente"));
+  assert.ok(css.includes("Separação consistente entre frames de informação"));
 });
