@@ -6,6 +6,7 @@ const read = (path) => readFile(new URL(path, import.meta.url), "utf8");
 const languages = JSON.parse(await read("../data/languages.json"));
 const dictionary = JSON.parse(await read("../data/dictionary.json"));
 const html = await read("../index.html");
+const css = await read("../css/styles.css");
 const app = await read("../js/app.js");
 const normalize = (value) => String(value).normalize("NFD").replace(/\p{M}/gu, "").trim().toLocaleLowerCase("pt");
 
@@ -78,4 +79,11 @@ test("contribution interface points to the shared GitHub registry", () => {
   assert.ok(app.includes('issues/new?template=proposta-linguistica.md&title='));
   assert.ok(html.includes("Enviar para revisão"));
   assert.ok(!html.includes("Guardar proposta"));
+});
+
+
+test("mobile navigation uses three destinations and dark drawer stays dark", () => {
+  assert.match(css, /grid-template-columns:\s*repeat\(3,minmax\(0,1fr\)\)/);
+  assert.match(css, /html\[data-theme="dark"\] \.sidebar\{background:rgba\(18,17,20,\.97\)!important\}/);
+  assert.match(css, /html\[data-theme="dark"\] \.topbar \.menu-toggle\{background:#242326!important/);
 });
