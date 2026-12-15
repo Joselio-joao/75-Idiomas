@@ -1836,6 +1836,5 @@ body:not(.mobile-nav-hidden) .mobile-nav{
 }
 
 
-/* Navegação simplificada após remoção da área de contribuição. */
-@media (max-width:900px){.mobile-nav{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
-@media (min-width:901px){.overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Distribuição estável da navegação móvel em três destinos. */
+@media (max-width:900px){.mobile-nav{grid-template-columns:repeat(3,minmax(0,1fr))!important}.mobile-nav>.bottom-link{width:100%;min-width:0;justify-self:stretch}}
