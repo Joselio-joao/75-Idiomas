@@ -95,3 +95,39 @@ test("in-app navigation preserves browser back and forward history", async () =>
   assert.ok(app.includes('window.addEventListener("popstate", restoreHistoryPage)'));
   assert.ok(app.includes('window.addEventListener("hashchange", restoreHistoryPage)'));
 });
+
+
+test("legal text accurately describes public GitHub proposals", () => {
+  assert.ok(html.includes("Issue pública no repositório GitHub"));
+  assert.ok(!html.includes("propostas ficam apenas no armazenamento local"));
+  assert.ok(html.includes("<h2>3. Propostas linguísticas</h2>"));
+});
+
+test("validated dictionary entries require a source reference and two languages", async () => {
+  const validator = await read("../scripts/validate-data.mjs");
+  assert.ok(validator.includes("Entrada validada sem referência de fonte"));
+  assert.ok(validator.includes("pelo menos dois idiomas"));
+});
+
+test("gesture logic is isolated in a testable module and used by the app", () => {
+  assert.ok(app.includes('import { createDirectionTracker } from "./navigation-logic.mjs"'));
+  assert.ok(app.includes("createDirectionTracker(22, hide, show)"));
+  assert.ok(app.includes("createDirectionTracker(28, show, hide)"));
+});
+
+test("gesture tracker respects threshold, direction changes and explicit reset", async () => {
+  const { createDirectionTracker } = await import("../js/navigation-logic.mjs");
+  const calls = [];
+  const tracker = createDirectionTracker(10, () => calls.push("negative"), () => calls.push("positive"));
+  assert.equal(tracker.push(-4), false);
+  assert.equal(tracker.push(-5), false);
+  assert.equal(tracker.push(-1), true);
+  assert.deepEqual(calls, ["negative"]);
+  assert.equal(tracker.push(6), false);
+  assert.equal(tracker.push(5), false);
+  assert.deepEqual(calls, ["negative"]);
+  assert.equal(tracker.push(0.2), false);
+  tracker.reset();
+  assert.equal(tracker.push(10), true);
+  assert.deepEqual(calls, ["negative", "positive"]);
+});
