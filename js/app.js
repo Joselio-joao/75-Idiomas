@@ -135,13 +135,13 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
 
     let typing = false;
     let touchLastY = null;
-    const touchTracker = createDirectionTracker(22, hide, show);
-    const wheelTracker = createDirectionTracker(28, show, hide);
 
     const hide = () => document.body.classList.add("mobile-nav-hidden");
     const show = () => {
       if (!typing) document.body.classList.remove("mobile-nav-hidden");
     };
+    const touchTracker = createDirectionTracker(22, hide, show);
+    const wheelTracker = createDirectionTracker(28, show, hide);
 
     const applyTouchGesture = (fingerDelta) => {
       // O dedo sobe: esconder. O dedo desce: mostrar.
@@ -168,8 +168,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
 
     const resetTouch = () => {
       touchLastY = null;
-      touchDirection = 0;
-      touchDistance = 0;
+      touchTracker.reset();
     };
     document.addEventListener("touchend", resetTouch, { passive: true });
     document.addEventListener("touchcancel", resetTouch, { passive: true });
