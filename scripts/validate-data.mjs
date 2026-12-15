@@ -30,10 +30,12 @@ if (!process.exitCode) {
   for (const entry of dictionary) {
     if (!entry.id || ids.has(entry.id)) fail("Entrada sem id ou com id duplicado.");
     ids.add(entry.id);
-    if (!entry.translations || typeof entry.translations !== "object") {
+    if (!entry.translations || typeof entry.translations !== "object" || Array.isArray(entry.translations)) {
       fail("Entrada sem objecto translations: " + (entry.id || "(sem id)"));
       continue;
     }
+    const translationCodes = Object.keys(entry.translations);
+    if (translationCodes.length < 2) fail("Cada entrada deve conter pelo menos dois idiomas: " + entry.id);
     for (const [code, value] of Object.entries(entry.translations)) {
       if (!codes.has(code)) fail("Idioma não registado (" + code + ") na entrada " + entry.id);
       if (typeof value !== "string" || !value.trim()) fail("Tradução vazia ou inválida na entrada " + entry.id);
@@ -41,8 +43,12 @@ if (!process.exitCode) {
     if (!["proposed", "reviewed", "validated"].includes(entry.status)) {
       fail("Estado inválido na entrada " + entry.id);
     }
-    if (entry.status === "validated" && !entry.source) {
-      fail("Entrada validada sem fonte: " + entry.id);
+    if (entry.status === "validated") {
+      if (!entry.source || typeof entry.source !== "object" || Array.isArray(entry.source)) {
+        fail("Entrada validada sem objecto de fonte: " + entry.id);
+      } else if (typeof entry.source.reference !== "string" || !entry.source.reference.trim()) {
+        fail("Entrada validada sem referência de fonte: " + entry.id);
+      }
     }
   }
 }
