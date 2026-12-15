@@ -127,7 +127,6 @@
     if (!nav) return;
 
     let typing = false;
-    let touchStartY = null;
     let touchLastY = null;
     let touchDirection = 0;
     let touchDistance = 0;
@@ -141,42 +140,29 @@
       if (!typing) document.body.classList.remove("mobile-nav-hidden");
     };
 
-    const applyGesture = (fingerDelta, source) => {
+    const applyTouchGesture = (fingerDelta) => {
       if (Math.abs(fingerDelta) < 0.5) return;
       // O dedo sobe: esconder. O dedo desce: mostrar.
       const nextDirection = fingerDelta < 0 ? -1 : 1;
-      if (source === "touch") {
-        if (nextDirection !== touchDirection) {
-          touchDirection = nextDirection;
-          touchDistance = 0;
-        }
-        touchDistance += Math.abs(fingerDelta);
-        if (touchDistance >= GESTURE_THRESHOLD) {
-          if (touchDirection < 0) hide();
-          else show();
-        }
-        return;
+      if (nextDirection !== touchDirection) {
+        touchDirection = nextDirection;
+        touchDistance = 0;
       }
-      if (nextDirection !== wheelDirection) {
-        wheelDirection = nextDirection;
-        wheelDistance = 0;
-      }
-      wheelDistance += Math.abs(fingerDelta);
-      if (wheelDistance >= WHEEL_THRESHOLD) {
-        // Roda para baixo = esconder; roda para cima = mostrar.
-        if (wheelDirection < 0) hide();
+      touchDistance += Math.abs(fingerDelta);
+      if (touchDistance >= GESTURE_THRESHOLD) {
+        if (touchDirection < 0) hide();
         else show();
       }
     };
 
     document.addEventListener("touchstart", (event) => {
       if (!event.touches || event.touches.length !== 1) {
-        touchStartY = touchLastY = null;
+        touchLastY = null;
         touchDirection = 0;
         touchDistance = 0;
         return;
       }
-      touchStartY = touchLastY = event.touches[0].clientY;
+      touchLastY = event.touches[0].clientY;
       touchDirection = 0;
       touchDistance = 0;
     }, { passive: true });
@@ -186,11 +172,11 @@
       const currentY = event.touches[0].clientY;
       const delta = currentY - touchLastY;
       touchLastY = currentY;
-      applyGesture(delta, "touch");
+      applyTouchGesture(delta);
     }, { passive: true });
 
     const resetTouch = () => {
-      touchStartY = touchLastY = null;
+      touchLastY = null;
       touchDirection = 0;
       touchDistance = 0;
     };
