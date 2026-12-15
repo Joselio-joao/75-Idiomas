@@ -1738,8 +1738,6 @@ html[data-theme="dark"] .mobile-nav .bottom-link.active{background:rgba(255,90,1
   .overview-item{padding:17px 15px!important}
   .translator,.contribution-form,.legal-content,.database-panel{border-radius:18px!important}
   .mobile-nav{bottom:calc(10px + env(safe-area-inset-bottom))!important}
-}
-@media(max-width:900px){
   html[data-theme="dark"] .sidebar{background:rgba(18,17,20,.97)!important;border-color:#34343A!important}
   html[data-theme="dark"] .sidebar .sidebar-close{background:#292529!important;color:#F5F0F1!important}
   html[data-theme="dark"] .topbar .menu-toggle{background:#242326!important;border-color:#454046!important;color:#F5F0F1!important}
