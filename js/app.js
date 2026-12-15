@@ -1,3 +1,5 @@
+import { createDirectionTracker } from "./navigation-logic.mjs";
+
 (() => {
   "use strict";
 
@@ -133,12 +135,8 @@
 
     let typing = false;
     let touchLastY = null;
-    let touchDirection = 0;
-    let touchDistance = 0;
-    let wheelDirection = 0;
-    let wheelDistance = 0;
-    const GESTURE_THRESHOLD = 22;
-    const WHEEL_THRESHOLD = 28;
+    const touchTracker = createDirectionTracker(22, hide, show);
+    const wheelTracker = createDirectionTracker(28, show, hide);
 
     const hide = () => document.body.classList.add("mobile-nav-hidden");
     const show = () => {
@@ -146,30 +144,18 @@
     };
 
     const applyTouchGesture = (fingerDelta) => {
-      if (Math.abs(fingerDelta) < 0.5) return;
       // O dedo sobe: esconder. O dedo desce: mostrar.
-      const nextDirection = fingerDelta < 0 ? -1 : 1;
-      if (nextDirection !== touchDirection) {
-        touchDirection = nextDirection;
-        touchDistance = 0;
-      }
-      touchDistance += Math.abs(fingerDelta);
-      if (touchDistance >= GESTURE_THRESHOLD) {
-        if (touchDirection < 0) hide();
-        else show();
-      }
+      touchTracker.push(fingerDelta);
     };
 
     document.addEventListener("touchstart", (event) => {
       if (!event.touches || event.touches.length !== 1) {
         touchLastY = null;
-        touchDirection = 0;
-        touchDistance = 0;
+        touchTracker.reset();
         return;
       }
       touchLastY = event.touches[0].clientY;
-      touchDirection = 0;
-      touchDistance = 0;
+      touchTracker.reset();
     }, { passive: true });
 
     document.addEventListener("touchmove", (event) => {
@@ -190,18 +176,8 @@
 
     window.addEventListener("wheel", (event) => {
       if (typing) return;
-      // deltaY positivo é rolagem para baixo; negativo é rolagem para cima.
-      const delta = Math.abs(event.deltaY) < 0.5 ? 0 : event.deltaY;
-      if (!delta) return;
-      if (Math.sign(delta) !== wheelDirection) {
-        wheelDirection = Math.sign(delta);
-        wheelDistance = 0;
-      }
-      wheelDistance += Math.abs(delta);
-      if (wheelDistance >= WHEEL_THRESHOLD) {
-        if (wheelDirection > 0) hide();
-        else show();
-      }
+      // deltaY positivo é rolagem para baixo: esconder; negativo: mostrar.
+      wheelTracker.push(event.deltaY);
     }, { passive: true });
 
     const isTextEntry = (element) => {
