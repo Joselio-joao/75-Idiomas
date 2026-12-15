@@ -15,7 +15,7 @@
   let dictionary = [];
   let sidebarScrollY = 0;
 
-  function setPage(pageName) {
+  function setPage(pageName, options = {}) {
     if (document.body.classList.contains("sidebar-open")) closeSidebar();
     const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto", "definicoes", "termos", "privacidade", "cookies"];
     const page = knownPages.includes(pageName) ? pageName : "inicio";
@@ -32,7 +32,10 @@
         else control.removeAttribute("aria-current");
       }
     });
-    if (window.location.hash !== "#" + page) history.replaceState(null, "", "#" + page);
+    if (window.location.hash !== "#" + page) {
+      const updateHistory = options.fromHistory ? "replaceState" : "pushState";
+      history[updateHistory](null, "", "#" + page);
+    }
     window.scrollTo({ top: 0, behavior: "auto" });
   }
 
@@ -118,7 +121,9 @@
     document.querySelectorAll("[data-nav]").forEach((control) => {
       control.addEventListener("click", () => setPage(control.dataset.nav));
     });
-    window.addEventListener("hashchange", () => setPage(window.location.hash.slice(1)));
+    const restoreHistoryPage = () => setPage(window.location.hash.slice(1), { fromHistory: true });
+    window.addEventListener("hashchange", restoreHistoryPage);
+    window.addEventListener("popstate", restoreHistoryPage);
   }
 
 
