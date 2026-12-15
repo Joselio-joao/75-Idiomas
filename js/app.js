@@ -6,6 +6,8 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   const DATA_PATH = "data/";
   const COOKIE_NOTICE_KEY = "75idiomas-cookie-notice-v1";
   const THEME_KEY = "75idiomas-theme-v1";
+  const GITHUB_REPO = "Joselio-joao/75-Idiomas";
+  const GITHUB_ISSUES_API = "https://api.github.com/search/issues?q=" + encodeURIComponent("repo:" + GITHUB_REPO + " is:issue in:title \"[75 Idiomas] Proposta linguística\"") + "&sort=created&order=desc&per_page=8";
   const $ = (id) => document.getElementById(id);
   const normalize = (value) => String(value || "")
     .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
@@ -17,7 +19,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
 
   function setPage(pageName, options = {}) {
     if (document.body.classList.contains("sidebar-open")) closeSidebar();
-    const knownPages = ["inicio", "traduzir", "idiomas", "projeto", "definicoes", "termos", "privacidade", "cookies"];
+    const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto", "definicoes", "termos", "privacidade", "cookies"];
     const page = knownPages.includes(pageName) ? pageName : "inicio";
     document.querySelectorAll("[data-page]").forEach((section) => {
       const active = section.dataset.page === page;
@@ -290,7 +292,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
         && normalize(translations[sourceCode]) === query && Boolean(translations[targetCode]);
     });
     if (!entry) {
-      renderMessage("Tradução não encontrada.", "Esta combinação ainda não existe na base de dados.");
+      renderMessage("Tradução não encontrada.", "Esta combinação ainda não existe na base de dados. Podes registar uma proposta na área Contribuir.");
       return;
     }
     const review = entry.status === "validated" ? "Registo validado" : "Registo ainda não validado";
@@ -307,68 +309,54 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     translate();
   }
 
-
-
-  async function loadDatabase() {
-    try {
-      const [languageResponse, dictionaryResponse] = await Promise.all([
-        fetch(DATA_PATH + "languages.json"),
-        fetch(DATA_PATH + "dictionary.json")
-      ]);
-      if (!languageResponse.ok || !dictionaryResponse.ok) throw new Error("Falha ao carregar os ficheiros JSON.");
-      const loadedLanguages = await languageResponse.json();
-      const loadedDictionary = await dictionaryResponse.json();
-      if (!Array.isArray(loadedLanguages) || !Array.isArray(loadedDictionary)) throw new Error("Formato de dados inválido.");
-      languages = loadedLanguages;
-      dictionary = loadedDictionary;
-      fillSelect("source-language", "pt");
-      fillSelect("target-language", "umbundu");
-      renderCatalog();
-    } catch (error) {
-      renderMessage("Base de dados indisponível.", "Abre o projeto através de um servidor web ou GitHub Pages e confirma os ficheiros em /data.");
-      console.error(error);
+  function saveProposal(event) {
+    event.preventDefault();
+    const proposal = {
+      source: $("proposal-source").value.trim(),
+      sourceLanguage: $("proposal-source-language").value,
+      translation: $("proposal-translation").value.trim(),
+      targetLanguage: $("proposal-target-language").value,
+      notes: $("proposal-notes").value.trim()
+    };
+    if (!proposal.source || !proposal.translation) return;
+    const knownCodes = new Set(languages.map((language) => language.code));
+    if (!knownCodes.has(proposal.sourceLanguage) || !knownCodes.has(proposal.targetLanguage)) {
+      $("form-feedback").textContent = "Seleciona idiomas existentes no catálogo.";
+      return;
     }
-  }
-
-  function applyTheme(theme) {
-    const selected = theme === "dark" ? "dark" : "light";
-    document.documentElement.dataset.theme = selected;
-    document.documentElement.style.colorScheme = selected;
-    document.querySelectorAll("[data-logo]").forEach((logo) => {
-      logo.src = "assets/75-idiomas-logo-" + (selected === "dark" ? "dark" : "light") + ".svg?v=20261214-identity24";
-    });
-    const selector = $("theme-select");
-    if (selector && selector.value !== selected) selector.value = selected;
-    try { localStorage.setItem(THEME_KEY, selected); } catch (_) { /* armazenamento indisponível */ }
-  }
-
-  function bindThemeControl() {
-    let saved = "light";
-    try { saved = localStorage.getItem(THEME_KEY) || "light"; } catch (_) { /* usa o tema claro */ }
-    applyTheme(saved);
-    const selector = $("theme-select");
-    if (selector) selector.addEventListener("change", () => applyTheme(selector.value));
-  }
-
-  function bindCookieNotice() {
-    const notice = $("cookie-notice");
-    const dismiss = $("cookie-dismiss");
-    if (!notice || !dismiss) return;
-    try {
-      if (localStorage.getItem(COOKIE_NOTICE_KEY) !== "dismissed") notice.hidden = false;
-    } catch (_) { notice.hidden = false; }
-    dismiss.addEventListener("click", () => {
-      notice.hidden = true;
-      try { localStorage.setItem(COOKIE_NOTICE_KEY, "dismissed"); } catch (_) { /* armazenamento indisponível */ }
-    });
-    const resetNotice = $("settings-cookie-reset");
-    if (resetNotice) {
-      resetNotice.addEventListener("click", () => {
-        try { localStorage.removeItem(COOKIE_NOTICE_KEY); } catch (_) { /* armazenamento indisponível */ }
-        notice.hidden = false;
-      });
+    if (proposal.sourceLanguage === proposal.targetLanguage) {
+      $("form-feedback").textContent = "Escolhe dois idiomas diferentes.";
+      return;
     }
+
+    const languageName = (code) => languages.find((language) => language.code === code)?.name || code;
+    const title = "[75 Idiomas] Proposta linguística: " + proposal.source.slice(0, 70);
+    const body = [
+      "## Palavra ou expressão original",
+      proposal.source,
+      "",
+      "## Idioma original",
+      languageName(proposal.sourceLanguage) + " (" + proposal.sourceLanguage + ")",
+      "",
+      "## Tradução proposta",
+      proposal.translation,
+      "",
+      "## Idioma da tradução",
+      languageName(proposal.targetLanguage) + " (" + proposal.targetLanguage + ")",
+      "",
+      "## Contexto, variante ou fonte",
+      proposal.notes || "Não indicado.",
+      "",
+      "---",
+      "**Estado inicial:** pendente de revisão. Esta proposta não é uma tradução validada.",
+      "**Origem:** formulário público do 75 Idiomas."
+    ].join("\n");
+    const url = "https://github.com/" + GITHUB_REPO + "/issues/new?template=proposta-linguistica.md&title="
+      + encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
+    $("form-feedback").textContent = "A abrir o GitHub para confirmares a criação pública da proposta…";
+    window.location.assign(url);
   }
+
 
   function bindControls() {
     $("translate-button").addEventListener("click", translate);
@@ -380,6 +368,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       if ((event.ctrlKey || event.metaKey) && event.key === "Enter") translate();
     });
     $("language-search").addEventListener("input", (event) => renderCatalog(event.target.value));
+    $("contribution-form").addEventListener("submit", saveProposal);
   }
 
   bindNavigation();
