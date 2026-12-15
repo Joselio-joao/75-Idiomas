@@ -124,10 +124,11 @@ test("gesture tracker respects threshold, direction changes and explicit reset",
   assert.equal(tracker.push(-1), true);
   assert.deepEqual(calls, ["negative"]);
   assert.equal(tracker.push(6), false);
-  assert.equal(tracker.push(5), false);
-  assert.deepEqual(calls, ["negative"]);
+  assert.equal(tracker.push(3), false);
+  assert.equal(tracker.push(1), true);
+  assert.deepEqual(calls, ["negative", "positive"]);
   assert.equal(tracker.push(0.2), false);
   tracker.reset();
   assert.equal(tracker.push(10), true);
-  assert.deepEqual(calls, ["negative", "positive"]);
+  assert.deepEqual(calls, ["negative", "positive", "positive"]);
 });
