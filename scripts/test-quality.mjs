@@ -87,3 +87,11 @@ test("mobile navigation uses three destinations and dark drawer stays dark", () 
   assert.ok(css.includes('html[data-theme="dark"] .sidebar{background:rgba(18,17,20,.97)!important;border-color:#34343A!important}'));
   assert.ok(css.includes('html[data-theme="dark"] .topbar .menu-toggle{background:#242326!important'));
 });
+
+
+test("in-app navigation preserves browser back and forward history", async () => {
+  const app = await read("../js/app.js");
+  assert.ok(app.includes('history[updateHistory](null, "", "#" + page)'));
+  assert.ok(app.includes('window.addEventListener("popstate", restoreHistoryPage)'));
+  assert.ok(app.includes('window.addEventListener("hashchange", restoreHistoryPage)'));
+});
