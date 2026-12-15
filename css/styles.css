@@ -1820,3 +1820,17 @@ body:not(.mobile-nav-hidden) .mobile-nav{
   opacity:1!important;visibility:visible!important;pointer-events:auto!important;
 }
 .mobile-nav{transition:transform .22s ease,opacity .18s ease,visibility .22s!important}
+
+
+/* Correcao final da distribuicao da navegacao movel: tres destinos, tres colunas. */
+@media (max-width:900px){
+  .mobile-nav{
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    justify-items:stretch!important;
+  }
+  .mobile-nav>.bottom-link{
+    width:100%!important;
+    min-width:0!important;
+    justify-self:stretch!important;
+  }
+}
