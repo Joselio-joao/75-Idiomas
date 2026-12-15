@@ -6,8 +6,6 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   const DATA_PATH = "data/";
   const COOKIE_NOTICE_KEY = "75idiomas-cookie-notice-v1";
   const THEME_KEY = "75idiomas-theme-v1";
-  const GITHUB_REPO = "Joselio-joao/75-Idiomas";
-  const GITHUB_ISSUES_API = "https://api.github.com/search/issues?q=" + encodeURIComponent("repo:" + GITHUB_REPO + " is:issue in:title \"[75 Idiomas] Proposta linguística\"") + "&sort=created&order=desc&per_page=8";
   const $ = (id) => document.getElementById(id);
   const normalize = (value) => String(value || "")
     .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
@@ -19,7 +17,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
 
   function setPage(pageName, options = {}) {
     if (document.body.classList.contains("sidebar-open")) closeSidebar();
-    const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto", "definicoes", "termos", "privacidade", "cookies"];
+    const knownPages = ["inicio", "traduzir", "idiomas", "projeto", "definicoes", "termos", "privacidade", "cookies"];
     const page = knownPages.includes(pageName) ? pageName : "inicio";
     document.querySelectorAll("[data-page]").forEach((section) => {
       const active = section.dataset.page === page;
@@ -292,7 +290,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
         && normalize(translations[sourceCode]) === query && Boolean(translations[targetCode]);
     });
     if (!entry) {
-      renderMessage("Tradução não encontrada.", "Esta combinação ainda não existe na base de dados. Podes registar uma proposta na área Contribuir.");
+      renderMessage("Tradução não encontrada.", "Esta combinação ainda não existe na base de dados.");
       return;
     }
     const review = entry.status === "validated" ? "Registo validado" : "Registo ainda não validado";
@@ -309,113 +307,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     translate();
   }
 
-  function saveProposal(event) {
-    event.preventDefault();
-    const proposal = {
-      source: $("proposal-source").value.trim(),
-      sourceLanguage: $("proposal-source-language").value,
-      translation: $("proposal-translation").value.trim(),
-      targetLanguage: $("proposal-target-language").value,
-      notes: $("proposal-notes").value.trim()
-    };
-    if (!proposal.source || !proposal.translation) return;
-    const knownCodes = new Set(languages.map((language) => language.code));
-    if (!knownCodes.has(proposal.sourceLanguage) || !knownCodes.has(proposal.targetLanguage)) {
-      $("form-feedback").textContent = "Seleciona idiomas existentes no catálogo.";
-      return;
-    }
-    if (proposal.sourceLanguage === proposal.targetLanguage) {
-      $("form-feedback").textContent = "Escolhe dois idiomas diferentes.";
-      return;
-    }
 
-    const languageName = (code) => languages.find((language) => language.code === code)?.name || code;
-    const title = "[75 Idiomas] Proposta linguística: " + proposal.source.slice(0, 70);
-    const body = [
-      "## Palavra ou expressão original",
-      proposal.source,
-      "",
-      "## Idioma original",
-      languageName(proposal.sourceLanguage) + " (" + proposal.sourceLanguage + ")",
-      "",
-      "## Tradução proposta",
-      proposal.translation,
-      "",
-      "## Idioma da tradução",
-      languageName(proposal.targetLanguage) + " (" + proposal.targetLanguage + ")",
-      "",
-      "## Contexto, variante ou fonte",
-      proposal.notes || "Não indicado.",
-      "",
-      "---",
-      "**Estado inicial:** pendente de revisão. Esta proposta não é uma tradução validada.",
-      "**Origem:** formulário público do 75 Idiomas."
-    ].join("\n");
-    const url = "https://github.com/" + GITHUB_REPO + "/issues/new?template=proposta-linguistica.md&title="
-      + encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
-    $("form-feedback").textContent = "A abrir o GitHub para confirmares a criação pública da proposta…";
-    window.location.assign(url);
-  }
-
-  function renderDatabaseProposals(items, totalCount) {
-    const list = $("database-proposals");
-    const summary = $("database-summary");
-    const connection = $("database-connection");
-    if (!list || !summary || !connection) return;
-    connection.textContent = "GitHub ligado";
-    connection.classList.add("connected");
-    summary.textContent = totalCount + " propostas registadas no repositório. A lista apresenta as mais recentes.";
-    list.replaceChildren();
-    if (!items.length) {
-      const empty = document.createElement("p");
-      empty.className = "empty-state";
-      empty.textContent = "Ainda não existem propostas registadas. Sê o primeiro a contribuir.";
-      list.append(empty);
-      return;
-    }
-    items.forEach((item) => {
-      const row = document.createElement("button");
-      row.type = "button";
-      row.className = "database-proposal";
-      row.addEventListener("click", () => window.open(item.html_url, "_blank", "noopener,noreferrer"));
-      const title = document.createElement("strong");
-      title.textContent = item.title.replace(/^\[75 Idiomas\]\s*/i, "");
-      const meta = document.createElement("span");
-      const state = item.state === "open" ? "Pendente" : "Fechada";
-      const date = new Date(item.created_at);
-      meta.textContent = state + " · " + date.toLocaleDateString("pt-PT") + " · " + (item.user?.login || "Contribuidor");
-      row.append(title, meta);
-      list.append(row);
-    });
-  }
-
-  async function loadGitHubProposals() {
-    const connection = $("database-connection");
-    const summary = $("database-summary");
-    const list = $("database-proposals");
-    try {
-      const response = await fetch(GITHUB_ISSUES_API, {
-        headers: { Accept: "application/vnd.github+json" },
-        cache: "no-store"
-      });
-      if (!response.ok) throw new Error("GitHub API indisponível (" + response.status + ").");
-      const data = await response.json();
-      renderDatabaseProposals(data.items || [], Number(data.total_count || 0));
-    } catch (error) {
-      if (connection) connection.textContent = "Ligação indisponível";
-      if (summary) summary.textContent = "Não foi possível consultar agora o registo central. Podes abrir o repositório directamente.";
-      if (list) {
-        list.replaceChildren();
-        const link = document.createElement("button");
-        link.type = "button";
-        link.className = "database-proposal";
-        link.textContent = "Consultar propostas no GitHub";
-        link.addEventListener("click", () => window.open("https://github.com/" + GITHUB_REPO + "/issues", "_blank", "noopener,noreferrer"));
-        list.append(link);
-      }
-      console.warn(error);
-    }
-  }
 
   async function loadDatabase() {
     try {
@@ -431,8 +323,6 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       dictionary = loadedDictionary;
       fillSelect("source-language", "pt");
       fillSelect("target-language", "umbundu");
-      fillSelect("proposal-source-language", "pt");
-      fillSelect("proposal-target-language", "umbundu");
       renderCatalog();
     } catch (error) {
       renderMessage("Base de dados indisponível.", "Abre o projeto através de um servidor web ou GitHub Pages e confirma os ficheiros em /data.");
@@ -481,8 +371,6 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   }
 
   function bindControls() {
-    const proposalsButton = $("open-proposals");
-    if (proposalsButton) proposalsButton.addEventListener("click", () => window.open("https://github.com/" + GITHUB_REPO + "/issues", "_blank", "noopener,noreferrer"));
     $("translate-button").addEventListener("click", translate);
     $("swap-languages").addEventListener("click", swapLanguages);
     $("source-text").addEventListener("input", (event) => {
@@ -492,7 +380,6 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       if ((event.ctrlKey || event.metaKey) && event.key === "Enter") translate();
     });
     $("language-search").addEventListener("input", (event) => renderCatalog(event.target.value));
-    $("contribution-form").addEventListener("submit", saveProposal);
   }
 
   bindNavigation();
@@ -502,6 +389,5 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   bindThemeControl();
   bindCookieNotice();
   loadDatabase();
-  loadGitHubProposals();
   setPage(window.location.hash.slice(1) || "inicio");
 })();
