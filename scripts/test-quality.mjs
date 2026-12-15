@@ -6,6 +6,7 @@ const read = (path) => readFile(new URL(path, import.meta.url), "utf8");
 const languages = JSON.parse(await read("../data/languages.json"));
 const dictionary = JSON.parse(await read("../data/dictionary.json"));
 const html = await read("../index.html");
+const app = await read("../js/app.js");
 const normalize = (value) => String(value).normalize("NFD").replace(/\p{M}/gu, "").trim().toLocaleLowerCase("pt");
 
 test("catalogue has unique, complete internal identifiers", () => {
@@ -73,7 +74,8 @@ test("HTML does not contain the exposed literal newline escape defect", () => {
 
 test("contribution interface points to the shared GitHub registry", () => {
   assert.ok(html.includes("database-proposals"));
-  assert.ok(html.includes("https://github.com/Joselio-joao/75-Idiomas/issues"));
+  assert.ok(app.includes('const GITHUB_REPO = "Joselio-joao/75-Idiomas"'));
+  assert.ok(app.includes('issues/new?template=proposta-linguistica.md&title='));
   assert.ok(html.includes("Enviar para revisão"));
   assert.ok(!html.includes("Guardar proposta"));
 });
