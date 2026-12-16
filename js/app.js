@@ -406,7 +406,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       languages = Array.isArray(languageData) ? languageData : (languageData.languages || []);
       dictionary = Array.isArray(dictionaryData) ? dictionaryData : (dictionaryData.entries || []);
       fillSelect("source-language", "pt");
-      fillSelect("target-language", "kmb");
+      fillSelect("target-language", "kimbundu");
       renderCatalog();
     } catch (error) {
       console.error("Falha ao carregar a base linguística:", error);
