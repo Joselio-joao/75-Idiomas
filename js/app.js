@@ -358,6 +358,63 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   }
 
 
+
+  function applyTheme(theme) {
+    const selected = theme === "dark" ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", selected);
+    document.documentElement.style.colorScheme = selected;
+    const selector = $("theme-select");
+    if (selector) selector.value = selected;
+    try { localStorage.setItem(THEME_KEY, selected); } catch (_) {}
+  }
+
+  function bindThemeControl() {
+    let saved = "light";
+    try { saved = localStorage.getItem(THEME_KEY) || "light"; } catch (_) {}
+    applyTheme(saved);
+    const selector = $("theme-select");
+    if (selector) selector.addEventListener("change", () => applyTheme(selector.value));
+  }
+
+  function bindCookieNotice() {
+    const notice = $("cookie-notice");
+    const dismiss = $("cookie-dismiss");
+    const reset = $("settings-cookie-reset");
+    if (!notice) return;
+    const show = () => { notice.hidden = false; };
+    const hide = () => {
+      notice.hidden = true;
+      try { localStorage.setItem(COOKIE_NOTICE_KEY, "dismissed"); } catch (_) {}
+    };
+    let dismissed = false;
+    try { dismissed = localStorage.getItem(COOKIE_NOTICE_KEY) === "dismissed"; } catch (_) {}
+    notice.hidden = dismissed;
+    if (dismiss) dismiss.addEventListener("click", hide);
+    if (reset) reset.addEventListener("click", show);
+  }
+
+  async function loadDatabase() {
+    try {
+      const [languageResponse, dictionaryResponse] = await Promise.all([
+        fetch(DATA_PATH + "languages.json"),
+        fetch(DATA_PATH + "dictionary.json")
+      ]);
+      if (!languageResponse.ok || !dictionaryResponse.ok) throw new Error("Não foi possível carregar a base de dados.");
+      const [languageData, dictionaryData] = await Promise.all([
+        languageResponse.json(), dictionaryResponse.json()
+      ]);
+      languages = Array.isArray(languageData) ? languageData : (languageData.languages || []);
+      dictionary = Array.isArray(dictionaryData) ? dictionaryData : (dictionaryData.entries || []);
+      fillSelect("source-language", "pt");
+      fillSelect("target-language", "kmb");
+      renderCatalog();
+    } catch (error) {
+      console.error("Falha ao carregar a base linguística:", error);
+      const list = $("language-list");
+      if (list) list.textContent = "Não foi possível carregar os idiomas. Verifica a ligação e tenta novamente.";
+    }
+  }
+
   function bindControls() {
     $("translate-button").addEventListener("click", translate);
     $("swap-languages").addEventListener("click", swapLanguages);
