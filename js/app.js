@@ -19,8 +19,8 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
 
   function setPage(pageName, options = {}) {
     if (document.body.classList.contains("sidebar-open")) closeSidebar();
-    const knownPages = ["inicio", "traduzir", "idiomas", "contribuir", "projeto", "definicoes", "termos", "privacidade", "cookies"];
-    const page = knownPages.includes(pageName) ? pageName : "inicio";
+    const knownPages = ["traduzir", "idiomas", "contribuir", "projeto", "definicoes", "termos", "privacidade", "cookies"];
+    const page = knownPages.includes(pageName) ? pageName : "traduzir";
     document.querySelectorAll("[data-page]").forEach((section) => {
       const active = section.dataset.page === page;
       section.classList.toggle("active", active);
@@ -378,5 +378,5 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   bindThemeControl();
   bindCookieNotice();
   loadDatabase();
-  setPage(window.location.hash.slice(1) || "inicio");
+  setPage(window.location.hash.slice(1) || "traduzir");
 })();
