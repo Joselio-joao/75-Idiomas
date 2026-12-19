@@ -1968,3 +1968,12 @@ html[data-theme="dark"] img[data-logo]{
   width:64px!important;
   height:48px!important;
 }
+
+
+/* Área de conta e autenticação */
+.account-panel { width: 100%; max-width: 680px; display: grid; gap: 22px; }
+.account-panel > .form-feedback { margin: 0; }
+.account-panel form[hidden], .account-panel button[hidden] { display: none !important; }
+.account-panel form h2 { margin: 0 0 2px; font-size: 18px; font-weight: 600; }
+.account-panel .subtle-note { margin: 0; }
+.account-panel input[type="email"], .account-panel input[type="password"] { width: 100%; min-height: 46px; }
