@@ -1,7 +1,6 @@
 import http from 'node:http';
 import { createApp } from './app.mjs';
 import { createPgRepo } from './repo-pg.mjs';
-import { hashPassword, validEmail, validPassword } from './auth.mjs';
 
 const PORT=Number(process.env.PORT??3000);
 const production=process.env.NODE_ENV==='production';
@@ -17,20 +16,7 @@ if(ORIGINS.some(origin=>{try{const u=new URL(origin);return u.origin!==origin||!
 if(production&&ORIGINS.some(origin=>!origin.startsWith('https://')))throw new Error('Production CORS_ORIGINS must contain HTTPS origins only');
 if(production&&process.env.TRUST_PROXY!=='1')throw new Error('TRUST_PROXY=1 is required behind Render HTTPS proxy');
 const repo=createPgRepo(process.env.DATABASE_URL);
-const sendPasswordReset=async({email,token})=>{
- const key=process.env.RESEND_API_KEY,from=process.env.EMAIL_FROM,base=process.env.PUBLIC_APP_URL;
- if(!key||!from||!base)return false;
- const resetUrl=new URL(base);resetUrl.searchParams.set('reset_token',token);
- const response=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:`Bearer ${key}`,'Content-Type':'application/json'},body:JSON.stringify({from,to:[email],subject:'Redefinir palavra-passe — 75 Idiomas',text:`Recebemos um pedido para redefinir a palavra-passe da sua conta. Abra este link, válido por 30 minutos: ${resetUrl.toString()}\nSe não fez este pedido, ignore esta mensagem.`})});
- return response.ok;
-};
-const handle=createApp({repo,adminToken:process.env.ADMIN_TOKEN??'',secureCookies:true,sendPasswordReset});
-if(process.env.ADMIN_EMAIL||process.env.ADMIN_PASSWORD){
- const email=String(process.env.ADMIN_EMAIL??'').trim().toLowerCase(),password=process.env.ADMIN_PASSWORD;
- if(!validEmail(email)||!validPassword(password))throw new Error('ADMIN_EMAIL and a strong ADMIN_PASSWORD (12+ chars, upper/lowercase and number) must both be configured');
- await repo.ensureBootstrapAdmin({email,passwordHash:await hashPassword(password)});
- console.log('Bootstrap administrator verified.');
-}
+const handle=createApp({repo,adminToken:process.env.ADMIN_TOKEN??''});
 function readBody(req){return new Promise((resolve,reject)=>{let size=0,done=false;const chunks=[];req.on('data',c=>{size+=c.length;if(size>MAX_BODY&&!done){done=true;reject({status:413});req.resume();}else if(!done)chunks.push(c);});req.on('end',()=>{if(!done)resolve(Buffer.concat(chunks).toString('utf8'));});req.on('error',e=>{if(!done)reject(e);});});}
 const server=http.createServer(async(req,res)=>{
  const origin=req.headers.origin;
