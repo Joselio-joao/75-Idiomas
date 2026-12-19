@@ -49,10 +49,10 @@ export function createApp({repo,adminToken='',proposalLimit={max:10,windowMs:360
   const ok=await repo.consumeResetToken({tokenHash:tokenHash(body.token),passwordHash:await hashPassword(body.password)});if(!ok)throw new HttpError(400,'invalid_reset','Link inválido, expirado ou já utilizado.');
   await repo.logSecurityEvent({eventType:'password_reset_completed',ipHash:ipHash(req)});return json(200,{message:'Palavra-passe actualizada. Inicie sessão novamente.'});}],
  ['GET',/^\/api\/v1\/languages$/,async(req,_m,url)=>{const group=url.searchParams.get('group');if(group&&!['base','national'].includes(group))throw new HttpError(400,'validation','group inválido');return json(200,{items:await repo.listLanguages({group})});}],
- ['GET',/^\/api\/v1\/translate$/,async(req,_m,url)=>{const from=url.searchParams.get('from'),to=url.searchParams.get('to'),q=url.searchParams.get('q')??'';
- if(!from||!to||!q.trim())throw new HttpError(400,'validation','Parâmetros from, to e q são obrigatórios');if(q.length>500)throw new HttpError(400,'validation','q demasiado longo');
+ ['GET',/^\/api\/v1\/translate$/,async(req,_m,url)=>{if(!translateAllow(req.ip))throw new HttpError(429,'translation_rate_limited','Atingiste o limite de pesquisas. Aguarda um minuto e tenta novamente.');const from=url.searchParams.get('from'),to=url.searchParams.get('to'),q=url.searchParams.get('q')??'';
+ if(!from||!to||!q.trim())throw new HttpError(400,'validation','Parâmetros from, to e q são obrigatórios');if(q.length>500)throw new HttpError(400,'validation','q demasiado longo');if(from===to)throw new HttpError(400,'same_language','Escolhe idiomas diferentes.');
  const[lf,lt]=await Promise.all([repo.getLanguage(from),repo.getLanguage(to)]);if(!lf||!lt)throw new HttpError(404,'unknown_language','Idioma desconhecido');
- return json(200,{from,to,query:q,results:await repo.translate({from,to,qNorm:norm(q)})});}],
+ return json(200,{from,to,query:q.trim(),results:await repo.translate({from,to,qNorm:norm(q.trim())})});}],
  ['POST',/^\/api\/v1\/proposals$/,async(req,_m,_u,body)=>{if(!proposalAllow(req.ip))throw new HttpError(429,'rate_limited','Demasiadas propostas. Tente mais tarde.');
  const p=parseProposal(body);const[lf,lt]=await Promise.all([repo.getLanguage(p.from),repo.getLanguage(p.to)]);if(!lf||!lt)throw new HttpError(400,'unknown_language','Idioma desconhecido');
  if(lf.group!=='base'||lt.group!=='national')throw new HttpError(400,'validation','Origem deve ser português/inglês/francês e destino uma língua nacional de Angola');
