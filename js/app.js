@@ -20,7 +20,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
 
   function setPage(pageName, options = {}) {
     if (document.body.classList.contains("sidebar-open")) closeSidebar();
-    const knownPages = ["traduzir", "idiomas", "contribuir", "projeto", "conta", "definicoes", "termos", "privacidade", "cookies"];
+    const knownPages = ["traduzir", "idiomas", "contribuir", "projeto", "definicoes", "termos", "privacidade", "cookies"];
     const page = knownPages.includes(pageName) ? pageName : "traduzir";
     document.querySelectorAll("[data-page]").forEach((section) => {
       const active = section.dataset.page === page;
@@ -375,103 +375,22 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   }
 
 
-  let csrfToken = "";
-  let resetToken = new URLSearchParams(window.location.search).get("reset_token") || "";
-  async function authRequest(path, options = {}) {
-    const response = await fetch(API_BASE_URL + "/api/v1/auth/" + path, {
-      ...options, credentials: "include",
-      headers: { Accept: "application/json", ...(options.body ? { "Content-Type": "application/json" } : {}), ...(options.headers || {}) }
-    });
-    const payload = response.status === 204 ? {} : await response.json().catch(() => ({}));
-    if (!response.ok) throw new Error(payload.error?.message || payload.message || "Não foi possível concluir o pedido.");
-    return payload;
-  }
-  function bindAccount() {
-    const status = $("account-status"), login = $("account-login"), register = $("account-register");
-    const forgot = $("account-forgot"), reset = $("account-reset"), logout = $("account-logout");
-    if (!status || !login || !register || !forgot || !reset || !logout) return;
-    const showSignedIn = (user) => {
-      status.textContent = "Sessão iniciada como " + user.email + (user.role === "admin" ? " · Administração" : "");
-      login.hidden = true; register.hidden = true; forgot.hidden = true; reset.hidden = true; logout.hidden = false;
-    };
-    const showSignedOut = () => {
-      status.textContent = "Não tens sessão iniciada.";
-      login.hidden = false; register.hidden = false; forgot.hidden = false; logout.hidden = true;
-    };
-    const submit = async (form, path, after) => {
-      const button = form.querySelector('button[type="submit"]');
-      button.disabled = true; button.setAttribute("aria-busy", "true");
-      try {
-        const values = Object.fromEntries(new FormData(form).entries());
-        const payload = await authRequest(path, { method: "POST", body: JSON.stringify(values) });
-        if (payload.csrfToken) csrfToken = payload.csrfToken;
-        if (after) after(payload);
-        return payload;
-      } catch (error) {
-        status.textContent = error.message;
-        throw error;
-      } finally {
-        button.disabled = false; button.removeAttribute("aria-busy");
+  function ensureLocalInstallation() {
+    const key = "75idiomas-installation-id-v1";
+    let installationId = "";
+    try {
+      installationId = localStorage.getItem(key) || "";
+      if (!/^[0-9a-f-]{36}$/i.test(installationId)) {
+        installationId = crypto.randomUUID();
+        localStorage.setItem(key, installationId);
       }
-    };
-    login.addEventListener("submit", async (event) => {
-      event.preventDefault();
-      try { await submit(login, "login", (payload) => { showSignedIn(payload.user); login.reset(); }); } catch (_) {}
-    });
-    register.addEventListener("submit", async (event) => {
-      event.preventDefault();
-      try { await submit(register, "register", (payload) => { showSignedIn(payload.user); register.reset(); }); } catch (_) {}
-    });
-    forgot.addEventListener("submit", async (event) => {
-      event.preventDefault();
-      try {
-        await submit(forgot, "password/forgot", () => { status.textContent = "Se a conta existir e o envio estiver configurado, receberás instruções por email."; forgot.reset(); });
-      } catch (_) {}
-    });
-    logout.addEventListener("click", async () => {
-      logout.disabled = true;
-      try {
-        await authRequest("logout", { method: "POST", body: JSON.stringify({}), headers: { "X-CSRF-Token": csrfToken } });
-        csrfToken = ""; showSignedOut();
-      } catch (error) { status.textContent = error.message; }
-      finally { logout.disabled = false; }
-    });
-    if (resetToken) {
-      login.hidden = true; register.hidden = true; forgot.hidden = true; reset.hidden = false;
-      reset.addEventListener("submit", (event) => {
-        // Inject the one-time token into the request body without displaying it.
-        event.preventDefault();
-        const password = new FormData(reset).get("password");
-        const button = reset.querySelector('button[type="submit"]');
-        button.disabled = true;
-        authRequest("password/reset", { method: "POST", body: JSON.stringify({ token: resetToken, password }) })
-          .then(() => {
-            status.textContent = "Palavra-passe actualizada. Inicia sessão novamente.";
-            resetToken = ""; reset.hidden = true; login.hidden = false; register.hidden = true; forgot.hidden = true;
-            history.replaceState(null, "", window.location.pathname + window.location.hash);
-          }).catch(error => { status.textContent = error.message; })
-          .finally(() => { button.disabled = false; });
-      }, { once: true });
+    } catch (_) {
+      installationId = "temporario";
     }
-    authRequest("me").then(payload => { csrfToken = payload.csrfToken || ""; showSignedIn(payload.user); }).catch(showSignedOut);
-  }
-
-  function applyTheme(theme) {
-    const selected = theme === "dark" ? "dark" : "light";
-    const logoPath = selected === "dark"
-      ? "assets/75-idiomas-logo-dark.svg?v=20261219-brand-theme1"
-      : "assets/75-idiomas-logo-light.svg?v=20261219-brand-theme1";
-    document.documentElement.setAttribute("data-theme", selected);
-    document.documentElement.style.colorScheme = selected;
-
-    // Keep every brand mark synchronized with the active appearance.
-    document.querySelectorAll("img[data-logo]").forEach((logo) => {
-      if (logo.getAttribute("src") !== logoPath) logo.setAttribute("src", logoPath);
-    });
-
-    const selector = $("theme-select");
-    if (selector) selector.value = selected;
-    try { localStorage.setItem(THEME_KEY, selected); } catch (_) {}
+    const label = $("installation-id");
+    if (label) label.textContent = installationId === "temporario"
+      ? "Identificador temporário desta sessão"
+      : "Instalação local activa · " + installationId.slice(0, 8).toUpperCase();
   }
 
   function bindThemeControl() {
@@ -551,7 +470,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   bindSmartMobileNavigation();
   bindSidebar();
   bindControls();
-  bindAccount();
+  ensureLocalInstallation();
   bindThemeControl();
   bindCookieNotice();
   loadDatabase();
