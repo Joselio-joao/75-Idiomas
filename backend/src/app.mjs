@@ -57,6 +57,7 @@ export function createApp({repo,adminToken='',proposalLimit={max:10,windowMs:360
  const p=parseProposal(body);const[lf,lt]=await Promise.all([repo.getLanguage(p.from),repo.getLanguage(p.to)]);if(!lf||!lt)throw new HttpError(400,'unknown_language','Idioma desconhecido');
  if(lf.group!=='base'||lt.group!=='national')throw new HttpError(400,'validation','Origem deve ser português/inglês/francês e destino uma língua nacional de Angola');
  const created=await repo.createProposal(p);return json(201,{id:created.id,status:'pending',message:'Proposta recebida. Aguarda revisão humana; não é uma tradução validada.'});}],
+ ['GET',/^\/api\/v1\/admin\/security-events$/,async(req,_m,url)=>{await requireAdmin(req);const limit=Math.min(Math.max(parseInt(url.searchParams.get('limit')??'50',10)||50,1),100),offset=Math.max(parseInt(url.searchParams.get('offset')??'0',10)||0,0);return json(200,{items:await repo.listSecurityEvents({limit,offset})});}],
  ['GET',/^\/api\/v1\/admin\/proposals$/,async(req,_m,url)=>{await requireAdmin(req);const status=url.searchParams.get('status')??'pending';
  if(!['pending','accepted','rejected'].includes(status))throw new HttpError(400,'validation','status inválido');
  const limit=Math.min(Math.max(parseInt(url.searchParams.get('limit')??'50',10)||50,1),200),offset=Math.max(parseInt(url.searchParams.get('offset')??'0',10)||0,0);
