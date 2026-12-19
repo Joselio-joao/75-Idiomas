@@ -1924,8 +1924,8 @@ button,select,input,textarea{max-width:100%}
   border-bottom:1px solid var(--line);
 }
 .legal-operator img{
-  display:block;width:min(190px,38%);height:auto;max-height:72px;
-  object-fit:contain;object-position:left center;background:#fff;
+  display:block;width:46px;height:46px;flex:0 0 46px;max-height:none;
+  object-fit:contain;object-position:center;background:transparent;
 }
 .legal-operator div{display:grid;gap:5px;min-width:0}
 .legal-operator strong{font-size:13px;letter-spacing:.2px;color:var(--ink)}
