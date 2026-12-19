@@ -427,16 +427,6 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
         await submit(forgot, "password/forgot", () => { status.textContent = "Se a conta existir e o envio estiver configurado, receberás instruções por email."; forgot.reset(); });
       } catch (_) {}
     });
-    reset.addEventListener("submit", async (event) => {
-      event.preventDefault();
-      try {
-        await submit(reset, "password/reset", () => {
-          status.textContent = "Palavra-passe actualizada. Inicia sessão novamente.";
-          resetToken = ""; reset.hidden = true; login.hidden = false; register.hidden = true; forgot.hidden = true;
-          history.replaceState(null, "", window.location.pathname + window.location.hash);
-        });
-      } catch (_) {}
-    });
     logout.addEventListener("click", async () => {
       logout.disabled = true;
       try {
