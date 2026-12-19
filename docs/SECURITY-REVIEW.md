@@ -16,7 +16,7 @@ Estado desta revisão: implementação preparada em branch isolada; não represe
 | CORS | Lista exacta de origens permitidas e credenciais apenas para essas origens |
 | Validação | JSON obrigatório, corpo limitado, validação no servidor e limites de campos |
 | XSS | Interface usa textContent e criação de nós; não foram encontrados sinks directos innerHTML/eval no app.js revisto |
-| Rate limiting | Limite geral e limites específicos para login, registo, recuperação e propostas |
+| Rate limiting | Limite geral e limites específicos para login, registo, recuperação e propostas; pesquisa de tradução limitada a 30 pedidos por minuto por IP |
 | Monitorização | Eventos de login, falhas, registo, logout e redefinição; consulta restrita a administradores |
 | Cabeçalhos | CSP, nosniff, frame deny, Referrer-Policy e Permissions-Policy |
 | Segredos | Gitleaks configurado para varrer o histórico Git completo |
@@ -39,7 +39,7 @@ O histórico contém uma correspondência Gitleaks revista como falso positivo: 
 
 ## Limitações conhecidas
 
-- O limitador de pedidos é em memória por instância. Para várias instâncias, substituir por armazenamento partilhado.
+- O limitador de pedidos é em memória por instância. Para várias instâncias, substituir por armazenamento partilhado.\n- O endpoint de tradução aplica 30 pesquisas por minuto por IP, valida idiomas diferentes e limita o texto a 500 caracteres; este limite também depende de armazenamento partilhado quando houver várias instâncias.
 - Não há endpoints de upload nem de pagamento; continuam indisponíveis.
 - A recuperação de palavra-passe não envia email até o serviço Resend e as variáveis correspondentes estarem configurados.
 - Não foi possível verificar a configuração real de segredos, TLS, backups, permissões ou firewall no painel Render a partir do repositório.
