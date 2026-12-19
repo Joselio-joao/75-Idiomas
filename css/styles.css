@@ -1943,3 +1943,28 @@ button,select,input,textarea{max-width:100%}
  .settings-row .app-version{align-self:flex-start}
 }
 @media(prefers-reduced-motion:reduce){.legal-operator{transition:none}}
+
+
+/* Fix definitivo de visibilidade dos logótipos em todos os contextos e temas. */
+img[data-logo]{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  mix-blend-mode:normal!important;
+  background:transparent!important;
+}
+html[data-theme="light"] img[data-logo]{
+  filter:none!important;
+}
+html[data-theme="dark"] img[data-logo]{
+  filter:none!important;
+}
+.sidebar img[data-logo],.mobile-brand img[data-logo],.legal-operator img[data-logo]{
+  flex-shrink:0!important;
+}
+.legal-operator img[data-logo]{
+  width:64px!important;
+  height:48px!important;
+}
