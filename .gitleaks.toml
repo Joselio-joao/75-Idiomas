@@ -1,0 +1,5 @@
+[allowlist]
+description = "False positive: the legacy browser localStorage namespace is not a credential or API key."
+regexes = [
+  '''75idiomas-proposals-v1'''
+]
