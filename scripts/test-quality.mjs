@@ -74,7 +74,7 @@ test("HTML does not contain the exposed literal newline escape defect", () => {
 
 
 test("contribution interface points to the shared GitHub registry", () => {
-  assert.ok(html.includes("database-proposals"));
+  assert.ok(html.includes("proposta-linguistica.md"));
   assert.ok(app.includes('const GITHUB_REPO = "Joselio-joao/75-Idiomas"'));
   assert.ok(app.includes('issues/new?template=proposta-linguistica.md&title='));
   assert.ok(html.includes("Enviar para revisão"));
