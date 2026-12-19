@@ -431,7 +431,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     logout.addEventListener("click", async () => {
       logout.disabled = true;
       try {
-        await authRequest("logout", { method: "POST", headers: { "X-CSRF-Token": csrfToken } });
+        await authRequest("logout", { method: "POST", body: JSON.stringify({}), headers: { "X-CSRF-Token": csrfToken } });
         csrfToken = ""; showSignedOut();
       } catch (error) { status.textContent = error.message; }
       finally { logout.disabled = false; }
