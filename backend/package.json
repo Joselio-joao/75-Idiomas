@@ -1,0 +1,1 @@
+{"name":"75-idiomas-backend","version":"0.1.0","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"start":"node src/server.mjs","migrate":"node scripts/migrate.mjs","seed":"node scripts/seed.mjs","test":"node --test test/*.test.mjs"},"dependencies":{"pg":"^8.13.1"}}

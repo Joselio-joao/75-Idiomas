@@ -1,0 +1,17 @@
+name: backend
+on:
+  pull_request:
+    branches: [main]
+    paths: ['backend/**']
+  push:
+    branches: ['**']
+    paths: ['backend/**']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: cd backend && node --test test/*.test.mjs

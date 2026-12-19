@@ -73,10 +73,10 @@ test("HTML does not contain the exposed literal newline escape defect", () => {
 });
 
 
-test("contribution interface points to the shared GitHub registry", () => {
-  assert.ok(app.includes("proposta-linguistica.md"));
-  assert.ok(app.includes('const GITHUB_REPO = "Joselio-joao/75-Idiomas"'));
-  assert.ok(app.includes('issues/new?template=proposta-linguistica.md&title='));
+test("contribution interface submits proposals to the backend API", () => {
+  assert.ok(app.includes("API_BASE_URL"));
+  assert.ok(app.includes("/api/v1/proposals"));
+  assert.ok(app.includes('method: "POST"'));
   assert.ok(html.includes("Enviar para revisão"));
   assert.ok(!html.includes("Guardar proposta"));
 });
@@ -97,9 +97,10 @@ test("in-app navigation preserves browser back and forward history", async () =>
 });
 
 
-test("legal text accurately describes public GitHub proposals", () => {
-  assert.ok(html.includes("Issue pública no repositório GitHub"));
-  assert.ok(!html.includes("propostas ficam apenas no armazenamento local"));
+test("legal text accurately describes API-backed proposals", () => {
+  assert.ok(html.includes("API do projecto"));
+  assert.ok(html.includes("base de dados PostgreSQL"));
+  assert.ok(!html.includes("Issues públicas no repositório GitHub"));
   assert.ok(html.includes("<h2>3. Propostas linguísticas</h2>"));
 });
 
