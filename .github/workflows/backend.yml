@@ -2,7 +2,7 @@ name: backend-security
 on:
   pull_request:
     branches: [main]
-    paths: ['backend/**']
+    paths: ['backend/**', 'js/**', 'index.html', 'css/**', 'render.yaml']
   push:
     branches: ['**']
     paths: ['backend/**']
@@ -20,5 +20,7 @@ jobs:
         run: cd backend && npm install --ignore-scripts
       - name: Run API and authentication tests
         run: cd backend && npm test
+      - name: Check frontend JavaScript syntax
+        run: node --check js/app.js
       - name: Audit production dependencies
         run: cd backend && npm audit --omit=dev
