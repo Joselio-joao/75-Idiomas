@@ -15,7 +15,7 @@ services:
     branch: feature/render-api-postgres-integration
     rootDir: backend
     buildCommand: npm install
-    startCommand: npm start
+    startCommand: npm run migrate && npm run seed && npm start
     healthCheckPath: /health
     envVars:
       - key: DATABASE_URL
