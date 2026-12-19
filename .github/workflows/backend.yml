@@ -5,7 +5,7 @@ on:
     paths: ['backend/**', 'js/**', 'index.html', 'css/**', 'render.yaml']
   push:
     branches: ['**']
-    paths: ['backend/**']
+    paths: ['backend/**', 'js/**', 'index.html', 'css/**', 'render.yaml']
 permissions:
   contents: read
 jobs:
