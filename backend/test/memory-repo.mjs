@@ -15,6 +15,7 @@ export function createMemoryRepo(){
  createResetToken:async r=>resets.set(r.tokenHash,r),
  consumeResetToken:async({tokenHash,passwordHash})=>{const r=resets.get(tokenHash);if(!r||new Date(r.expiresAt)<=new Date())return false;const u=[...users.values()].find(x=>x.id===r.userId);if(!u)return false;u.password_hash=passwordHash;resets.delete(tokenHash);for(const[k,v]of sessions)if(v.userId===u.id)sessions.delete(k);return true;},
  logSecurityEvent:async e=>events.push(e),
+ listSecurityEvents:async({limit=50,offset=0})=>events.slice(offset,offset+limit),
  ensureBootstrapAdmin:async({email,passwordHash})=>{const u=users.get(email);if(u){u.role='admin';return;}users.set(email,{id:++userSeq,email,password_hash:passwordHash,role:'admin',is_active:true});},
 
  listLanguages:async({group})=>[...languages.values()].filter(l=>!group||l.group===group),
