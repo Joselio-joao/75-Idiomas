@@ -12,12 +12,15 @@ services:
     runtime: node
     plan: free
     region: frankfurt
-    branch: feature/render-api-postgres-integration
+    branch: main
     rootDir: backend
     buildCommand: npm install
-    startCommand: npm run migrate && npm run seed && npm start
+    preDeployCommand: npm run migrate
+    startCommand: npm start
     healthCheckPath: /health
     envVars:
+      - key: NODE_ENV
+        value: production
       - key: DATABASE_URL
         fromDatabase:
           name: 75-idiomas-db
@@ -26,3 +29,13 @@ services:
         value: https://joselio-joao.github.io
       - key: TRUST_PROXY
         value: "1"
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: EMAIL_FROM
+        sync: false
+      - key: PUBLIC_APP_URL
+        value: https://joselio-joao.github.io/75-Idiomas/
