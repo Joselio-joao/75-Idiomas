@@ -71,5 +71,5 @@ export function createApp({repo,adminToken='',proposalLimit={max:10,windowMs:360
  return async function handle(req,url,body){try{if(!apiAllow(req.ip))throw new HttpError(429,'rate_limited','Demasiados pedidos. Tente mais tarde.');
  for(const[method,re,fn]of routes){const m=re.exec(url.pathname);if(m&&method===req.method)return await fn(req,m,url,body);}
  if(routes.some(([,re])=>re.test(url.pathname)))throw new HttpError(405,'method_not_allowed','Método não permitido');throw new HttpError(404,'not_found','Rota não encontrada');
- }catch(e){if(e instanceof HttpError)return json(e.status,{error:{code:e.code,message:e.message}});console.error(e);return json(500,{error:{code:'internal',message:'Erro interno'}});}};
+ }catch(e){if(e instanceof HttpError)return json(e.status,{error:{code:e.code,message:e.message}});console.error('Unhandled API error:',e?.name??'Error');return json(500,{error:{code:'internal',message:'Erro interno'}});}};
 }
