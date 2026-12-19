@@ -361,8 +361,17 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
 
   function applyTheme(theme) {
     const selected = theme === "dark" ? "dark" : "light";
+    const logoPath = selected === "dark"
+      ? "assets/75-idiomas-logo-dark.svg?v=20261219-brand-theme1"
+      : "assets/75-idiomas-logo-light.svg?v=20261219-brand-theme1";
     document.documentElement.setAttribute("data-theme", selected);
     document.documentElement.style.colorScheme = selected;
+
+    // Keep every brand mark synchronized with the active appearance.
+    document.querySelectorAll("img[data-logo]").forEach((logo) => {
+      if (logo.getAttribute("src") !== logoPath) logo.setAttribute("src", logoPath);
+    });
+
     const selector = $("theme-select");
     if (selector) selector.value = selected;
     try { localStorage.setItem(THEME_KEY, selected); } catch (_) {}
