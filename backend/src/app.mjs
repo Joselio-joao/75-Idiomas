@@ -32,13 +32,13 @@ export function createApp({repo,adminToken='',proposalLimit={max:10,windowMs:360
   const user=await repo.createUser({email,passwordHash:await hashPassword(password)});const token=randomToken(),csrf=randomToken(24);
   await repo.createSession({userId:user.id,tokenHash:tokenHash(token),csrfHash:tokenHash(csrf),expiresAt:new Date(Date.now()+7*86400000),ipHash:ipHash(req),userAgent:String(req.headers['user-agent']??'').slice(0,300)});
   await repo.logSecurityEvent({eventType:'account_registered',userId:user.id,ipHash:ipHash(req)});
-  return json(201,{user:{id:user.id,email:user.email,role:user.role}},{'Set-Cookie':[sessionCookie(token,secureCookies),csrfCookie(csrf,secureCookies)]});}],
+  return json(201,{user:{id:user.id,email:user.email,role:user.role},csrfToken:csrf},{'Set-Cookie':[sessionCookie(token,secureCookies),csrfCookie(csrf,secureCookies)]});}],
  ['POST',/^\/api\/v1\/auth\/login$/,async(req,_m,_url,body)=>{if(!authAllow(req.ip))throw new HttpError(429,'rate_limited','Demasiadas tentativas. Tente mais tarde.');
   const email=String(body?.email??'').trim().toLowerCase(),password=body?.password;const user=validEmail(email)?await repo.findUserByEmail(email):null;
   if(!user||!user.is_active||!await verifyPassword(password,user.password_hash)){await repo.logSecurityEvent({eventType:'login_failed',userId:user?.id??null,ipHash:ipHash(req)});throw new HttpError(401,'invalid_credentials','Email ou palavra-passe incorrectos.');}
   const token=randomToken(),csrf=randomToken(24);await repo.createSession({userId:user.id,tokenHash:tokenHash(token),csrfHash:tokenHash(csrf),expiresAt:new Date(Date.now()+7*86400000),ipHash:ipHash(req),userAgent:String(req.headers['user-agent']??'').slice(0,300)});
   await repo.updateLogin(user.id);await repo.logSecurityEvent({eventType:'login_success',userId:user.id,ipHash:ipHash(req)});
-  return json(200,{user:{id:user.id,email:user.email,role:user.role}},{'Set-Cookie':[sessionCookie(token,secureCookies),csrfCookie(csrf,secureCookies)]});}],
+  return json(200,{user:{id:user.id,email:user.email,role:user.role},csrfToken:csrf},{'Set-Cookie':[sessionCookie(token,secureCookies),csrfCookie(csrf,secureCookies)]});}],
  ['GET',/^\/api\/v1\/auth\/me$/,async(req)=>{const user=await requireUser(req);return json(200,{user:{id:user.id,email:user.email,role:user.role},csrfToken:cookies(req.headers.cookie)['75_csrf']});}],
  ['POST',/^\/api\/v1\/auth\/logout$/,async(req)=>{const user=await requireUser(req,{csrf:true});const raw=cookies(req.headers.cookie)['75_session'];await repo.deleteSession(tokenHash(raw));await repo.logSecurityEvent({eventType:'logout',userId:user.id,ipHash:ipHash(req)});return json(204,undefined,{'Set-Cookie':clearCookies()});}],
  ['POST',/^\/api\/v1\/auth\/password\/forgot$/,async(req,_m,_url,body)=>{if(!resetAllow(req.ip))throw new HttpError(429,'rate_limited','Demasiados pedidos. Tente mais tarde.');
