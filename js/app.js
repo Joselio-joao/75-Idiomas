@@ -404,6 +404,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       try {
         const values = Object.fromEntries(new FormData(form).entries());
         const payload = await authRequest(path, { method: "POST", body: JSON.stringify(values) });
+        if (payload.csrfToken) csrfToken = payload.csrfToken;
         if (after) after(payload);
         return payload;
       } catch (error) {
