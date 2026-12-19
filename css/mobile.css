@@ -1,0 +1,91 @@
+/* 75 Idiomas — adaptação mobile-first para iOS e Android. */
+:root { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html { min-height: 100%; }
+body { min-height: 100dvh; overscroll-behavior-y: contain; }
+button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+button, .side-link, .bottom-link { touch-action: manipulation; }
+input, select, textarea { font-size: 16px; }
+img, svg { max-width: 100%; }
+
+@media (max-width: 900px) {
+  html, body { width: 100%; min-width: 320px; }
+  body { padding-top: env(safe-area-inset-top); }
+  .app-shell { min-height: 100dvh; }
+  .workspace { min-height: calc(100dvh - 58px); }
+  #main-content { width: 100%; min-width: 0; padding-left: clamp(16px, 4.5vw, 28px); padding-right: clamp(16px, 4.5vw, 28px); }
+  .page { width: 100%; min-width: 0; }
+  .page-heading { max-width: 100%; }
+  .page-heading h1 { font-size: clamp(30px, 8vw, 42px); line-height: 1.08; }
+  .page-heading .lead { max-width: 60ch; }
+  .translator, .contribution-form, .settings-content, .legal-content { width: 100%; max-width: 100%; }
+  .translation-fields { grid-template-columns: minmax(0, 1fr); }
+  .translation-field textarea { min-height: 148px; resize: vertical; }
+  .language-controls { display: grid; grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1fr); align-items: end; gap: 9px; }
+  .language-controls label { min-width: 0; }
+  .language-controls select { width: 100%; min-width: 0; }
+  .swap-button { width: 44px; height: 44px; align-self: end; }
+  .input-footer { align-items: stretch; flex-direction: column; gap: 14px; }
+  .input-footer .primary-button { width: 100%; min-height: 48px; justify-content: center; }
+  .catalog-tools { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; }
+  .search-field { min-width: 0; width: 100%; }
+  .search-field input { width: 100%; min-width: 0; }
+  .language-item { min-width: 0; }
+  .contribution-form { grid-template-columns: minmax(0, 1fr); }
+  .contribution-form > * { min-width: 0; }
+  .contribution-form .full-field { grid-column: 1; }
+  .contribution-form button { width: 100%; min-height: 48px; }
+  .settings-row { gap: 16px; align-items: flex-start; flex-direction: column; }
+  .settings-row > * { max-width: 100%; }
+  .theme-select-label, .theme-select { width: 100%; }
+  .mobile-nav {
+    position: fixed;
+    z-index: 40;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 7px max(12px, env(safe-area-inset-right)) calc(7px + env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+    min-height: calc(62px + env(safe-area-inset-bottom));
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+    box-sizing: border-box;
+    background: var(--surface, #fff);
+  }
+  .mobile-nav .bottom-link { min-width: 0; min-height: 48px; padding: 6px 3px; }
+  .mobile-nav .bottom-link span { white-space: nowrap; }
+  .workspace { padding-bottom: calc(78px + env(safe-area-inset-bottom)); }
+  body.mobile-nav-hidden .mobile-nav { transform: translateY(calc(100% + env(safe-area-inset-bottom))); }
+  .mobile-nav { transition: transform .22s ease; }
+  .cookie-notice {
+    left: max(12px, env(safe-area-inset-left));
+    right: max(12px, env(safe-area-inset-right));
+    bottom: calc(74px + env(safe-area-inset-bottom));
+    width: auto;
+    max-width: none;
+  }
+  .sidebar {
+    padding-top: calc(22px + env(safe-area-inset-top));
+    padding-bottom: calc(24px + env(safe-area-inset-bottom));
+  }
+  .menu-toggle, .sidebar-close, .cookie-dismiss { min-width: 44px; min-height: 44px; }
+}
+
+@media (max-width: 420px) {
+  #main-content { padding-left: 15px; padding-right: 15px; }
+  .topbar { padding-left: 12px; padding-right: 12px; }
+  .crumb { max-width: 42vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .mobile-nav .bottom-link { font-size: 11px; }
+  .language-controls { grid-template-columns: minmax(0, 1fr) 38px minmax(0, 1fr); gap: 6px; }
+  .swap-button { width: 38px; }
+}
+
+@media (orientation: landscape) and (max-height: 500px) and (max-width: 900px) {
+  .mobile-nav { min-height: 52px; padding-top: 3px; padding-bottom: calc(3px + env(safe-area-inset-bottom)); }
+  .mobile-nav .bottom-link { min-height: 42px; flex-direction: row; gap: 7px; }
+  .workspace { padding-bottom: 66px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-nav { transition: none; }
+}
