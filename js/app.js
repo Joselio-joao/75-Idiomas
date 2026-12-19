@@ -4,7 +4,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   "use strict";
 
   const DATA_PATH = "data/";
-  const API_BASE_URL = "https://75-idiomas-api.onrender.com";
+  const API_BASE_URL = "https://seven5-idiomas-api.onrender.com";
   const COOKIE_NOTICE_KEY = "75idiomas-cookie-notice-v1";
   const THEME_KEY = "75idiomas-theme-v1";
   const GITHUB_REPO = "Joselio-joao/75-Idiomas";
