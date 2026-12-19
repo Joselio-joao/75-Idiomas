@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "75 Idiomas — Línguas de Angola",
+  "short_name": "75 Idiomas",
+  "description": "Preservar, aprender e aproximar as línguas de Angola.",
+  "lang": "pt-AO",
+  "start_url": "./index.html#traduzir",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#171717",
+  "icons": [
+    {
+      "src": "./assets/75-idiomas-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/75-idiomas-logo-light.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
