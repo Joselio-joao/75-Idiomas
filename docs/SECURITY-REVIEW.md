@@ -11,7 +11,7 @@ Estado desta revisão: implementação preparada em branch isolada; não represe
 | Sessões | Token aleatório, hash na base de dados, cookie HttpOnly/Secure e expiração de 7 dias |
 | CSRF | Cookie CSRF + cabeçalho verificado em operações autenticadas |
 | Administração | Role admin obrigatório; token Bearer legado desactivado por padrão |
-| Banco de dados | PostgreSQL; consultas parametrizadas; tabelas de utilizadores, sessões e auditoria |
+| Banco de dados | PostgreSQL; consultas parametrizadas; tabelas de utilizadores, sessões e auditoria; TLS com validação de certificado no serviço e nas migrações |
 | HTTPS | Redireccionamento para HTTPS atrás do proxy Render e HSTS em produção |
 | CORS | Lista exacta de origens permitidas e credenciais apenas para essas origens |
 | Validação | JSON obrigatório, corpo limitado, validação no servidor e limites de campos |
@@ -33,6 +33,7 @@ O histórico contém uma correspondência Gitleaks revista como falso positivo: 
 - Definir `ADMIN_EMAIL` e `ADMIN_PASSWORD` para criar a conta administrativa inicial.
 - Definir `RESEND_API_KEY`, `EMAIL_FROM` e `PUBLIC_APP_URL` para envio real dos links de recuperação.
 - Confirmar que o serviço Render usa a branch `main` após a integração.
+- `PGSSLMODE=require` está declarado no blueprint; confirmar no primeiro arranque que o certificado TLS do PostgreSQL é validado sem erros.
 - Confirmar a execução das migrações e testar as operações com PostgreSQL real.
 - Testar sessões em Safari/iOS e browsers Android; a origem GitHub Pages e a API Render são sites diferentes, pelo que o comportamento de cookies de terceiros deve ser validado. Um domínio próprio da API sob o mesmo site é preferível.
 
