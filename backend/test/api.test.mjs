@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { createApp } from '../src/app.mjs';
 import { createMemoryRepo } from './memory-repo.mjs';
 const TOKEN='segredo-de-teste';
-function setup(opts={}){const repo=createMemoryRepo(),handle=createApp({repo,adminToken:TOKEN,...opts});const call=(method,path,body,headers={})=>handle({method,headers,ip:'1.1.1.1'},new URL(path,'http://x'),body);const admin={authorization:`Bearer ${TOKEN}`};return{repo,call,admin};}
+function setup(opts={}){const repo=createMemoryRepo(),handle=createApp({repo,adminToken:TOKEN,allowLegacyAdminToken:true,...opts});const call=(method,path,body,headers={})=>handle({method,headers,ip:'1.1.1.1'},new URL(path,'http://x'),body);const admin={authorization:`Bearer ${TOKEN}`};return{repo,call,admin};}
 const valid={from:'pt',to:'umbundu',sourceText:'Bom dia',targetText:'Kalunga',context:'saudação'};
 test('health e lista de idiomas',async()=>{const{call}=setup();assert.equal((await call('GET','/health')).status,200);assert.equal((await call('GET','/api/v1/languages?group=national')).data.items.length,2);assert.equal((await call('GET','/api/v1/languages?group=x')).status,400);});
 test('rota inexistente e método errado',async()=>{const{call}=setup();assert.equal((await call('GET','/nada')).status,404);assert.equal((await call('POST','/health',{})).status,405);});
