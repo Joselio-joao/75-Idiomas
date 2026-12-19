@@ -15,5 +15,3 @@ jobs:
         with:
           node-version: 22
       - run: cd backend && node --test test/*.test.mjs
-
-  workflow_dispatch:
