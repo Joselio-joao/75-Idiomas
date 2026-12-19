@@ -1,8 +1,8 @@
 # Backend — 75 Idiomas
 
-API em Node.js 22 (sem framework) + PostgreSQL. Só publica traduções validadas e com fonte; propostas ficam pendentes até revisão humana.
+API Node.js 22 + PostgreSQL. O serviço mantém a revisão humana das propostas e oferece autenticação de contas, sessões e recuperação de palavra-passe.
 
-## Executar localmente
+## Desenvolvimento
 
 ```bash
 cd backend
@@ -15,36 +15,47 @@ npm test
 npm start
 ```
 
-## Render
+## Variáveis de ambiente
 
-Root Directory: `backend`; Runtime: Node; Build: `npm install`; Start: `npm start`; Health check: `/health`.
+- `DATABASE_URL`: URL PostgreSQL privada do Render.
+- `NODE_ENV=production`: activa as verificações estritas de produção.
+- `CORS_ORIGINS`: lista exacta de origens autorizadas, separadas por vírgula.
+- `TRUST_PROXY=1`: obrigatório no Render para reconhecer HTTPS e IP encaminhado.
+- `ADMIN_EMAIL` e `ADMIN_PASSWORD`: criam/promovem a conta administrativa no arranque. A palavra-passe deve ter 12–128 caracteres, maiúsculas, minúsculas e números.
+- `RESEND_API_KEY`, `EMAIL_FROM`, `PUBLIC_APP_URL`: necessários para enviar links de recuperação. O token expira em 30 minutos e é de utilização única.
 
-Variáveis do serviço:
-- `DATABASE_URL`: Internal Database URL do PostgreSQL Render.
-- `ADMIN_TOKEN`: segredo longo gerado fora do repositório.
-- `CORS_ORIGINS=https://joselio-joao.github.io`
-- `TRUST_PROXY=1`
+Não guardar segredos no repositório, no frontend, em issues ou em logs. Configurar os valores no painel Render.
 
-Executar uma vez, após API e base estarem prontas: `npm run migrate && npm run seed`. Não executar o seed em cada arranque.
-
-## Endpoints
+## Autenticação
 
 | Método | Rota | Acesso |
 |---|---|---|
-| GET | `/health` | Público |
-| GET | `/api/v1/languages` | Público |
-| GET | `/api/v1/translate?from=pt&to=umbundu&q=texto` | Público |
-| POST | `/api/v1/proposals` | Público, limitado por IP |
-| GET | `/api/v1/admin/proposals` | Bearer token |
-| POST | `/api/v1/admin/proposals/:id/accept` | Bearer token |
-| POST | `/api/v1/admin/proposals/:id/reject` | Bearer token |
-| POST | `/api/v1/admin/entries/:id/review` | Bearer token |
+| POST | `/api/v1/auth/register` | Público, limitado por IP |
+| POST | `/api/v1/auth/login` | Público, limitado por IP |
+| GET | `/api/v1/auth/me` | Sessão |
+| POST | `/api/v1/auth/logout` | Sessão + CSRF |
+| POST | `/api/v1/auth/password/forgot` | Público, limitado por IP |
+| POST | `/api/v1/auth/password/reset` | Token de utilização única |
+| GET | `/api/v1/admin/proposals` | Conta com role admin |
+| POST | `/api/v1/admin/*` | Conta admin + CSRF |
 
-## Garantias
+Palavras-passe são armazenadas com scrypt e salt individual. As sessões usam tokens aleatórios, guardados na base apenas como hashes, cookies HttpOnly/Secure e protecção CSRF. A redefinição invalida as sessões existentes. A conta inicial de administração é configurada por variáveis de ambiente.
 
-- A base rejeita `validated` sem referência de fonte.
-- Contactos de proponentes não são devolvidos pela API pública.
-- O token administrativo nunca deve estar no frontend.
-- Propostas aceites criam entradas `proposed`; validação editorial é etapa separada.
+## Segurança HTTP e dados
 
-> Atenção: a base PostgreSQL do plano gratuito Render expira em 30 dias. Migrar para um plano persistente antes da data de expiração mostrada no painel.
+- HTTPS obrigatório atrás do proxy Render; HSTS, CSP restritiva, X-Frame-Options, Referrer-Policy, Permissions-Policy e nosniff.
+- CORS por allowlist exacta, com credenciais apenas para origens autorizadas.
+- JSON obrigatório, corpo limitado a 32 KiB, timeout de pedidos e rate limit geral e por operação.
+- Validação no servidor; consultas SQL parametrizadas.
+- Eventos de segurança registados sem guardar palavras-passe ou tokens.
+- Não existe endpoint de upload nem de pagamento nesta versão; essas superfícies não são abertas sem requisitos e validação próprios.
+
+## Operação no Render
+
+Configurar os segredos em Environment. Para activar a recuperação de palavra-passe, configurar Resend e a URL pública. Confirmar que o serviço usa a branch aprovada e que as migrações foram executadas antes de iniciar a versão nova.
+
+O administrador deve ser criado com `ADMIN_EMAIL` e `ADMIN_PASSWORD`. Não usar `ADMIN_TOKEN` no frontend. Tokens Bearer antigos estão desactivados por padrão.
+
+## Testes
+
+`npm test` executa testes de API e autenticação. `npm run audit` verifica vulnerabilidades conhecidas nas dependências instaladas. Antes de produção, executar também testes com PostgreSQL real e validar os segredos e a configuração no painel Render.
