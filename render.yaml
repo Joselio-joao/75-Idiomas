@@ -26,5 +26,3 @@ services:
         value: https://joselio-joao.github.io
       - key: TRUST_PROXY
         value: "1"
-      - key: ADMIN_TOKEN
-        sync: false
