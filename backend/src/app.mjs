@@ -15,7 +15,7 @@ const csrfCookie=(token,secure)=>`75_csrf=${encodeURIComponent(token)}; ${csrfOp
 const clearCookies=()=>['75_session=; Path=/; HttpOnly; Secure; SameSite=None; Max-Age=0','75_csrf=; Path=/; Secure; SameSite=None; Max-Age=0'];
 export function createApp({repo,adminToken='',proposalLimit={max:10,windowMs:3600000},secureCookies=true,sendPasswordReset=async()=>false,allowLegacyAdminToken=false}){
  const proposalAllow=makeLimiter(proposalLimit.max,proposalLimit.windowMs);
- const authAllow=makeLimiter(8,15*60*1000),registerAllow=makeLimiter(5,60*60*1000),resetAllow=makeLimiter(4,60*60*1000),apiAllow=makeLimiter(120,60*1000);
+ const authAllow=makeLimiter(8,15*60*1000),registerAllow=makeLimiter(5,60*60*1000),resetAllow=makeLimiter(4,60*60*1000),translateAllow=makeLimiter(30,60*1000),apiAllow=makeLimiter(120,60*1000);
  const ipHash=req=>tokenHash(String(req.ip??'unknown'));
  const sessionFor=async req=>{const raw=cookies(req.headers.cookie)['75_session'];if(!raw)return null;return repo.getSession(tokenHash(raw));};
  const requireUser=async(req,{csrf=false}={})=>{const user=await sessionFor(req);if(!user)throw new HttpError(401,'unauthorized','Autenticação necessária');if(csrf){const jar=cookies(req.headers.cookie),header=req.headers['x-csrf-token']??'';if(!jar['75_csrf']||!header||jar['75_csrf']!==header||tokenHash(header)!==user.csrf_hash)throw new HttpError(403,'csrf_failed','Verificação de segurança falhou');}return user;};
