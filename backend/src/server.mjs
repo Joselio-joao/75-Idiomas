@@ -12,6 +12,8 @@ const required=['DATABASE_URL','CORS_ORIGINS'];
 for(const key of required)if(!process.env[key])throw new Error(`Required environment variable missing: ${key}`);
 let dbUrl;try{dbUrl=new URL(process.env.DATABASE_URL);}catch{throw new Error('DATABASE_URL must be a valid PostgreSQL URL');}
 if(!['postgres:','postgresql:'].includes(dbUrl.protocol))throw new Error('DATABASE_URL must use PostgreSQL');
+if(!ORIGINS.length)throw new Error('CORS_ORIGINS must contain at least one allowed origin');
+if(ORIGINS.some(origin=>{try{const u=new URL(origin);return u.origin!==origin||!['https:','http:'].includes(u.protocol);}catch{return true;}}))throw new Error('CORS_ORIGINS contains an invalid origin');
 if(production&&ORIGINS.some(origin=>!origin.startsWith('https://')))throw new Error('Production CORS_ORIGINS must contain HTTPS origins only');
 if(production&&process.env.TRUST_PROXY!=='1')throw new Error('TRUST_PROXY=1 is required behind Render HTTPS proxy');
 const repo=createPgRepo(process.env.DATABASE_URL);
