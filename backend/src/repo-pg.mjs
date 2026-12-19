@@ -3,7 +3,7 @@ import { norm } from './util.mjs';
 const entryRow=r=>({id:r.id,context:r.context,variant:r.variant,source:{type:r.source_type,reference:r.source_reference},sourceReference:r.source_reference,status:r.status});
 export function createPgRepo(connectionString){
  if(!connectionString)throw new Error('DATABASE_URL não definido');
- const pool=new pg.Pool({connectionString,max:10,ssl:process.env.PGSSLMODE==='require'?{rejectUnauthorized:false}:undefined});
+ const pool=new pg.Pool({connectionString,max:10,ssl:process.env.PGSSLMODE==='require'?{rejectUnauthorized:true}:undefined});
  const tx=async fn=>{const c=await pool.connect();try{await c.query('BEGIN');const r=await fn(c);await c.query('COMMIT');return r;}catch(e){await c.query('ROLLBACK').catch(()=>{});throw e;}finally{c.release();}};
  const getEntryWith=async(q,id)=>{const{rows}=await q.query('SELECT * FROM entries WHERE id=$1',[id]);if(!rows[0])return null;const t=await q.query('SELECT language_code,text FROM entry_translations WHERE entry_id=$1',[id]);return{...entryRow(rows[0]),translations:Object.fromEntries(t.rows.map(x=>[x.language_code,x.text]))};};
  return{
