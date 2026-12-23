@@ -1,6 +1,6 @@
 # Backend — 75 Idiomas
 
-API Node.js 22 + PostgreSQL. O serviço mantém a revisão humana das propostas e oferece autenticação de contas, sessões e recuperação de palavra-passe.
+API Node.js 22 + PostgreSQL. A aplicação não tem contas de utilizadores finais, registo, login, sessões ou recuperação de palavra-passe. A revisão editorial é uma função administrativa separada, protegida por token exclusivamente no servidor.
 
 ## Desenvolvimento
 
@@ -17,45 +17,34 @@ npm start
 
 ## Variáveis de ambiente
 
-- `DATABASE_URL`: URL PostgreSQL privada do Render.
-- `NODE_ENV=production`: activa as verificações estritas de produção.
-- `CORS_ORIGINS`: lista exacta de origens autorizadas, separadas por vírgula.
-- `TRUST_PROXY=1`: obrigatório no Render para reconhecer HTTPS e IP encaminhado.
-- `ADMIN_EMAIL` e `ADMIN_PASSWORD`: criam/promovem a conta administrativa no arranque. A palavra-passe deve ter 12–128 caracteres, maiúsculas, minúsculas e números.
-- `RESEND_API_KEY`, `EMAIL_FROM`, `PUBLIC_APP_URL`: necessários para enviar links de recuperação. O token expira em 30 minutos e é de utilização única.
+- `DATABASE_URL`: URL PostgreSQL privada.
+- `NODE_ENV=production`: activa verificações estritas de produção.
+- `CORS_ORIGINS`: origens exactas autorizadas.
+- `TRUST_PROXY=1`: configuração para o proxy Render.
+- `PGSSLMODE=require`: exige TLS para PostgreSQL quando aplicável.
+- `ADMIN_TOKEN`: token administrativo interno opcional. Nunca colocar no frontend, no repositório ou em mensagens.
 
-Não guardar segredos no repositório, no frontend, em issues ou em logs. Configurar os valores no painel Render.
+## Dados linguísticos
 
-## Autenticação
-
-| Método | Rota | Acesso |
-|---|---|---|
-| POST | `/api/v1/auth/register` | Público, limitado por IP |
-| POST | `/api/v1/auth/login` | Público, limitado por IP |
-| GET | `/api/v1/auth/me` | Sessão |
-| POST | `/api/v1/auth/logout` | Sessão + CSRF |
-| POST | `/api/v1/auth/password/forgot` | Público, limitado por IP |
-| POST | `/api/v1/auth/password/reset` | Token de utilização única |
-| GET | `/api/v1/admin/proposals` | Conta com role admin |
-| POST | `/api/v1/admin/*` | Conta admin + CSRF |
-
-Palavras-passe são armazenadas com scrypt e salt individual. As sessões usam tokens aleatórios, guardados na base apenas como hashes, cookies HttpOnly/Secure e protecção CSRF. A redefinição invalida as sessões existentes. A conta inicial de administração é configurada por variáveis de ambiente.
+- `data/languages.json` contém o catálogo.
+- `data/dictionary.json` contém entradas com pelo menos dois idiomas, fonte e estado editorial.
+- `npm run seed` actualiza os idiomas e insere apenas entradas lexicais com IDs ainda inexistentes. Não substitui entradas existentes nem altera o estado editorial já guardado.
+- A pesquisa pública devolve apenas entradas com estado `validated` e referência de fonte.
+- Propostas e candidatos não são traduções confirmadas; exigem revisão linguística humana.
 
 ## Segurança HTTP e dados
 
-- HTTPS obrigatório atrás do proxy Render; HSTS, CSP restritiva, X-Frame-Options, Referrer-Policy, Permissions-Policy e nosniff.
-- CORS por allowlist exacta, com credenciais apenas para origens autorizadas.
-- JSON obrigatório, corpo limitado a 32 KiB, timeout de pedidos e rate limit geral e por operação.
-- Validação no servidor; consultas SQL parametrizadas.
-- Eventos de segurança registados sem guardar palavras-passe ou tokens.
-- Não existe endpoint de upload nem de pagamento nesta versão; essas superfícies não são abertas sem requisitos e validação próprios.
+- HTTPS obrigatório atrás do proxy Render; HSTS e cabeçalhos de segurança.
+- CORS por allowlist exacta.
+- JSON obrigatório, corpo limitado a 32 KiB e limites de pedidos.
+- Validação no servidor e consultas SQL parametrizadas.
+- Eventos de segurança sem guardar tokens ou palavras-passe.
+- Não existem rotas públicas de conta, upload ou pagamento nesta versão.
 
-## Operação no Render
+## Operação
 
-Configurar os segredos em Environment. Para activar a recuperação de palavra-passe, configurar Resend e a URL pública. Confirmar que o serviço usa a branch aprovada e que as migrações foram executadas antes de iniciar a versão nova.
-
-O administrador deve ser criado com `ADMIN_EMAIL` e `ADMIN_PASSWORD`. Não usar `ADMIN_TOKEN` no frontend. Tokens Bearer antigos estão desactivados por padrão.
+Executar migrações e seed apenas no ambiente pretendido, depois de confirmar a branch e a base de dados. O seed não faz deploy nem altera o código publicado. Não executar migrações ou comandos contra a base de produção sem autorização específica.
 
 ## Testes
 
-`npm test` executa testes de API e autenticação. `npm run audit` verifica vulnerabilidades conhecidas nas dependências instaladas. Antes de produção, executar também testes com PostgreSQL real e validar os segredos e a configuração no painel Render.
+`npm test` executa os testes da API. `npm run audit` verifica vulnerabilidades conhecidas nas dependências. Antes de produção, executar também testes com PostgreSQL real e validar a configuração do serviço.
