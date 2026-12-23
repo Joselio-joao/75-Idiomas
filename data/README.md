@@ -5,11 +5,18 @@ A base linguística é versionada no GitHub e importada para PostgreSQL pelo pro
 - `languages.json`: catálogo de idiomas e metadados de identificação.
 - `dictionary.json`: entradas lexicais com equivalentes em português e inglês, forma na língua nacional, contexto, variante, fonte e estado editorial.
 
+## Disponibilidade do catálogo
+
+- **Disponíveis com dados em revisão:** Umbundu (119), Kimbundu (95), Kikongo (55) e Cokwe (71).
+- **Em preparação:** Ngangela, Kwanyama, Nyaneka, Fiote, Luvale e Mbunda.
+
+O estado `available` indica que existem registos no corpus e que a língua pode ser escolhida na interface. Não significa que as traduções estejam confirmadas: os 340 registos permanecem `proposed` e não são devolvidos pela pesquisa pública até validação. As línguas em preparação ficam desactivadas nos selectores e são bloqueadas também pela API.
+
 ## Corpus histórico inicial
 
 O dicionário contém agora 340 candidatos lexicais, todos com estado `proposed`:
-- 116 candidatos de Umbundu, a partir da secção English–Umbundu de Sanders e Fay (1885), que descreve vocabulário usado em Bailundo, Bié e regiões vizinhas.
-- 53 candidatos de Kikongo/Kongo, a partir da secção English–Kongo de W. Holman Bentley (1887), referente à variedade descrita para São Salvador/Mbanza Kongo.
+- 119 candidatos de Umbundu, incluindo 116 a partir da secção English–Umbundu de Sanders e Fay (1885), que descreve vocabulário usado em Bailundo, Bié e regiões vizinhas.
+- 55 candidatos de Kikongo/Kongo, incluindo 53 a partir da secção English–Kongo de W. Holman Bentley (1887), referente à variedade descrita para São Salvador/Mbanza Kongo.
 - 9 candidatos do lote documental inicial, distribuídos por Cokwe, Kimbundu, Kikongo e Umbundu.
 - 162 candidatos adicionais a partir do ASJP Database v21, conjunto de dados com licença CC BY 4.0: 69 Cokwe e 93 Kimbundu, preservando as listas e referências de origem.
 
