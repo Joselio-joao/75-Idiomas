@@ -454,13 +454,28 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
         const response = await fetch(API_BASE_URL + "/api/v1/languages", { headers: { Accept: "application/json" } });
         if (!response.ok) throw new Error("API de idiomas indisponível");
         const payload = await response.json();
-        languageData = (payload.items || []).map((remote) => ({
-          ...(localByCode.get(remote.code) || {}),
-          ...remote,
-          availabilityStatus: localByCode.get(remote.code)?.availabilityStatus || remote.availabilityStatus || "preparing",
-          availabilityLabel: localByCode.get(remote.code)?.availabilityLabel || remote.availabilityLabel || "Em preparação",
-          corpusEntries: localByCode.get(remote.code)?.corpusEntries || 0
-        }));
+        const remoteItems = Array.isArray(payload.items) ? payload.items : [];
+        const remoteByCode = new Map(remoteItems.filter((item) => item && item.code).map((item) => [item.code, item]));
+
+        // O catálogo versionado local é a fonte principal da lista.
+        // A API apenas complementa os registos; uma resposta vazia/incompleta
+        // nunca pode fazer desaparecer línguas do selector ou do catálogo.
+        languageData = localLanguages.map((local) => {
+          const remote = remoteByCode.get(local.code) || {};
+          return {
+            ...remote,
+            ...local,
+            availabilityStatus: local.availabilityStatus || remote.availabilityStatus || (local.group === "base" ? "available" : "preparing"),
+            availabilityLabel: local.availabilityLabel || remote.availabilityLabel || (local.group === "base" ? "Idioma de partida" : "Em preparação"),
+            corpusEntries: Number.isFinite(local.corpusEntries) ? local.corpusEntries : (remote.corpusEntries || 0)
+          };
+        });
+
+        // Preserva também eventuais idiomas novos que só existam na API.
+        const localCodes = new Set(localLanguages.map((language) => language.code));
+        remoteItems.forEach((remote) => {
+          if (remote && remote.code && !localCodes.has(remote.code)) languageData.push(remote);
+        });
       } catch (apiError) {
         console.warn("API de idiomas indisponível; a usar catálogo local:", apiError);
         languageData = localLanguages;
