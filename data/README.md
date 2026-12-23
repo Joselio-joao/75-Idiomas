@@ -7,14 +7,24 @@ A base linguística é versionada no GitHub e importada para PostgreSQL pelo pro
 
 ## Corpus histórico inicial
 
-O dicionário contém agora 178 candidatos lexicais, todos com estado `proposed`:
+O dicionário contém agora 340 candidatos lexicais, todos com estado `proposed`:
 - 116 candidatos de Umbundu, a partir da secção English–Umbundu de Sanders e Fay (1885), que descreve vocabulário usado em Bailundo, Bié e regiões vizinhas.
 - 53 candidatos de Kikongo/Kongo, a partir da secção English–Kongo de W. Holman Bentley (1887), referente à variedade descrita para São Salvador/Mbanza Kongo.
 - 9 candidatos do lote documental inicial, distribuídos por Cokwe, Kimbundu, Kikongo e Umbundu.
+- 162 candidatos adicionais a partir do ASJP Database v21, conjunto de dados com licença CC BY 4.0: 69 Cokwe e 93 Kimbundu, preservando as listas e referências de origem.
 
 As duas obras históricas estão disponíveis em colecções digitais institucionais. A Library of Congress indica que o vocabulário Umbundu de 1885 está em domínio público e é livre para reutilização nos EUA; para a obra Kongo de 1887, a Library of Congress informa que não conhece restrições de direitos e que os materiais da colecção podem ser reutilizados. As referências são mantidas nas entradas:
 - Sanders & Fay (1885): https://www.loc.gov/item/44038083/ e https://archive.org/details/vocabularyofumbu00sand
 - Bentley (1887): https://www.loc.gov/item/44017616/ e https://archive.org/details/dictionarygramma00bent
+
+## Conjunto aberto ASJP (CC BY 4.0)
+
+Foram adicionados 162 candidatos lexicais do ASJP Database v21 (2025), distribuído sob Creative Commons Attribution 4.0 International. As formas são mantidas como transcrições simplificadas do conjunto ASJP; não devem ser tratadas como ortografia oficial sem validação. Foram preservadas a atribuição do conjunto, a referência original, o identificador da lista e o identificador da forma em cada registo.
+
+- Conjunto e licença: https://github.com/lexibank/asjp/tree/v21 e https://creativecommons.org/licenses/by/4.0/
+- Versão arquivada: https://doi.org/10.5281/zenodo.16736409
+- Cokwe: lista ASJP baseada em Martins (1990) e lista adicional identificada pelo recurso lexical do AfricaMuseum.
+- Kimbundu: lista associada ao dialecto Omumbuim/Gabela-Amboim (Maia, 1964) e lista histórica de Koelle (1854).
 
 ## Limites e revisão linguística
 
@@ -35,8 +45,9 @@ Não misturar automaticamente a variedade histórica de São Salvador com todas 
 2. Registar a fonte exacta em cada entrada.
 3. Preservar variantes e diferenças de grafia.
 4. Não inventar equivalências quando uma palavra não estiver documentada.
-5. Registos propostos ou revistos não são apresentados como traduções confirmadas.
-6. Usar fontes com direitos de reutilização claros ou obter autorização antes de incorporar obras modernas.
+5. Não converter transcrições ASJP em grafias correntes sem validação linguística.
+6. Registos propostos ou revistos não são apresentados como traduções confirmadas.
+7. Usar fontes com direitos de reutilização claros ou obter autorização antes de incorporar obras modernas.
 
 ## Importação para PostgreSQL
 
