@@ -6,17 +6,20 @@
 - [x] Administração interna protegida por Bearer token, sem contas de utilizadores finais.
 - [x] Seed do catálogo de idiomas.
 - [x] Importação lexical idempotente: insere novos IDs sem substituir entradas existentes.
-- [x] Corpus versionado com 178 candidatos lexicais, todos em estado `proposed`.
+- [x] Corpus versionado com 340 candidatos lexicais, todos em estado `proposed`.
 - [x] 116 candidatos Umbundu baseados em Sanders & Fay (1885).
 - [x] 53 candidatos Kikongo/Kongo baseados em Bentley (1887).
 - [x] 9 candidatos do lote inicial em Cokwe, Kimbundu, Kikongo e Umbundu.
+- [x] 162 candidatos ASJP CC BY 4.0: 69 Cokwe e 93 Kimbundu, com atribuição e proveniência por registo.
 - [x] Cada candidato inclui equivalentes inglês/português, forma original, variante e referência documental.
 
 ## Validação pendente
-- [ ] Revisão linguística humana de todas as entradas históricas.
+- [ ] Revisão linguística humana de todas as entradas históricas e transcrições ASJP.
+- [ ] Normalizar ortografia apenas após validação por falantes competentes.
 - [ ] Confirmar grafias modernas, pronúncia, contexto e variantes regionais.
 - [x] Mapear fontes bibliográficas de Kimbundu e Cokwe e documentar limites de reutilização em `data/PESQUISA-FONTES-KIMBUNDU-COKWE.md`.
-- [ ] Obter autorização/licença clara antes de importar verbetes Kimbundu ou Cokwe.
+- [x] Incorporar listas abertas ASJP v21 sob CC BY 4.0, preservando a atribuição e as fontes originais.
+- [ ] Confirmar que a licença do conjunto cobre a reutilização pretendida de cada forma e resolver qualquer restrição específica das fontes originais.
 - [ ] Procurar fontes reutilizáveis para as restantes línguas do catálogo.
 - [ ] Executar seed e testes de integração SQL num PostgreSQL de teste/Render autorizado.
 - [ ] Confirmar health check e CORS no serviço publicado.
