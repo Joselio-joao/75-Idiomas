@@ -1977,3 +1977,14 @@ html[data-theme="dark"] img[data-logo]{
 .account-panel form h2 { margin: 0 0 2px; font-size: 18px; font-weight: 600; }
 .account-panel .subtle-note { margin: 0; }
 .account-panel input[type="email"], .account-panel input[type="password"] { width: 100%; min-height: 46px; }
+
+
+/* Estados do catálogo linguístico */
+.language-item{align-items:flex-start}
+.language-meta{display:grid;justify-items:end;gap:4px;min-width:0}
+.language-item .language-availability{font-size:9px;font-weight:700;white-space:nowrap}
+.language-item .language-availability.is-available{color:#286747!important}
+.language-item .language-availability.is-preparing{color:var(--ui-muted)!important}
+.language-item .language-validation{font-size:8px;line-height:1.4;max-width:220px}
+.language-item .language-availability.is-preparing{font-weight:600}
+@media(max-width:600px){.language-list{grid-template-columns:1fr}.language-meta{max-width:58%;text-align:right}.language-item .language-validation{max-width:100%}}
