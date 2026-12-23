@@ -24,7 +24,13 @@ if (!process.exitCode) {
     if (language.group === "national" && language.identifierType !== "internal") {
       fail("Identificadores nacionais devem permanecer internos até confirmação: " + language.code);
     }
+    if (language.group === "national" && !["available", "preparing"].includes(language.availabilityStatus)) fail("Estado de disponibilidade inválido: " + language.code);
+    if (language.group === "national" && language.availabilityStatus === "available" && !(language.corpusEntries > 0)) fail("Língua disponível sem registos de corpus: " + language.code);
+    if (language.group === "national" && language.availabilityStatus === "preparing" && language.corpusEntries !== 0) fail("Língua em preparação não pode indicar corpus disponível: " + language.code);
   }
+
+  const availableNational = languages.filter((language) => language.group === "national" && language.availabilityStatus === "available");
+  if (availableNational.length !== 4) fail("O catálogo deve ter exactamente quatro línguas nacionais disponíveis nesta fase.");
 
   const ids = new Set();
   for (const entry of dictionary) {
