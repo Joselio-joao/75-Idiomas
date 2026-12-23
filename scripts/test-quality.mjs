@@ -37,6 +37,18 @@ test("language names and aliases do not collide", () => {
   }
 });
 
+test("four national languages have corpus data and the remaining catalog languages are preparing", () => {
+  const national = languages.filter((language) => language.group === "national");
+  const available = national.filter((language) => language.availabilityStatus === "available");
+  const preparing = national.filter((language) => language.availabilityStatus === "preparing");
+  assert.deepEqual(available.map((language) => language.code).sort(), ["cokwe", "kikongo", "kimbundu", "umbundu"]);
+  assert.equal(preparing.length, national.length - 4);
+  for (const language of available) assert.ok(language.corpusEntries > 0);
+  for (const language of preparing) assert.equal(language.corpusEntries, 0);
+  assert.ok(app.includes('option.disabled = true'));
+  assert.ok(app.includes('" — em preparação"'));
+});
+
 test("dictionary entries have unique IDs, known languages and valid review states", () => {
   assert.ok(Array.isArray(dictionary));
   const codes = new Set(languages.map((item) => item.code));
