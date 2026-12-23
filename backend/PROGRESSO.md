@@ -13,6 +13,13 @@
 - [x] 162 candidatos ASJP CC BY 4.0: 69 Cokwe e 93 Kimbundu, com atribuição e proveniência por registo.
 - [x] Cada candidato inclui equivalentes inglês/português, forma original, variante e referência documental.
 
+## Disponibilidade do catálogo
+- [x] Disponíveis com dados em revisão: Umbundu (119), Kimbundu (95), Kikongo (55) e Cokwe (71).
+- [x] Em preparação: Ngangela, Kwanyama, Nyaneka, Fiote, Luvale e Mbunda.
+- [x] Selectores da interface desactivam as línguas em preparação.
+- [x] API identifica e bloqueia pedidos de tradução e propostas para línguas em preparação.
+- [x] O rótulo de disponibilidade não altera o estado editorial dos registos: todos continuam `proposed`.
+
 ## Validação pendente
 - [ ] Revisão linguística humana de todas as entradas históricas e transcrições ASJP.
 - [ ] Normalizar ortografia apenas após validação por falantes competentes.
