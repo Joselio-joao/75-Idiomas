@@ -6,14 +6,20 @@
 - [x] Administração interna protegida por Bearer token, sem contas de utilizadores finais.
 - [x] Seed do catálogo de idiomas.
 - [x] Importação lexical idempotente: insere novos IDs sem substituir entradas existentes.
-- [x] Primeiro lote versionado com 9 candidatos lexicais e referência por entrada.
-- [x] Testes da API com repositório em memória.
+- [x] Corpus versionado com 178 candidatos lexicais, todos em estado `proposed`.
+- [x] 116 candidatos Umbundu baseados em Sanders & Fay (1885).
+- [x] 53 candidatos Kikongo/Kongo baseados em Bentley (1887).
+- [x] 9 candidatos do lote inicial em Cokwe, Kimbundu, Kikongo e Umbundu.
+- [x] Cada candidato inclui equivalentes inglês/português, forma original, variante e referência documental.
 
 ## Validação pendente
-- [ ] Executar migrações e seed no PostgreSQL Render.
-- [ ] Executar teste de integração SQL contra PostgreSQL real.
+- [ ] Revisão linguística humana de todas as entradas históricas.
+- [ ] Confirmar grafias modernas, pronúncia, contexto e variantes regionais.
+- [ ] Investigar fontes e permissões para Kimbundu e Cokwe.
+- [ ] Procurar fontes reutilizáveis para as restantes línguas do catálogo.
+- [ ] Executar seed e testes de integração SQL num PostgreSQL de teste/Render autorizado.
 - [ ] Confirmar health check e CORS no serviço publicado.
-- [ ] Rever linguisticamente os 9 candidatos com falantes competentes.
-- [ ] Reunir fontes licenciadas/redistribuíveis para aumentar o corpus.
-- [ ] Exportar apenas entradas aprovadas para o dicionário publicado.
-- [ ] Pesquisa por prefixo, variantes e áudio.
+- [ ] Testar instalação e armazenamento local em Safari/iOS e Android.
+
+## Nota operacional
+O seed não faz deploy nem altera o código publicado. Não executar migrações ou comandos contra a base de produção sem autorização específica. Os registos `proposed` não aparecem nos resultados públicos de tradução.
