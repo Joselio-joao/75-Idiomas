@@ -15,7 +15,8 @@
 ## Validação pendente
 - [ ] Revisão linguística humana de todas as entradas históricas.
 - [ ] Confirmar grafias modernas, pronúncia, contexto e variantes regionais.
-- [ ] Investigar fontes e permissões para Kimbundu e Cokwe.
+- [x] Mapear fontes bibliográficas de Kimbundu e Cokwe e documentar limites de reutilização em `data/PESQUISA-FONTES-KIMBUNDU-COKWE.md`.
+- [ ] Obter autorização/licença clara antes de importar verbetes Kimbundu ou Cokwe.
 - [ ] Procurar fontes reutilizáveis para as restantes línguas do catálogo.
 - [ ] Executar seed e testes de integração SQL num PostgreSQL de teste/Render autorizado.
 - [ ] Confirmar health check e CORS no serviço publicado.
