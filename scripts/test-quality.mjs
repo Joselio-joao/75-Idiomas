@@ -150,8 +150,9 @@ test("gesture tracker respects threshold, direction changes and explicit reset",
 test("all in-app brand marks use the 75 Idiomas logo and switch with the theme", () => {
   assert.ok(!html.includes("assets/studio-75.svg"));
   assert.equal((html.match(/class="legal-brand-logo" data-logo/g) || []).length, 3);
-  assert.ok(app.includes('assets/75-idiomas-logo-dark.svg?v=20261219-brand-theme1'));
-  assert.ok(app.includes('assets/75-idiomas-logo-light.svg?v=20261219-brand-theme1'));
-  assert.ok(app.includes('document.querySelectorAll("img[data-logo]")'));
+  assert.ok(html.includes('img data-logo src="assets/75-idiomas-logo-light.svg'));
+  assert.ok(css.includes('img[data-logo]'));
+  assert.ok(css.includes('html[data-theme="light"] img[data-logo]'));
+  assert.ok(css.includes('html[data-theme="dark"] img[data-logo]'));
   assert.ok(css.includes("background:transparent"));
 });
