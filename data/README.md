@@ -7,7 +7,7 @@ A base linguística é versionada no GitHub e importada para PostgreSQL pelo pro
 
 ## Primeiro lote lexical
 
-`dictionary.json` contém 8 candidatos bilingues (Português–Cokwe, Português–Kimbundu, Português–Kikongo e Português–Umbundu), transcritos de uma publicação linguística identificada em cada entrada. Todos permanecem com estado `proposed`. A API e a cópia local só devem apresentar registos `validated` com fonte. A validação automática confirma a estrutura, não a exactidão linguística.
+`dictionary.json` contém 9 candidatos bilingues (Português–Cokwe, Português–Kimbundu, Português–Kikongo e Português–Umbundu), transcritos de uma publicação linguística identificada em cada entrada. Todos permanecem com estado `proposed`. A API e a cópia local só devem apresentar registos `validated` com fonte. A validação automática confirma a estrutura, não a exactidão linguística.
 
 Fonte do lote inicial: *Revista Ipsis Verbis*, p. 88, reprodução digital: https://fliphtml5.com/izdbe/xmej/Revista_IPSIS_VERBIS/88/ . Antes da publicação, confirmar grafia, variante, classe gramatical, significado e contexto com falantes competentes.
 
