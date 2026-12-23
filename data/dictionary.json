@@ -1,2 +1,173 @@
 [
+  {
+    "id": "cokwe-kupathula-pt-001",
+    "translations": {
+      "cokwe": "kupathula",
+      "pt": "cortar"
+    },
+    "context": "Glosa lexical publicada; a fonte não especifica frase de exemplo nem região.",
+    "variant": null,
+    "source": {
+      "type": "academic-publication",
+      "reference": "Revista Ipsis Verbis, p. 88: https://fliphtml5.com/izdbe/xmej/Revista_IPSIS_VERBIS/88/"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "reviewedAt": null,
+      "notes": "Candidato transcrito de fonte publicada. Confirmar grafia, classe gramatical e uso com falante competente de Cokwe."
+    }
+  },
+  {
+    "id": "kimbundu-polo-pt-001",
+    "translations": {
+      "kimbundu": "polo",
+      "pt": "face"
+    },
+    "context": "Glosa lexical publicada; a fonte não especifica frase de exemplo nem região.",
+    "variant": null,
+    "source": {
+      "type": "academic-publication",
+      "reference": "Revista Ipsis Verbis, p. 88: https://fliphtml5.com/izdbe/xmej/Revista_IPSIS_VERBIS/88/"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "reviewedAt": null,
+      "notes": "Candidato transcrito de fonte publicada. Confirmar grafia e sentido com falante competente de Kimbundu."
+    }
+  },
+  {
+    "id": "kikongo-peka-pt-001",
+    "translations": {
+      "kikongo": "peka",
+      "pt": "peneira"
+    },
+    "context": "Glosa lexical publicada; a fonte não especifica frase de exemplo nem região.",
+    "variant": null,
+    "source": {
+      "type": "academic-publication",
+      "reference": "Revista Ipsis Verbis, p. 88: https://fliphtml5.com/izdbe/xmej/Revista_IPSIS_VERBIS/88/"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "reviewedAt": null,
+      "notes": "Candidato transcrito de fonte publicada. Confirmar grafia, variante e sentido com falante competente de Kikongo."
+    }
+  },
+  {
+    "id": "umbundu-osanjo-pt-001",
+    "translations": {
+      "umbundu": "osanjo",
+      "pt": "vómito"
+    },
+    "context": "Glosa lexical publicada; a fonte não especifica frase de exemplo nem região.",
+    "variant": null,
+    "source": {
+      "type": "academic-publication",
+      "reference": "Revista Ipsis Verbis, p. 88: https://fliphtml5.com/izdbe/xmej/Revista_IPSIS_VERBIS/88/"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "reviewedAt": null,
+      "notes": "Candidato transcrito de fonte publicada. Confirmar grafia, classe gramatical e uso com falante competente de Umbundu."
+    }
+  },
+  {
+    "id": "umbundu-esanju-pt-001",
+    "translations": {
+      "umbundu": "esanju",
+      "pt": "alegria"
+    },
+    "context": "Glosa lexical publicada; a fonte não especifica frase de exemplo nem região.",
+    "variant": null,
+    "source": {
+      "type": "academic-publication",
+      "reference": "Revista Ipsis Verbis, p. 88: https://fliphtml5.com/izdbe/xmej/Revista_IPSIS_VERBIS/88/"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "reviewedAt": null,
+      "notes": "Candidato transcrito de fonte publicada. Confirmar grafia, classe gramatical e uso com falante competente de Umbundu."
+    }
+  },
+  {
+    "id": "cokwe-kusoneka-pt-001",
+    "translations": {
+      "cokwe": "kusoneka",
+      "pt": "escrever"
+    },
+    "context": "Glosa lexical publicada; a fonte não especifica frase de exemplo nem região.",
+    "variant": null,
+    "source": {
+      "type": "academic-publication",
+      "reference": "Revista Ipsis Verbis, p. 88: https://fliphtml5.com/izdbe/xmej/Revista_IPSIS_VERBIS/88/"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "reviewedAt": null,
+      "notes": "Candidato transcrito de fonte publicada. Confirmar grafia e forma verbal com falante competente de Cokwe."
+    }
+  },
+  {
+    "id": "kimbundu-kusanga-pt-001",
+    "translations": {
+      "kimbundu": "kusanga",
+      "pt": "encontrar"
+    },
+    "context": "Glosa lexical publicada; a fonte não especifica frase de exemplo nem região.",
+    "variant": null,
+    "source": {
+      "type": "academic-publication",
+      "reference": "Revista Ipsis Verbis, p. 88: https://fliphtml5.com/izdbe/xmej/Revista_IPSIS_VERBIS/88/"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "reviewedAt": null,
+      "notes": "Candidato transcrito de fonte publicada. Confirmar grafia e forma verbal com falante competente de Kimbundu."
+    }
+  },
+  {
+    "id": "kikongo-sola-pt-001",
+    "translations": {
+      "kikongo": "sola",
+      "pt": "capinar"
+    },
+    "context": "Glosa lexical publicada; a fonte não especifica frase de exemplo nem região.",
+    "variant": null,
+    "source": {
+      "type": "academic-publication",
+      "reference": "Revista Ipsis Verbis, p. 88: https://fliphtml5.com/izdbe/xmej/Revista_IPSIS_VERBIS/88/"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "reviewedAt": null,
+      "notes": "Candidato transcrito de fonte publicada. Confirmar grafia e sentido com falante competente de Kikongo."
+    }
+  },
+  {
+    "id": "umbundu-okutala-pt-001",
+    "translations": {
+      "umbundu": "okutala",
+      "pt": "olhar"
+    },
+    "context": "Glosa lexical publicada; a fonte não especifica frase de exemplo nem região.",
+    "variant": null,
+    "source": {
+      "type": "academic-publication",
+      "reference": "Revista Ipsis Verbis, p. 88: https://fliphtml5.com/izdbe/xmej/Revista_IPSIS_VERBIS/88/"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "reviewedAt": null,
+      "notes": "Candidato transcrito de fonte publicada. Confirmar grafia e forma verbal com falante competente de Umbundu."
+    }
+  }
 ]
