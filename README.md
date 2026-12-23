@@ -9,7 +9,7 @@ O 75 Idiomas é um projecto digital dedicado exclusivamente às línguas de Ango
 Construir uma plataforma para documentar, pesquisar e futuramente apoiar a tradução entre:
 
 - **Idiomas de partida:** português, inglês e francês.
-- **Idiomas de destino:** línguas nacionais de Angola, com nomes, variedades e grafias documentados de forma responsável.
+- **Idiomas de destino:** línguas nacionais de Angola, com nomes, variedades e grafias documentados de forma responsável. Nesta fase, Umbundu, Kimbundu, Kikongo e Cokwe estão disponíveis no catálogo com dados em revisão; Ngangela, Kwanyama, Nyaneka, Fiote, Luvale e Mbunda permanecem em preparação.
 
 O nome do projecto não representa uma contagem oficial de línguas. O catálogo actual é provisório e não deve ser interpretado como inventário linguístico completo.
 
@@ -59,7 +59,7 @@ Tecnologias: HTML5, CSS3 e JavaScript puro.
 
 ### Dados
 
-- `data/languages.json`: catálogo e metadados dos idiomas.
+- `data/languages.json`: catálogo e metadados dos idiomas, incluindo `availabilityStatus` (`available` ou `preparing`) e quantidade de registos lexicais.
 - `data/dictionary.json`: registos de tradução.
 - Os identificadores das línguas nacionais são internos até existir confirmação documental de um código normalizado.
 
@@ -107,7 +107,7 @@ O validador verifica a estrutura JSON, identificadores duplicados, idiomas de re
 
 ## Estado actual
 
-A aplicação é uma fundação funcional de front-end. O dicionário começa vazio por opção de qualidade: não serão apresentadas traduções sem registo verificado. A lista inicial de idiomas é provisória e precisa de validação.
+A aplicação é uma fundação funcional de front-end. Quatro línguas nacionais têm registos lexicais no catálogo, mas todos permanecem em revisão (`proposed`); a pesquisa pública só apresenta traduções com estado `validated` e fonte. As outras seis línguas nacionais estão marcadas como `preparing` e não podem ser seleccionadas para tradução nem receber propostas nesta fase.
 
 
 ## 9. Termos, privacidade e cookies

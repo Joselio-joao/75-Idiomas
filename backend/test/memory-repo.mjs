@@ -1,11 +1,25 @@
 import { norm } from '../src/util.mjs';
 export function createMemoryRepo(){
- const languages=new Map([['pt',{code:'pt',group:'base'}],['en',{code:'en',group:'base'}],['umbundu',{code:'umbundu',group:'national'}],['kimbundu',{code:'kimbundu',group:'national'}]]);
- const entries=new Map(),proposals=[];let seq=0;
+ const languages=new Map([['pt',{code:'pt',group:'base'}],['en',{code:'en',group:'base'}],['umbundu',{code:'umbundu',group:'national',availabilityStatus:'available'}],['kimbundu',{code:'kimbundu',group:'national',availabilityStatus:'available'}]]);
+ const entries=new Map(),proposals=[],users=new Map(),sessions=new Map(),resets=new Map(),events=[];let seq=0,userSeq=0;
  return{
- entries,proposals,
+ entries,proposals,users,sessions,events,
+ createUser:async({email,passwordHash,role='user'})=>{const user={id:++userSeq,email,password_hash:passwordHash,role,is_active:true};users.set(email,user);return user;},
+ findUserByEmail:async email=>users.get(email)??null,
+ findUserById:async id=>[...users.values()].find(u=>u.id===id)??null,
+ createSession:async s=>sessions.set(s.tokenHash,{...s,csrf_hash:s.csrfHash}),
+ getSession:async hash=>{const s=sessions.get(hash);if(!s||new Date(s.expiresAt)<=new Date())return null;const u=[...users.values()].find(x=>x.id===s.userId);return u?{...u,csrf_hash:s.csrf_hash}:null;},
+ deleteSession:async hash=>sessions.delete(hash),
+ deleteUserSessions:async id=>{for(const[k,v]of sessions)if(v.userId===id)sessions.delete(k);},
+ updateLogin:async()=>{},
+ createResetToken:async r=>resets.set(r.tokenHash,r),
+ consumeResetToken:async({tokenHash,passwordHash})=>{const r=resets.get(tokenHash);if(!r||new Date(r.expiresAt)<=new Date())return false;const u=[...users.values()].find(x=>x.id===r.userId);if(!u)return false;u.password_hash=passwordHash;resets.delete(tokenHash);for(const[k,v]of sessions)if(v.userId===u.id)sessions.delete(k);return true;},
+ logSecurityEvent:async e=>events.push(e),
+ listSecurityEvents:async({limit=50,offset=0})=>events.slice(offset,offset+limit),
+ ensureBootstrapAdmin:async({email,passwordHash})=>{const u=users.get(email);if(u){u.role='admin';return;}users.set(email,{id:++userSeq,email,password_hash:passwordHash,role:'admin',is_active:true});},
+
  listLanguages:async({group})=>[...languages.values()].filter(l=>!group||l.group===group),
- getLanguage:async c=>languages.get(c)??null,
+ getLanguage:async c=>languages.get(c)??(c==='ngangela'?{code:c,group:'national',availabilityStatus:'preparing'}:null),
  translate:async({from,to,qNorm})=>[...entries.values()].filter(e=>e.status==='validated'&&e.sourceReference&&e.translations[from]&&e.translations[to]&&norm(e.translations[from])===qNorm).map(e=>({entryId:e.id,text:e.translations[to],status:e.status,source:e.source})),
  createProposal:async p=>{const id=++seq;proposals.push({id,...p,status:'pending'});return{id};},
  listProposals:async({status})=>proposals.filter(p=>p.status===status),

@@ -36,3 +36,47 @@ CREATE TABLE IF NOT EXISTS proposals (
  created_at timestamptz NOT NULL DEFAULT now(), resolved_at timestamptz
 );
 CREATE INDEX IF NOT EXISTS proposals_status ON proposals (status, created_at DESC);
+
+
+-- Contas, sessões e recuperação de acesso.
+CREATE TABLE IF NOT EXISTS users (
+ id bigserial PRIMARY KEY,
+ email text NOT NULL UNIQUE,
+ password_hash text NOT NULL,
+ role text NOT NULL DEFAULT 'user' CHECK (role IN ('user','admin')),
+ is_active boolean NOT NULL DEFAULT true,
+ created_at timestamptz NOT NULL DEFAULT now(),
+ updated_at timestamptz NOT NULL DEFAULT now(),
+ last_login_at timestamptz
+);
+CREATE TABLE IF NOT EXISTS user_sessions (
+ id bigserial PRIMARY KEY,
+ user_id bigint NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+ token_hash text NOT NULL UNIQUE,
+ csrf_hash text NOT NULL,
+ expires_at timestamptz NOT NULL,
+ created_at timestamptz NOT NULL DEFAULT now(),
+ last_seen_at timestamptz NOT NULL DEFAULT now(),
+ ip_hash text,
+ user_agent text
+);
+CREATE INDEX IF NOT EXISTS user_sessions_expiry ON user_sessions(expires_at);
+CREATE INDEX IF NOT EXISTS user_sessions_user ON user_sessions(user_id);
+CREATE TABLE IF NOT EXISTS password_reset_tokens (
+ id bigserial PRIMARY KEY,
+ user_id bigint NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+ token_hash text NOT NULL UNIQUE,
+ expires_at timestamptz NOT NULL,
+ used_at timestamptz,
+ created_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS password_reset_expiry ON password_reset_tokens(expires_at);
+CREATE TABLE IF NOT EXISTS security_events (
+ id bigserial PRIMARY KEY,
+ event_type text NOT NULL,
+ user_id bigint REFERENCES users(id) ON DELETE SET NULL,
+ ip_hash text,
+ details jsonb NOT NULL DEFAULT '{}'::jsonb,
+ created_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS security_events_created ON security_events(created_at DESC);

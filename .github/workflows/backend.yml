@@ -1,17 +1,26 @@
-name: backend
+name: backend-security
 on:
   pull_request:
     branches: [main]
-    paths: ['backend/**']
+    paths: ['backend/**', 'js/**', 'index.html', 'css/**', 'render.yaml']
   push:
     branches: ['**']
-    paths: ['backend/**']
+    paths: ['backend/**', 'js/**', 'index.html', 'css/**', 'render.yaml']
+permissions:
+  contents: read
 jobs:
-  test:
+  test-and-audit:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: cd backend && node --test test/*.test.mjs
+      - name: Install backend dependencies
+        run: cd backend && npm install --ignore-scripts
+      - name: Run API and authentication tests
+        run: cd backend && npm test
+      - name: Check frontend JavaScript syntax
+        run: node --check js/app.js
+      - name: Audit production dependencies
+        run: cd backend && npm audit --omit=dev

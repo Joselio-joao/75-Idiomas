@@ -27,12 +27,18 @@
     "code": "umbundu",
     "name": "Umbundu",
     "group": "national",
-    "aliases": ["Ovimbundu"],
+    "aliases": [
+      "Ovimbundu"
+    ],
     "identifierType": "internal",
     "iso639": null,
     "validationStatus": "candidate",
     "validationLabel": "Identificação por validar",
-    "scope": "Angola"
+    "scope": "Angola",
+    "availabilityStatus": "available",
+    "availabilityLabel": "Disponível · dados em revisão",
+    "corpusEntries": 119,
+    "availabilityNote": "Existem registos lexicais no catálogo, mas as traduções só ficam disponíveis após validação linguística."
   },
   {
     "code": "kimbundu",
@@ -43,7 +49,11 @@
     "iso639": null,
     "validationStatus": "candidate",
     "validationLabel": "Identificação por validar",
-    "scope": "Angola"
+    "scope": "Angola",
+    "availabilityStatus": "available",
+    "availabilityLabel": "Disponível · dados em revisão",
+    "corpusEntries": 95,
+    "availabilityNote": "Existem registos lexicais no catálogo, mas as traduções só ficam disponíveis após validação linguística."
   },
   {
     "code": "kikongo",
@@ -54,18 +64,29 @@
     "iso639": null,
     "validationStatus": "candidate",
     "validationLabel": "Identificação por validar",
-    "scope": "Angola"
+    "scope": "Angola",
+    "availabilityStatus": "available",
+    "availabilityLabel": "Disponível · dados em revisão",
+    "corpusEntries": 55,
+    "availabilityNote": "Existem registos lexicais no catálogo, mas as traduções só ficam disponíveis após validação linguística."
   },
   {
     "code": "cokwe",
     "name": "Cokwe (Tchokwe)",
     "group": "national",
-    "aliases": ["Tchokwe", "Chokwe"],
+    "aliases": [
+      "Tchokwe",
+      "Chokwe"
+    ],
     "identifierType": "internal",
     "iso639": null,
     "validationStatus": "candidate",
     "validationLabel": "Identificação por validar",
-    "scope": "Angola"
+    "scope": "Angola",
+    "availabilityStatus": "available",
+    "availabilityLabel": "Disponível · dados em revisão",
+    "corpusEntries": 71,
+    "availabilityNote": "Existem registos lexicais no catálogo, mas as traduções só ficam disponíveis após validação linguística."
   },
   {
     "code": "ngangela",
@@ -76,29 +97,45 @@
     "iso639": null,
     "validationStatus": "candidate",
     "validationLabel": "Identificação por validar",
-    "scope": "Angola"
+    "scope": "Angola",
+    "availabilityStatus": "preparing",
+    "availabilityLabel": "Em preparação",
+    "corpusEntries": 0,
+    "availabilityNote": "A recolha e a documentação desta língua ainda estão em preparação."
   },
   {
     "code": "kwanyama",
     "name": "Kwanyama (Oshikwanyama)",
     "group": "national",
-    "aliases": ["Oshikwanyama"],
+    "aliases": [
+      "Oshikwanyama"
+    ],
     "identifierType": "internal",
     "iso639": null,
     "validationStatus": "candidate",
     "validationLabel": "Identificação por validar",
-    "scope": "Angola"
+    "scope": "Angola",
+    "availabilityStatus": "preparing",
+    "availabilityLabel": "Em preparação",
+    "corpusEntries": 0,
+    "availabilityNote": "A recolha e a documentação desta língua ainda estão em preparação."
   },
   {
     "code": "nyaneka",
     "name": "Nyaneka (Olunyaneka)",
     "group": "national",
-    "aliases": ["Olunyaneka"],
+    "aliases": [
+      "Olunyaneka"
+    ],
     "identifierType": "internal",
     "iso639": null,
     "validationStatus": "candidate",
     "validationLabel": "Identificação por validar",
-    "scope": "Angola"
+    "scope": "Angola",
+    "availabilityStatus": "preparing",
+    "availabilityLabel": "Em preparação",
+    "corpusEntries": 0,
+    "availabilityNote": "A recolha e a documentação desta língua ainda estão em preparação."
   },
   {
     "code": "fiote",
@@ -110,7 +147,11 @@
     "validationStatus": "candidate",
     "validationLabel": "Identificação por validar",
     "scope": "Angola",
-    "notes": "Designação ampla; confirmar a delimitação linguística antes de criar entradas."
+    "notes": "Designação ampla; confirmar a delimitação linguística antes de criar entradas.",
+    "availabilityStatus": "preparing",
+    "availabilityLabel": "Em preparação",
+    "corpusEntries": 0,
+    "availabilityNote": "A recolha e a documentação desta língua ainda estão em preparação."
   },
   {
     "code": "luvale",
@@ -121,7 +162,11 @@
     "iso639": null,
     "validationStatus": "candidate",
     "validationLabel": "Identificação por validar",
-    "scope": "Angola"
+    "scope": "Angola",
+    "availabilityStatus": "preparing",
+    "availabilityLabel": "Em preparação",
+    "corpusEntries": 0,
+    "availabilityNote": "A recolha e a documentação desta língua ainda estão em preparação."
   },
   {
     "code": "mbunda",
@@ -132,6 +177,10 @@
     "iso639": null,
     "validationStatus": "candidate",
     "validationLabel": "Identificação por validar",
-    "scope": "Angola"
+    "scope": "Angola",
+    "availabilityStatus": "preparing",
+    "availabilityLabel": "Em preparação",
+    "corpusEntries": 0,
+    "availabilityNote": "A recolha e a documentação desta língua ainda estão em preparação."
   }
 ]
