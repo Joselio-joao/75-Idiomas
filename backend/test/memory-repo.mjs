@@ -1,6 +1,6 @@
 import { norm } from '../src/util.mjs';
 export function createMemoryRepo(){
- const languages=new Map([['pt',{code:'pt',group:'base'}],['en',{code:'en',group:'base'}],['umbundu',{code:'umbundu',group:'national'}],['kimbundu',{code:'kimbundu',group:'national'}]]);
+ const languages=new Map([['pt',{code:'pt',group:'base'}],['en',{code:'en',group:'base'}],['umbundu',{code:'umbundu',group:'national',availabilityStatus:'available'}],['kimbundu',{code:'kimbundu',group:'national',availabilityStatus:'available'}]]);
  const entries=new Map(),proposals=[],users=new Map(),sessions=new Map(),resets=new Map(),events=[];let seq=0,userSeq=0;
  return{
  entries,proposals,users,sessions,events,
@@ -19,7 +19,7 @@ export function createMemoryRepo(){
  ensureBootstrapAdmin:async({email,passwordHash})=>{const u=users.get(email);if(u){u.role='admin';return;}users.set(email,{id:++userSeq,email,password_hash:passwordHash,role:'admin',is_active:true});},
 
  listLanguages:async({group})=>[...languages.values()].filter(l=>!group||l.group===group),
- getLanguage:async c=>languages.get(c)??null,
+ getLanguage:async c=>languages.get(c)??(c==='ngangela'?{code:c,group:'national',availabilityStatus:'preparing'}:null),
  translate:async({from,to,qNorm})=>[...entries.values()].filter(e=>e.status==='validated'&&e.sourceReference&&e.translations[from]&&e.translations[to]&&norm(e.translations[from])===qNorm).map(e=>({entryId:e.id,text:e.translations[to],status:e.status,source:e.source})),
  createProposal:async p=>{const id=++seq;proposals.push({id,...p,status:'pending'});return{id};},
  listProposals:async({status})=>proposals.filter(p=>p.status===status),
