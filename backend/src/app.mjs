@@ -2,6 +2,7 @@ import { HttpError, norm } from './util.mjs';
 import { parseProposal, parseReview, parseResolution } from './validate.mjs';
 import { tokenHash } from './auth.mjs';
 const json=(status,data,headers={})=>({status,data,headers});
+const isAvailable=language=>language?.group==='base'||language?.availabilityStatus==='available';
 function makeLimiter(max,windowMs){
  const hits=new Map();
  return(key,now=Date.now())=>{const arr=(hits.get(key)??[]).filter(t=>now-t<windowMs);if(arr.length>=max){hits.set(key,arr);return false;}arr.push(now);hits.set(key,arr);
@@ -22,10 +23,12 @@ export function createApp({repo,adminToken='',proposalLimit={max:10,windowMs:360
  ['GET',/^\/api\/v1\/translate$/,async(req,_m,url)=>{if(!translateAllow(req.ip))throw new HttpError(429,'translation_rate_limited','Atingiste o limite de pesquisas. Aguarda um minuto e tenta novamente.');const from=url.searchParams.get('from'),to=url.searchParams.get('to'),q=url.searchParams.get('q')??'';
  if(!from||!to||!q.trim())throw new HttpError(400,'validation','Parâmetros from, to e q são obrigatórios');if(q.length>500)throw new HttpError(400,'validation','q demasiado longo');if(from===to)throw new HttpError(400,'same_language','Escolhe idiomas diferentes.');
  const[lf,lt]=await Promise.all([repo.getLanguage(from),repo.getLanguage(to)]);if(!lf||!lt)throw new HttpError(404,'unknown_language','Idioma desconhecido');
+ if(!isAvailable(lf)||!isAvailable(lt))throw new HttpError(409,'language_preparing','Esta língua ainda está em preparação.');
  return json(200,{from,to,query:q.trim(),results:await repo.translate({from,to,qNorm:norm(q.trim())})});}],
  ['POST',/^\/api\/v1\/proposals$/,async(req,_m,_u,body)=>{if(!proposalAllow(req.ip))throw new HttpError(429,'rate_limited','Demasiadas propostas. Tente mais tarde.');
  const p=parseProposal(body);const[lf,lt]=await Promise.all([repo.getLanguage(p.from),repo.getLanguage(p.to)]);if(!lf||!lt)throw new HttpError(400,'unknown_language','Idioma desconhecido');
  if(lf.group!=='base'||lt.group!=='national')throw new HttpError(400,'validation','Origem deve ser português/inglês/francês e destino uma língua nacional de Angola');
+ if(!isAvailable(lt))throw new HttpError(409,'language_preparing','Esta língua ainda está em preparação e não recebe propostas nesta fase.');
  const created=await repo.createProposal(p);return json(201,{id:created.id,status:'pending',message:'Proposta recebida. Aguarda revisão humana; não é uma tradução validada.'});}],
  ['GET',/^\/api\/v1\/admin\/security-events$/,async(req,_m,url)=>{await requireAdmin(req);const limit=Math.min(Math.max(parseInt(url.searchParams.get('limit')??'50',10)||50,1),100),offset=Math.max(parseInt(url.searchParams.get('offset')??'0',10)||0,0);return json(200,{items:await repo.listSecurityEvents({limit,offset})});}],
  ['GET',/^\/api\/v1\/admin\/proposals$/,async(req,_m,url)=>{await requireAdmin(req);const status=url.searchParams.get('status')??'pending';
