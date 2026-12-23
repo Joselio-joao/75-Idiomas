@@ -219,6 +219,8 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     const select = $(id);
     if (!select) return;
     select.replaceChildren();
+    const proposalSource = id === "proposal-source-language";
+    const proposalTarget = id === "proposal-target-language";
     groupedLanguages().forEach((groupData) => {
       if (!groupData.items.length) return;
       const group = document.createElement("optgroup");
@@ -227,11 +229,18 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
         const option = document.createElement("option");
         option.value = language.code;
         option.textContent = language.name;
+        const available = language.group === "base" || language.availabilityStatus === "available";
+        if (language.group === "national" && !available) {
+          option.disabled = true;
+          option.textContent += " — em preparação";
+        }
+        if (proposalSource && language.group !== "base") option.disabled = true;
+        if (proposalTarget && language.group !== "national") option.disabled = true;
         group.append(option);
       });
       select.append(group);
     });
-    if (defaultValue && languages.some((item) => item.code === defaultValue)) select.value = defaultValue;
+    if (defaultValue && languages.some((item) => item.code === defaultValue && !select.querySelector('option[value="' + item.code + '"]')?.disabled)) select.value = defaultValue;
   }
 
   function renderCatalog(searchTerm = "") {
@@ -243,7 +252,9 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       const searchable = [item.name, ...(item.aliases || []), item.family || ""].join(" ");
       return normalize(searchable).includes(query);
     });
-    $("language-count").textContent = filtered.length + " de " + national.length;
+    const availableCount = national.filter((item) => item.availabilityStatus === "available").length;
+    const preparingCount = national.length - availableCount;
+    $("language-count").textContent = filtered.length + " de " + national.length + " · " + availableCount + " disponíveis · " + preparingCount + " em preparação";
     list.replaceChildren();
     if (!filtered.length) {
       const empty = document.createElement("p");
@@ -257,9 +268,18 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       row.className = "language-item";
       const name = document.createElement("strong");
       name.textContent = language.name;
-      const status = document.createElement("span");
-      status.textContent = language.validationLabel || "Identificação por validar";
-      row.append(name, status);
+      const meta = document.createElement("div");
+      meta.className = "language-meta";
+      const availability = document.createElement("span");
+      availability.className = "language-availability " + (language.availabilityStatus === "available" ? "is-available" : "is-preparing");
+      availability.textContent = language.availabilityLabel || (language.availabilityStatus === "available" ? "Disponível · dados em revisão" : "Em preparação");
+      const validation = document.createElement("span");
+      validation.className = "language-validation";
+      validation.textContent = language.corpusEntries
+        ? language.corpusEntries + " registos · " + (language.validationLabel || "por validar")
+        : (language.validationLabel || "Identificação por validar");
+      meta.append(availability, validation);
+      row.append(name, meta);
       list.append(row);
     });
   }
@@ -292,8 +312,12 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       const response = await fetch(API_BASE_URL + "/api/v1/translate?" + params.toString(), {
         headers: { Accept: "application/json" }
       });
-      if (!response.ok) throw new Error("A API não conseguiu concluir a pesquisa.");
-      const payload = await response.json();
+      const payload = await response.json().catch(() => ({}));
+      if (response.status === 409 && payload.error?.code === "language_preparing") {
+        renderMessage("Língua em preparação.", payload.error.message || "Esta língua ainda não está disponível para pesquisa.");
+        return;
+      }
+      if (!response.ok) throw new Error(payload.error?.message || "A API não conseguiu concluir a pesquisa.");
       const result = payload.results?.[0];
       if (!result) {
         renderMessage("Tradução não encontrada.", "Não existe uma correspondência validada e com fonte para esta combinação. Podes enviar uma proposta em Contribuir.");
@@ -338,7 +362,8 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     };
     if (!proposal.source || !proposal.translation) return;
     const knownCodes = new Set(languages.map((language) => language.code));
-    if (!knownCodes.has(proposal.sourceLanguage) || !knownCodes.has(proposal.targetLanguage)) {
+    const targetLanguage = languages.find((language) => language.code === proposal.targetLanguage);
+    if (!knownCodes.has(proposal.sourceLanguage) || !knownCodes.has(proposal.targetLanguage) || targetLanguage?.availabilityStatus !== "available") {
       $("form-feedback").textContent = "Seleciona idiomas existentes no catálogo.";
       return;
     }
@@ -421,16 +446,24 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   async function loadDatabase() {
     try {
       let languageData, dictionaryData = [];
+      const localResponse = await fetch(DATA_PATH + "languages.json");
+      if (!localResponse.ok) throw new Error("Não foi possível carregar o catálogo local.");
+      const localLanguages = await localResponse.json();
+      const localByCode = new Map(localLanguages.map((language) => [language.code, language]));
       try {
         const response = await fetch(API_BASE_URL + "/api/v1/languages", { headers: { Accept: "application/json" } });
         if (!response.ok) throw new Error("API de idiomas indisponível");
         const payload = await response.json();
-        languageData = payload.items || [];
+        languageData = (payload.items || []).map((remote) => ({
+          ...(localByCode.get(remote.code) || {}),
+          ...remote,
+          availabilityStatus: localByCode.get(remote.code)?.availabilityStatus || remote.availabilityStatus || "preparing",
+          availabilityLabel: localByCode.get(remote.code)?.availabilityLabel || remote.availabilityLabel || "Em preparação",
+          corpusEntries: localByCode.get(remote.code)?.corpusEntries || 0
+        }));
       } catch (apiError) {
         console.warn("API de idiomas indisponível; a usar catálogo local:", apiError);
-        const response = await fetch(DATA_PATH + "languages.json");
-        if (!response.ok) throw new Error("Não foi possível carregar o catálogo.");
-        languageData = await response.json();
+        languageData = localLanguages;
       }
       languages = Array.isArray(languageData) ? languageData : (languageData.languages || []);
       try {
