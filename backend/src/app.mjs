@@ -2,7 +2,7 @@ import { HttpError, norm } from './util.mjs';
 import { parseProposal, parseReview, parseResolution } from './validate.mjs';
 import { tokenHash } from './auth.mjs';
 const json=(status,data,headers={})=>({status,data,headers});
-const isAvailable=language=>language?.group==='base'||language?.availabilityStatus==='available';
+const isAvailable=language=>language?.group==='base'||language?.availabilityStatus!=='preparing';
 function makeLimiter(max,windowMs){
  const hits=new Map();
  return(key,now=Date.now())=>{const arr=(hits.get(key)??[]).filter(t=>now-t<windowMs);if(arr.length>=max){hits.set(key,arr);return false;}arr.push(now);hits.set(key,arr);
