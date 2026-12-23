@@ -16,6 +16,12 @@ O GitHub é, nesta fase, a fonte central e versionada dos dados.
 
 As propostas em Issues não são automaticamente traduções oficiais. A aplicação não contém token de escrita; o utilizador confirma a submissão no GitHub e precisa de uma conta GitHub para criar a Issue.
 
+## Primeiro lote lexical
+
+`dictionary.json` contém actualmente 8 candidatos bilingues (Português–Cokwe, Português–Kimbundu, Português–Kikongo e Português–Umbundu), transcritos de uma publicação linguística identificada na própria entrada. Todos permanecem com estado `proposed`: a API de tradução e a cópia local só devem apresentar registos `validated` com fonte. A validação automática confirma a estrutura, não a exactidão linguística. Antes de publicar, confirmar grafia, variante, classe gramatical, significado e contexto com falantes competentes.
+
+Fonte do lote inicial: *Revista Ipsis Verbis*, p. 88, reprodução digital: https://fliphtml5.com/izdbe/xmej/Revista_IPSIS_VERBIS/88/ . A referência é mantida em cada entrada para permitir rastreabilidade.
+
 ## Limites desta fase
 
 O catálogo e o dicionário são públicos porque o repositório é público. As Issues também são públicas. Não submeter dados pessoais, informação sensível ou conteúdo confidencial. A API pública do GitHub tem limites de utilização e a leitura pode ficar temporariamente indisponível.
