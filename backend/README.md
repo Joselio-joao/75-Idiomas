@@ -26,10 +26,11 @@ npm start
 
 ## Dados linguísticos
 
-- `data/languages.json` contém o catálogo.
+- `data/languages.json` contém o catálogo e o estado de disponibilidade. Umbundu, Kimbundu, Kikongo e Cokwe estão disponíveis como catálogos com dados em revisão; Ngangela, Kwanyama, Nyaneka, Fiote, Luvale e Mbunda permanecem em preparação.
 - `data/dictionary.json` contém entradas com pelo menos dois idiomas, fonte e estado editorial.
 - `npm run seed` actualiza os idiomas e insere apenas entradas lexicais com IDs ainda inexistentes. Não substitui entradas existentes nem altera o estado editorial já guardado.
-- A pesquisa pública devolve apenas entradas com estado `validated` e referência de fonte.
+- A API marca línguas em preparação e bloqueia a pesquisa e a submissão de propostas para essas línguas.
+- A pesquisa pública devolve apenas entradas com estado `validated` e referência de fonte. O estado `available` indica que existem dados no catálogo, não que já existam traduções confirmadas.
 - Propostas e candidatos não são traduções confirmadas; exigem revisão linguística humana.
 
 ## Segurança HTTP e dados
