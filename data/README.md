@@ -44,8 +44,9 @@ Executar `cd backend && npm run seed`. O seed actualiza o catálogo de idiomas e
 
 ## Próximas fontes
 
-- Kimbundu: estudar obras históricas como Chatelain (1888–1889) e os vocabulários catalogados pela UTAD; separar gramática de entradas lexicais e confirmar o estatuto de reutilização.
-- Cokwe: localizar um dicionário ou vocabulário com texto verificável e direitos de reutilização claros.
+- Kimbundu: foram identificados o vocabulário de Warmenhoven (1975–1976/1994) e o dicionário de António da Silva Maia (1964); direitos de reutilização ainda não confirmados.
+- Cokwe: foi identificado o dicionário Cokwe–Português de Adriano C. Barbosa (1989), além de pistas bibliográficas de 1962 e 1987–1990; direitos de reutilização ainda não confirmados.
+- Levantamento detalhado e decisões editoriais: `data/PESQUISA-FONTES-KIMBUNDU-COKWE.md`.
 - Nyaneka, Ngangela, Kwanyama, Luvale, Mbunda e Fiote: procurar fontes institucionais, materiais comunitários com autorização e corpora abertos.
 
 A base actual não representa uma lista oficial completa nem um retrato exaustivo das línguas de Angola.
