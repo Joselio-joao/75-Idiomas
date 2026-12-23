@@ -66,3 +66,17 @@ Não adicionar agora verbetes Kimbundu a partir destas obras. Primeiro obter con
 2. Contactar a Universidade de Coimbra/titulares da obra de Barbosa para esclarecer a licença do dicionário Cokwe de 1989.
 3. Procurar materiais institucionais ou comunitários com licença aberta ou autorização expressa.
 4. Quando houver autorização, importar apenas pequenos lotes rastreáveis como `proposed`, nunca como traduções validadas.
+
+
+## Fonte aberta incorporada — ASJP Database v21
+
+Em 23 de Dezembro de 2026 foram adicionados candidatos lexicais de Kimbundu e Cokwe provenientes do ASJP Database v21 (2025), cujo conjunto CLDF declara licença Creative Commons Attribution 4.0 International (CC BY 4.0). A atribuição e a proveniência detalhada estão preservadas em cada registo de `data/dictionary.json`.
+
+- Repositório e licença declarada: https://github.com/lexibank/asjp/tree/v21
+- DOI da versão: https://doi.org/10.5281/zenodo.16736409
+- Lista Cokwe: fonte indicada pelo ASJP como Martins (1990), _Elementos de gramática de Utchokwe_.
+- Lista Cokwe adicional: referência lexical do AfricaMuseum, registada no ASJP.
+- Lista Kimbundu: Maia (1964), dialecto Omumbuim/Gabela-Amboim, Quanza-Sul.
+- Lista Kimbundu adicional: Koelle (1854), _Polyglotta africana_, conforme referência do ASJP.
+
+Foram incorporados 69 candidatos Cokwe e 93 Kimbundu. A coluna `Value` do ASJP é mantida tal como publicada e identificada como transcrição simplificada, não como grafia normalizada. As glosas inglesas foram convertidas para equivalentes portugueses de trabalho; todas as entradas permanecem `proposed`. A licença do conjunto ASJP é registada, mas as fontes originais também são preservadas para permitir revisão de proveniência e eventuais limitações específicas.
