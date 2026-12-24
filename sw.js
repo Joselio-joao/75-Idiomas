@@ -1,4 +1,4 @@
-const CACHE_NAME = "75-idiomas-shell-v7";
+const CACHE_NAME = "75-idiomas-shell-v8";
 const APP_SHELL = [
   "./",
   "./index.html",
