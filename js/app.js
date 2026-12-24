@@ -4,11 +4,8 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   "use strict";
 
   const DATA_PATH = "data/";
-  const API_BASE_URL = "https://seven5-idiomas-api.onrender.com";
   const COOKIE_NOTICE_KEY = "75idiomas-cookie-notice-v1";
   const THEME_KEY = "75idiomas-theme-v1";
-  const GITHUB_REPO = "Joselio-joao/75-Idiomas";
-  const GITHUB_ISSUES_API = "https://api.github.com/search/issues?q=" + encodeURIComponent("repo:" + GITHUB_REPO + " is:issue in:title \"[75 Idiomas] Proposta linguística\"") + "&sort=created&order=desc&per_page=8";
   const $ = (id) => document.getElementById(id);
   const normalize = (value) => String(value || "")
     .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
