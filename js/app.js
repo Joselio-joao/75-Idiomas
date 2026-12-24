@@ -292,56 +292,45 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     $("result-note").textContent = detail;
   }
 
-  async function translate() {
+  function translate() {
     const sourceCode = $("source-language").value;
     const targetCode = $("target-language").value;
     const input = $("source-text").value.trim();
     if (!input) {
-      renderMessage("Escreve algo para pesquisar.", "A pesquisa consulta apenas registos existentes e validados.");
+      renderMessage("Escreve algo para pesquisar.", "A pesquisa é feita exclusivamente na base instalada neste dispositivo.");
       return;
     }
     if (sourceCode === targetCode) {
       renderMessage(input, "Selecionaste o mesmo idioma de origem e destino.");
       return;
     }
-    const button = $("translate-button");
-    button.disabled = true;
-    button.setAttribute("aria-busy", "true");
-    try {
-      const params = new URLSearchParams({ from: sourceCode, to: targetCode, q: input });
-      const response = await fetch(API_BASE_URL + "/api/v1/translate?" + params.toString(), {
-        headers: { Accept: "application/json" }
-      });
-      const payload = await response.json().catch(() => ({}));
-      if (response.status === 409 && payload.error?.code === "language_preparing") {
-        renderMessage("Língua em preparação.", payload.error.message || "Esta língua ainda não está disponível para pesquisa.");
-        return;
-      }
-      if (!response.ok) throw new Error(payload.error?.message || "A API não conseguiu concluir a pesquisa.");
-      const result = payload.results?.[0];
-      if (!result) {
-        renderMessage("Tradução não encontrada.", "Não existe uma correspondência validada e com fonte para esta combinação. Podes enviar uma proposta em Contribuir.");
-        return;
-      }
-      const notes = [result.context, result.variant ? "Variante: " + result.variant : "",
-        result.source?.reference ? "Fonte: " + result.source.reference : "Fonte registada"];
-      renderMessage(result.text, notes.filter(Boolean).join(" · "));
-    } catch (error) {
-      console.warn("API indisponível; a consultar a cópia local:", error);
-      const query = normalize(input);
-      const entry = dictionary.find((item) => {
-        const translations = item.translations || {};
-        const hasSource = item.source && typeof item.source === "object" && String(item.source.reference || "").trim();
-        return item.status === "validated" && hasSource
-          && normalize(translations[sourceCode]) === query && Boolean(translations[targetCode]);
-      });
-      if (!entry) renderMessage("Serviço temporariamente indisponível.", "Não foi possível contactar a API. Tenta novamente quando a ligação estiver restabelecida.");
-      else renderMessage(entry.translations[targetCode], [entry.context, entry.source.reference].filter(Boolean).join(" · "));
-    } finally {
-      button.disabled = false;
-      button.removeAttribute("aria-busy");
+
+    const query = normalize(input);
+    const matches = dictionary.filter((entry) => {
+      const translations = entry.translations || {};
+      return normalize(translations[sourceCode]) === query
+        && String(translations[targetCode] || "").trim()
+        && entry.status !== "rejected";
+    });
+
+    if (!matches.length) {
+      renderMessage("Tradução não encontrada na base local.", "Esta pesquisa não encontrou correspondência exacta na base instalada. Não foi feita nenhuma chamada à Internet.");
+      return;
     }
+
+    const result = matches[0];
+    const isValidated = result.status === "validated";
+    const details = [
+      result.context,
+      result.variant ? "Variante: " + result.variant : "",
+      result.source?.reference ? "Referência: " + result.source.reference : "",
+      isValidated ? "Registo validado" : "Candidato por validar — confirme com um falante competente"
+    ];
+    renderMessage(result.translations[targetCode], details.filter(Boolean).join(" · "));
+    const state = $("translation-state");
+    if (state) state.textContent = isValidated ? "Tradução local" : "Candidato em revisão";
   }
+
   function swapLanguages() {
     const source = $("source-language");
     const target = $("target-language");
@@ -351,54 +340,34 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     translate();
   }
 
-  async function saveProposal(event) {
+  function saveProposal(event) {
     event.preventDefault();
     const proposal = {
+      id: (crypto.randomUUID ? crypto.randomUUID() : String(Date.now())),
       source: $("proposal-source").value.trim(),
       sourceLanguage: $("proposal-source-language").value,
       translation: $("proposal-translation").value.trim(),
       targetLanguage: $("proposal-target-language").value,
-      notes: $("proposal-notes").value.trim()
+      notes: $("proposal-notes").value.trim(),
+      createdAt: new Date().toISOString(),
+      status: "pending-local"
     };
     if (!proposal.source || !proposal.translation) return;
-    const knownCodes = new Set(languages.map((language) => language.code));
-    const targetLanguage = languages.find((language) => language.code === proposal.targetLanguage);
-    if (!knownCodes.has(proposal.sourceLanguage) || !knownCodes.has(proposal.targetLanguage) || targetLanguage?.availabilityStatus !== "available") {
-      $("form-feedback").textContent = "Seleciona idiomas existentes no catálogo.";
-      return;
-    }
     if (proposal.sourceLanguage === proposal.targetLanguage) {
       $("form-feedback").textContent = "Escolhe dois idiomas diferentes.";
       return;
     }
-    const submit = $("contribution-form").querySelector('button[type="submit"]');
-    submit.disabled = true;
-    submit.setAttribute("aria-busy", "true");
-    $("form-feedback").textContent = "A enviar proposta para revisão…";
     try {
-      const response = await fetch(API_BASE_URL + "/api/v1/proposals", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          from: proposal.sourceLanguage,
-          to: proposal.targetLanguage,
-          sourceText: proposal.source,
-          targetText: proposal.translation,
-          context: proposal.notes
-        })
-      });
-      const payload = await response.json().catch(() => ({}));
-      if (!response.ok) throw new Error(payload.error?.message || "Não foi possível registar a proposta.");
-      $("form-feedback").textContent = "Proposta recebida com sucesso. Ficou pendente de revisão humana e ainda não é uma tradução validada.";
+      const key = "75idiomas-local-proposals-v1";
+      const saved = JSON.parse(localStorage.getItem(key) || "[]");
+      saved.push(proposal);
+      localStorage.setItem(key, JSON.stringify(saved));
+      $("form-feedback").textContent = "Proposta guardada neste dispositivo. Não foi enviada para nenhum servidor.";
       $("contribution-form").reset();
-    } catch (error) {
-      $("form-feedback").textContent = error.message || "Não foi possível contactar o serviço. Tenta novamente.";
-    } finally {
-      submit.disabled = false;
-      submit.removeAttribute("aria-busy");
+    } catch (_) {
+      $("form-feedback").textContent = "Não foi possível guardar a proposta neste dispositivo. Verifica o espaço disponível.";
     }
   }
-
 
   function ensureLocalInstallation() {
     const key = "75idiomas-installation-id-v1";
@@ -446,76 +415,30 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   async function loadDatabase() {
     const list = $("language-list");
     try {
-      // Primeiro apresenta sempre o catálogo local versionado.
-      // A interface não fica dependente do arranque da API alojada no Render.
-      const localResponse = await fetch(DATA_PATH + "languages.json", { cache: "no-store" });
-      if (!localResponse.ok) throw new Error("Não foi possível carregar o catálogo local.");
-      const localLanguages = await localResponse.json();
+      const [languageResponse, dictionaryResponse] = await Promise.all([
+        fetch(DATA_PATH + "languages.json"),
+        fetch(DATA_PATH + "dictionary.json")
+      ]);
+      if (!languageResponse.ok || !dictionaryResponse.ok) {
+        throw new Error("Os ficheiros de dados incluídos na aplicação não estão disponíveis.");
+      }
+      const localLanguages = await languageResponse.json();
+      const dictionaryPayload = await dictionaryResponse.json();
       if (!Array.isArray(localLanguages) || !localLanguages.length) {
         throw new Error("O catálogo local está vazio ou tem um formato inválido.");
       }
-
       languages = localLanguages;
+      dictionary = Array.isArray(dictionaryPayload) ? dictionaryPayload : (dictionaryPayload.entries || []);
       fillSelect("source-language", "pt");
       fillSelect("target-language", "kimbundu");
       fillSelect("proposal-source-language", "pt");
       fillSelect("proposal-target-language", "kimbundu");
-      renderCatalog();
-
-      // O dicionário também é independente da API remota.
-      try {
-        const response = await fetch(DATA_PATH + "dictionary.json");
-        if (response.ok) {
-          const payload = await response.json();
-          dictionary = Array.isArray(payload) ? payload : (payload.entries || []);
-        }
-      } catch (error) {
-        console.warn("Dicionário local indisponível:", error);
-      }
-
-      // Complementa o catálogo local com a API, mas nunca bloqueia a interface.
-      try {
-        const controller = new AbortController();
-        const timeout = window.setTimeout(() => controller.abort(), 7000);
-        let response;
-        try {
-          response = await fetch(API_BASE_URL + "/api/v1/languages", {
-            headers: { Accept: "application/json" },
-            signal: controller.signal
-          });
-        } finally {
-          window.clearTimeout(timeout);
-        }
-        if (!response.ok) throw new Error("API de idiomas indisponível");
-        const payload = await response.json();
-        const remoteItems = Array.isArray(payload.items) ? payload.items : [];
-        const remoteByCode = new Map(remoteItems.filter((item) => item && item.code).map((item) => [item.code, item]));
-        const localCodes = new Set(localLanguages.map((language) => language.code));
-
-        languages = localLanguages.map((local) => {
-          const remote = remoteByCode.get(local.code) || {};
-          return {
-            ...remote,
-            ...local,
-            availabilityStatus: local.availabilityStatus || remote.availabilityStatus || (local.group === "base" ? "available" : "preparing"),
-            availabilityLabel: local.availabilityLabel || remote.availabilityLabel || (local.group === "base" ? "Idioma de partida" : "Em preparação"),
-            corpusEntries: Number.isFinite(local.corpusEntries) ? local.corpusEntries : (remote.corpusEntries || 0)
-          };
-        });
-        remoteItems.forEach((remote) => {
-          if (remote && remote.code && !localCodes.has(remote.code)) languages.push(remote);
-        });
-        fillSelect("source-language", "pt");
-        fillSelect("target-language", "kimbundu");
-        fillSelect("proposal-source-language", "pt");
-        fillSelect("proposal-target-language", "kimbundu");
-        renderCatalog($("language-search")?.value || "");
-      } catch (apiError) {
-        console.warn("API de idiomas indisponível; catálogo local mantido:", apiError);
-      }
+      renderCatalog($("language-search")?.value || "");
+      const count = $("result-note");
+      if (count) count.textContent = "Base local carregada · " + dictionary.length + " registos disponíveis neste dispositivo.";
     } catch (error) {
-      console.error("Falha ao carregar a base linguística:", error);
-      if (list) list.textContent = "Não foi possível carregar os idiomas. Actualiza a página e tenta novamente.";
+      console.error("Falha ao carregar a base linguística incluída:", error);
+      if (list) list.textContent = "Não foi possível abrir a base linguística instalada. Reinstala ou actualiza a aplicação.";
     }
   }
 
