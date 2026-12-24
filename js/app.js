@@ -17,7 +17,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
 
   function setPage(pageName, options = {}) {
     if (document.body.classList.contains("sidebar-open")) closeSidebar();
-    const knownPages = ["traduzir", "idiomas", "contribuir", "projeto", "definicoes", "termos", "privacidade", "cookies"];
+    const knownPages = ["traduzir", "pesquisar", "idiomas", "contribuir", "projeto", "definicoes", "termos", "privacidade", "cookies"];
     const page = knownPages.includes(pageName) ? pageName : "traduzir";
     document.querySelectorAll("[data-page]").forEach((section) => {
       const active = section.dataset.page === page;
@@ -328,6 +328,138 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     if (state) state.textContent = isValidated ? "Tradução local" : "Candidato em revisão";
   }
 
+  let searchMode = "local";
+  let onlineSearchController = null;
+
+  function setSearchMode(mode) {
+    searchMode = mode === "online" ? "online" : "local";
+    document.querySelectorAll("[data-search-mode]").forEach((button) => {
+      const active = button.dataset.searchMode === searchMode;
+      button.classList.toggle("active", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
+    const languageControl = $("online-search-language");
+    if (languageControl) languageControl.disabled = searchMode !== "online";
+    const status = $("integrated-search-status");
+    if (status) status.textContent = searchMode === "local"
+      ? "Modo local: pesquisa nos dados instalados. Funciona sem Internet."
+      : "Modo online: consulta a pesquisa da Wikipédia. É necessária uma ligação à Internet.";
+    if ($("integrated-search-query")?.value.trim()) runIntegratedSearch();
+  }
+
+  function clearSearchResults(message) {
+    const results = $("integrated-search-results");
+    if (!results) return;
+    results.replaceChildren();
+    if (message) {
+      const empty = document.createElement("p");
+      empty.className = "empty-state";
+      empty.textContent = message;
+      results.append(empty);
+    }
+  }
+
+  function appendSearchResult(container, title, description, meta) {
+    const article = document.createElement("article");
+    article.className = "integrated-search-result";
+    const heading = document.createElement("h3");
+    heading.textContent = title;
+    const body = document.createElement("p");
+    body.textContent = description || "Sem resumo disponível.";
+    const source = document.createElement("small");
+    source.textContent = meta;
+    article.append(heading, body, source);
+    container.append(article);
+  }
+
+  function searchLocalCatalog(query) {
+    const results = $("integrated-search-results");
+    if (!results) return;
+    results.replaceChildren();
+    const term = normalize(query);
+    const found = [];
+    dictionary.forEach((entry) => {
+      if (entry.status === "rejected") return;
+      const translations = entry.translations || {};
+      const values = Object.entries(translations).filter(([, value]) => value)
+        .map(([code, value]) => ({ code, value: String(value) }));
+      const matched = values.some((item) => normalize(item.value).includes(term))
+        || normalize([entry.context, entry.variant, entry.notes].filter(Boolean).join(" ")).includes(term);
+      if (matched) found.push({ entry, values });
+    });
+    languages.forEach((language) => {
+      const searchable = [language.name, ...(language.aliases || []), language.family || ""].join(" ");
+      if (normalize(searchable).includes(term)) {
+        appendSearchResult(results, language.name, language.description || "Língua registada no catálogo de línguas de Angola.", "Catálogo local · " + (language.availabilityLabel || language.availabilityStatus || "registo"));
+      }
+    });
+    found.slice(0, 30).forEach(({ entry, values }) => {
+      const label = values.map((item) => item.code.toUpperCase() + ": " + item.value).join(" · ");
+      appendSearchResult(label || "Registo linguístico", entry.context || entry.variant || "Correspondência encontrada na base linguística instalada.", entry.status === "validated" ? "Base local · validado" : "Base local · candidato em revisão");
+    });
+    $("integrated-search-status").textContent = found.length + " registos linguísticos encontrados na instalação.";
+    if (!results.children.length) clearSearchResults("Não foram encontradas correspondências locais. Liga a Internet e escolhe a pesquisa online para procurar mais informação.");
+  }
+
+  async function searchOnline(query) {
+    const results = $("integrated-search-results");
+    const status = $("integrated-search-status");
+    if (!navigator.onLine) {
+      status.textContent = "Sem ligação à Internet. Podes continuar a pesquisar no modo local.";
+      clearSearchResults("A pesquisa online não está disponível sem ligação.");
+      return;
+    }
+    if (onlineSearchController) onlineSearchController.abort();
+    onlineSearchController = new AbortController();
+    const wikiLanguage = $("online-search-language")?.value || "pt";
+    const endpoint = "https://" + wikiLanguage + ".wikipedia.org/w/api.php?action=query&list=search&srsearch="
+      + encodeURIComponent(query) + "&format=json&formatversion=2&srlimit=8&origin=*";
+    status.textContent = "A pesquisar na Wikipédia…";
+    clearSearchResults("");
+    try {
+      const response = await fetch(endpoint, { signal: onlineSearchController.signal, headers: { Accept: "application/json" } });
+      if (!response.ok) throw new Error("O serviço de pesquisa respondeu com erro.");
+      const payload = await response.json();
+      const items = payload.query?.search || [];
+      results.replaceChildren();
+      items.forEach((item) => {
+        const excerpt = String(item.snippet || "").replace(/<[^>]*>/g, " ").replace(/&quot;/g, '"').replace(/&#039;/g, "'").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+        appendSearchResult(item.title, excerpt, "Wikipédia · " + wikiLanguage.toUpperCase());
+      });
+      status.textContent = items.length + " resultados online apresentados dentro do 75 Idiomas.";
+      if (!items.length) clearSearchResults("Não foram encontrados resultados online para esta pesquisa.");
+    } catch (error) {
+      if (error.name === "AbortError") return;
+      status.textContent = "Não foi possível concluir a pesquisa online.";
+      clearSearchResults("Verifica a ligação à Internet e tenta novamente. A pesquisa local continua disponível.");
+    }
+  }
+
+  function runIntegratedSearch() {
+    const query = $("integrated-search-query")?.value.trim();
+    if (!query) {
+      clearSearchResults("Escreve um termo para iniciar a pesquisa.");
+      $("integrated-search-status").textContent = "Introduz uma palavra ou assunto.";
+      return;
+    }
+    if (searchMode === "online") searchOnline(query);
+    else searchLocalCatalog(query);
+  }
+
+  function bindIntegratedSearch() {
+    document.querySelectorAll("[data-search-mode]").forEach((button) => {
+      button.addEventListener("click", () => setSearchMode(button.dataset.searchMode));
+    });
+    $("integrated-search-submit")?.addEventListener("click", runIntegratedSearch);
+    $("integrated-search-query")?.addEventListener("keydown", (event) => {
+      if (event.key === "Enter") runIntegratedSearch();
+    });
+    $("online-search-language")?.addEventListener("change", () => {
+      if (searchMode === "online" && $("integrated-search-query")?.value.trim()) runIntegratedSearch();
+    });
+    setSearchMode("local");
+  }
+
   function swapLanguages() {
     const source = $("source-language");
     const target = $("target-language");
@@ -456,6 +588,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   bindSmartMobileNavigation();
   bindSidebar();
   bindControls();
+  bindIntegratedSearch();
   ensureLocalInstallation();
   bindThemeControl();
   bindCookieNotice();
