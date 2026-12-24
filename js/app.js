@@ -444,23 +444,55 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   }
 
   async function loadDatabase() {
+    const list = $("language-list");
     try {
-      let languageData, dictionaryData = [];
-      const localResponse = await fetch(DATA_PATH + "languages.json");
+      // Primeiro apresenta sempre o catálogo local versionado.
+      // A interface não fica dependente do arranque da API alojada no Render.
+      const localResponse = await fetch(DATA_PATH + "languages.json", { cache: "no-store" });
       if (!localResponse.ok) throw new Error("Não foi possível carregar o catálogo local.");
       const localLanguages = await localResponse.json();
-      const localByCode = new Map(localLanguages.map((language) => [language.code, language]));
+      if (!Array.isArray(localLanguages) || !localLanguages.length) {
+        throw new Error("O catálogo local está vazio ou tem um formato inválido.");
+      }
+
+      languages = localLanguages;
+      fillSelect("source-language", "pt");
+      fillSelect("target-language", "kimbundu");
+      fillSelect("proposal-source-language", "pt");
+      fillSelect("proposal-target-language", "kimbundu");
+      renderCatalog();
+
+      // O dicionário também é independente da API remota.
       try {
-        const response = await fetch(API_BASE_URL + "/api/v1/languages", { headers: { Accept: "application/json" } });
+        const response = await fetch(DATA_PATH + "dictionary.json");
+        if (response.ok) {
+          const payload = await response.json();
+          dictionary = Array.isArray(payload) ? payload : (payload.entries || []);
+        }
+      } catch (error) {
+        console.warn("Dicionário local indisponível:", error);
+      }
+
+      // Complementa o catálogo local com a API, mas nunca bloqueia a interface.
+      try {
+        const controller = new AbortController();
+        const timeout = window.setTimeout(() => controller.abort(), 7000);
+        let response;
+        try {
+          response = await fetch(API_BASE_URL + "/api/v1/languages", {
+            headers: { Accept: "application/json" },
+            signal: controller.signal
+          });
+        } finally {
+          window.clearTimeout(timeout);
+        }
         if (!response.ok) throw new Error("API de idiomas indisponível");
         const payload = await response.json();
         const remoteItems = Array.isArray(payload.items) ? payload.items : [];
         const remoteByCode = new Map(remoteItems.filter((item) => item && item.code).map((item) => [item.code, item]));
+        const localCodes = new Set(localLanguages.map((language) => language.code));
 
-        // O catálogo versionado local é a fonte principal da lista.
-        // A API apenas complementa os registos; uma resposta vazia/incompleta
-        // nunca pode fazer desaparecer línguas do selector ou do catálogo.
-        languageData = localLanguages.map((local) => {
+        languages = localLanguages.map((local) => {
           const remote = remoteByCode.get(local.code) || {};
           return {
             ...remote,
@@ -470,34 +502,20 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
             corpusEntries: Number.isFinite(local.corpusEntries) ? local.corpusEntries : (remote.corpusEntries || 0)
           };
         });
-
-        // Preserva também eventuais idiomas novos que só existam na API.
-        const localCodes = new Set(localLanguages.map((language) => language.code));
         remoteItems.forEach((remote) => {
-          if (remote && remote.code && !localCodes.has(remote.code)) languageData.push(remote);
+          if (remote && remote.code && !localCodes.has(remote.code)) languages.push(remote);
         });
+        fillSelect("source-language", "pt");
+        fillSelect("target-language", "kimbundu");
+        fillSelect("proposal-source-language", "pt");
+        fillSelect("proposal-target-language", "kimbundu");
+        renderCatalog($("language-search")?.value || "");
       } catch (apiError) {
-        console.warn("API de idiomas indisponível; a usar catálogo local:", apiError);
-        languageData = localLanguages;
+        console.warn("API de idiomas indisponível; catálogo local mantido:", apiError);
       }
-      languages = Array.isArray(languageData) ? languageData : (languageData.languages || []);
-      try {
-        const response = await fetch(DATA_PATH + "dictionary.json");
-        if (response.ok) {
-          const payload = await response.json();
-          dictionaryData = Array.isArray(payload) ? payload : (payload.entries || []);
-        }
-      } catch (_) {}
-      dictionary = Array.isArray(dictionaryData) ? dictionaryData : [];
-      fillSelect("source-language", "pt");
-      fillSelect("target-language", "kimbundu");
-      fillSelect("proposal-source-language", "pt");
-      fillSelect("proposal-target-language", "kimbundu");
-      renderCatalog();
     } catch (error) {
       console.error("Falha ao carregar a base linguística:", error);
-      const list = $("language-list");
-      if (list) list.textContent = "Não foi possível carregar os idiomas. Verifica a ligação e tenta novamente.";
+      if (list) list.textContent = "Não foi possível carregar os idiomas. Actualiza a página e tenta novamente.";
     }
   }
 
