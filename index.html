@@ -57,9 +57,9 @@
           <div class="page-heading compact"><p class="eyebrow">FERRAMENTA DE TRADUÇÃO</p><h1>Traduzir</h1><p class="lead">Pesquisa na base de dados do 75 Idiomas. Não geramos traduções sem fonte registada.</p></div>
           <div class="translator">
             <div class="language-controls">
-              <label>De<select id="source-language" aria-label="Idioma de origem"></select></label>
+              <label>De<select id="source-language" aria-label="Idioma de origem"><optgroup label="Idiomas de partida"><option value="pt">Português</option><option value="en">Inglês</option><option value="fr">Francês</option></optgroup><optgroup label="Línguas nacionais de Angola"><option value="umbundu">Umbundu</option><option value="kimbundu">Kimbundu</option><option value="kikongo">Kikongo</option><option value="cokwe">Cokwe (Tchokwe)</option><option value="ngangela" disabled>Ngangela — em preparação</option><option value="kwanyama" disabled>Kwanyama (Oshikwanyama) — em preparação</option><option value="nyaneka" disabled>Nyaneka (Olunyaneka) — em preparação</option><option value="fiote" disabled>Fiote — em preparação</option><option value="luvale" disabled>Luvale — em preparação</option><option value="mbunda" disabled>Mbunda — em preparação</option></optgroup></select></label>
               <button class="swap-button" id="swap-languages" type="button" aria-label="Trocar idiomas">⇄</button>
-              <label>Para<select id="target-language" aria-label="Idioma de destino"></select></label>
+              <label>Para<select id="target-language" aria-label="Idioma de destino"><optgroup label="Idiomas de partida"><option value="pt">Português</option><option value="en">Inglês</option><option value="fr">Francês</option></optgroup><optgroup label="Línguas nacionais de Angola"><option value="umbundu">Umbundu</option><option value="kimbundu">Kimbundu</option><option value="kikongo">Kikongo</option><option value="cokwe">Cokwe (Tchokwe)</option><option value="ngangela" disabled>Ngangela — em preparação</option><option value="kwanyama" disabled>Kwanyama (Oshikwanyama) — em preparação</option><option value="nyaneka" disabled>Nyaneka (Olunyaneka) — em preparação</option><option value="fiote" disabled>Fiote — em preparação</option><option value="luvale" disabled>Luvale — em preparação</option><option value="mbunda" disabled>Mbunda — em preparação</option></optgroup></select></label>
             </div>
             <div class="translation-fields">
               <div class="translation-field">
@@ -79,8 +79,17 @@
 
         <section class="page" id="page-idiomas" data-page="idiomas" hidden>
           <div class="page-heading compact"><p class="eyebrow">PATRIMÓNIO LINGUÍSTICO</p><h1>Idiomas de Angola</h1><p class="lead">Quatro línguas já têm dados no catálogo, ainda em revisão. As restantes estão em preparação; nenhuma tradução é publicada sem validação.</p></div>
-          <div class="catalog-tools"><label class="search-field"><span>⌕</span><input id="language-search" type="search" placeholder="Pesquisar idioma ou nome alternativo..." aria-label="Pesquisar idiomas"></label><span id="language-count" class="catalog-count">—</span></div>
-          <div id="language-list" class="language-list" aria-live="polite"></div>
+          <div class="catalog-tools"><label class="search-field"><span>⌕</span><input id="language-search" type="search" placeholder="Pesquisar idioma ou nome alternativo..." aria-label="Pesquisar idiomas"></label><span id="language-count" class="catalog-count">10 idiomas · 4 disponíveis · 6 em preparação</span></div>
+          <div id="language-list" class="language-list" aria-live="polite"><div class="language-item"><strong>Umbundu</strong><div class="language-meta"><span class="language-availability is-available">Disponível · dados em revisão</span><span class="language-validation">119 registos · Identificação por validar</span></div></div>
+<div class="language-item"><strong>Kimbundu</strong><div class="language-meta"><span class="language-availability is-available">Disponível · dados em revisão</span><span class="language-validation">95 registos · Identificação por validar</span></div></div>
+<div class="language-item"><strong>Kikongo</strong><div class="language-meta"><span class="language-availability is-available">Disponível · dados em revisão</span><span class="language-validation">55 registos · Identificação por validar</span></div></div>
+<div class="language-item"><strong>Cokwe (Tchokwe)</strong><div class="language-meta"><span class="language-availability is-available">Disponível · dados em revisão</span><span class="language-validation">71 registos · Identificação por validar</span></div></div>
+<div class="language-item"><strong>Ngangela</strong><div class="language-meta"><span class="language-availability is-preparing">Em preparação</span><span class="language-validation">Identificação por validar</span></div></div>
+<div class="language-item"><strong>Kwanyama (Oshikwanyama)</strong><div class="language-meta"><span class="language-availability is-preparing">Em preparação</span><span class="language-validation">Identificação por validar</span></div></div>
+<div class="language-item"><strong>Nyaneka (Olunyaneka)</strong><div class="language-meta"><span class="language-availability is-preparing">Em preparação</span><span class="language-validation">Identificação por validar</span></div></div>
+<div class="language-item"><strong>Fiote</strong><div class="language-meta"><span class="language-availability is-preparing">Em preparação</span><span class="language-validation">Identificação por validar</span></div></div>
+<div class="language-item"><strong>Luvale</strong><div class="language-meta"><span class="language-availability is-preparing">Em preparação</span><span class="language-validation">Identificação por validar</span></div></div>
+<div class="language-item"><strong>Mbunda</strong><div class="language-meta"><span class="language-availability is-preparing">Em preparação</span><span class="language-validation">Identificação por validar</span></div></div></div>
           <p class="subtle-note">Os nomes, variedades, grafias e códigos de identificação precisam de validação documental e comunitária. Os identificadores internos não são códigos ISO.</p>
         </section>
 
@@ -88,9 +97,9 @@
           <div class="page-heading compact"><p class="eyebrow">PARTICIPAÇÃO COMUNITÁRIA</p><h1>Contribuir</h1><p class="lead">Ajuda a construir a base linguística. Cada proposta fica identificada como pendente até existir revisão adequada.</p></div>
           <form id="contribution-form" class="contribution-form">
             <label>Palavra ou expressão original<input id="proposal-source" required maxlength="120" placeholder="Ex.: Bom dia"></label>
-            <label>Idioma original<select id="proposal-source-language" required></select></label>
+            <label>Idioma original<select id="proposal-source-language" required><optgroup label="Idiomas de partida"><option value="pt">Português</option><option value="en">Inglês</option><option value="fr">Francês</option></optgroup></select></label>
             <label>Tradução proposta<input id="proposal-translation" required maxlength="120" placeholder="Escreve a tradução proposta"></label>
-            <label>Idioma da tradução<select id="proposal-target-language" required></select></label>
+            <label>Idioma da tradução<select id="proposal-target-language" required><optgroup label="Línguas nacionais disponíveis"><option value="umbundu">Umbundu</option><option value="kimbundu">Kimbundu</option><option value="kikongo">Kikongo</option><option value="cokwe">Cokwe (Tchokwe)</option></optgroup></select></label>
             <label class="full-field">Contexto, variante ou fonte<textarea id="proposal-notes" rows="3" maxlength="500" placeholder="Indica o contexto de uso, a região ou a fonte, se conhecida."></textarea></label>
             <button class="primary-button" type="submit">Enviar para revisão <span>→</span></button>
             <p class="form-feedback full-field" id="form-feedback" aria-live="polite"></p>
