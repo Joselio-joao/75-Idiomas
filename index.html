@@ -14,7 +14,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/75-idiomas-logo-light.svg?v=20261219-logo-visible2">
   <link rel="stylesheet" href="css/styles.css?v=20261219-logo-visible2">
   <link rel="stylesheet" href="css/mobile.css?v=20261219-mobile1">
-  <script type="module" src="js/app.js?v=20261224-catalog-independent1"></script>
+  <script type="module" src="js/app.js?v=20261224-dual-search1"></script>
   <script type="module" src="js/pwa.js?v=20261219-mobile1"></script>
 </head>
 <body>
@@ -41,6 +41,7 @@
         <button class="sidebar-close" id="sidebar-close" type="button" aria-label="Fechar navegação">×</button>
         <p class="nav-caption">ESPAÇO DE TRABALHO</p>
         <button class="side-link" type="button" data-nav="traduzir" aria-label="Traduzir" title="Traduzir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h15m0 0-4-4m4 4-4 4M20 17H5m0 0 4 4m-4-4 4-4"/></svg>Traduzir</button>
+        <button class="side-link" type="button" data-nav="pesquisar" aria-label="Pesquisar" title="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 4.3 4.3"/></svg>Pesquisar</button>
         <button class="side-link" type="button" data-nav="idiomas" aria-label="Idiomas" title="Idiomas"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 4.3 4.3"/></svg>Idiomas</button>
         <button class="side-link" type="button" data-nav="contribuir" aria-label="Contribuir" title="Contribuir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Contribuir</button>
         <p class="nav-caption sidebar-section-label">PREFERÊNCIAS</p>
@@ -74,6 +75,21 @@
               </div>
             </div>
             <div class="input-footer"><span id="result-note" class="result-note">Selecciona os idiomas e introduz o texto original.</span><button class="primary-button" id="translate-button" type="button">Traduzir <span>→</span></button></div>
+          </div>
+        </section>
+
+        <section class="page" id="page-pesquisar" data-page="pesquisar" hidden>
+          <div class="page-heading compact"><p class="eyebrow">PESQUISA INTEGRADA</p><h1>Pesquisar</h1><p class="lead">Pesquisa no catálogo instalado sem Internet ou consulta conteúdos da Wikipédia quando estiveres online. Os resultados aparecem nesta aplicação.</p></div>
+          <div class="integrated-search">
+            <label class="field-label" for="integrated-search-query">O que pretendes encontrar?</label>
+            <div class="integrated-search-input"><input id="integrated-search-query" type="search" maxlength="180" placeholder="Escreve uma palavra, língua ou assunto"><button class="primary-button" id="integrated-search-submit" type="button">Pesquisar</button></div>
+            <div class="search-mode" role="group" aria-label="Modo de pesquisa">
+              <button type="button" class="search-mode-button active" data-search-mode="local" aria-pressed="true">Sem Internet · Local</button>
+              <button type="button" class="search-mode-button" data-search-mode="online" aria-pressed="false">Com Internet · Online</button>
+            </div>
+            <label class="online-language-label" for="online-search-language">Idioma dos resultados online<select id="online-search-language"><option value="pt">Português</option><option value="en">Inglês</option><option value="fr">Francês</option></select></label>
+            <p id="integrated-search-status" class="result-note" aria-live="polite">A pesquisa local utiliza os dados já incluídos nesta instalação.</p>
+            <div id="integrated-search-results" class="integrated-search-results" aria-live="polite"></div>
           </div>
         </section>
 
