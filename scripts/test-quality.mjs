@@ -85,12 +85,12 @@ test("HTML does not contain the exposed literal newline escape defect", () => {
 });
 
 
-test("contribution interface submits proposals to the backend API", () => {
-  assert.ok(app.includes("API_BASE_URL"));
-  assert.ok(app.includes("/api/v1/proposals"));
-  assert.ok(app.includes('method: "POST"'));
-  assert.ok(html.includes("Enviar para revisão"));
-  assert.ok(!html.includes("Guardar proposta"));
+test("contribution interface stores proposals locally without a backend", () => {
+  assert.ok(app.includes("75idiomas-local-proposals-v1"));
+  assert.ok(app.includes("pending-local"));
+  assert.ok(!app.includes("API_BASE_URL"));
+  assert.ok(!app.includes("/api/v1/proposals"));
+  assert.ok(html.includes("Guardar neste dispositivo"));
 });
 
 
@@ -109,10 +109,10 @@ test("in-app navigation preserves browser back and forward history", async () =>
 });
 
 
-test("legal text accurately describes API-backed proposals", () => {
-  assert.ok(html.includes("API do projecto"));
-  assert.ok(html.includes("base de dados PostgreSQL"));
-  assert.ok(!html.includes("Issues públicas no repositório GitHub"));
+test("legal text accurately describes local-only proposals and no accounts", () => {
+  assert.ok(html.includes("Não é enviada para servidores"));
+  assert.ok(html.includes("Não existe envio automático para servidores"));
+  assert.ok(html.includes("A aplicação não exige conta"));
   assert.ok(html.includes("<h2>3. Propostas linguísticas</h2>"));
 });
 
