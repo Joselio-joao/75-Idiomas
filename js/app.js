@@ -412,20 +412,28 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   async function loadDatabase() {
     const list = $("language-list");
     try {
-      const [languageResponse, dictionaryResponse] = await Promise.all([
+      const [languageResponse, dictionaryResponse, ...candidateResponses] = await Promise.all([
         fetch(DATA_PATH + "languages.json"),
-        fetch(DATA_PATH + "dictionary.json")
+        fetch(DATA_PATH + "dictionary.json"),
+        fetch(DATA_PATH + "dictionary-candidates-1.txt"),
+        fetch(DATA_PATH + "dictionary-candidates-2.txt"),
+        fetch(DATA_PATH + "dictionary-candidates-3.txt"),
+        fetch(DATA_PATH + "dictionary-candidates-4.txt"),
+        fetch(DATA_PATH + "dictionary-candidates-5.txt")
       ]);
-      if (!languageResponse.ok || !dictionaryResponse.ok) {
+      if (!languageResponse.ok || !dictionaryResponse.ok || candidateResponses.some((response) => !response.ok)) {
         throw new Error("Os ficheiros de dados incluídos na aplicação não estão disponíveis.");
       }
       const localLanguages = await languageResponse.json();
       const dictionaryPayload = await dictionaryResponse.json();
+      const candidateText = await Promise.all(candidateResponses.map((response) => response.text()));
+      const candidateEntries = JSON.parse(candidateText.join("\n"));
       if (!Array.isArray(localLanguages) || !localLanguages.length) {
         throw new Error("O catálogo local está vazio ou tem um formato inválido.");
       }
       languages = localLanguages;
-      dictionary = Array.isArray(dictionaryPayload) ? dictionaryPayload : (dictionaryPayload.entries || []);
+      const existingEntries = Array.isArray(dictionaryPayload) ? dictionaryPayload : (dictionaryPayload.entries || []);
+      dictionary = existingEntries.concat(Array.isArray(candidateEntries) ? candidateEntries : []);
       fillSelect("source-language", "pt");
       fillSelect("target-language", "kimbundu");
       fillSelect("proposal-source-language", "pt");
