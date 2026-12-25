@@ -1,4 +1,4 @@
-const CACHE_NAME = "75-idiomas-shell-v10";
+const CACHE_NAME = "75-idiomas-shell-v11";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -9,6 +9,11 @@ const APP_SHELL = [
   "./js/pwa.js",
   "./data/languages.json",
   "./data/dictionary.json",
+  "./data/dictionary-candidates-1.txt",
+  "./data/dictionary-candidates-2.txt",
+  "./data/dictionary-candidates-3.txt",
+  "./data/dictionary-candidates-4.txt",
+  "./data/dictionary-candidates-5.txt",
   "./assets/75-idiomas-logo-light.svg",
   "./assets/75-idiomas-logo-dark.svg",
   "./assets/75-idiomas-mark.svg"
