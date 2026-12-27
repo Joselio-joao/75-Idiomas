@@ -20,3 +20,21 @@ test('translate tem limite dedicado de pesquisas por IP',async()=>{const{call}=s
 test('API pública não disponibiliza registo, login ou contas pessoais',async()=>{const{call}=setup();assert.equal((await call('POST','/api/v1/auth/register',{email:'a@b.com',password:'SecurePass1234'})).status,404);assert.equal((await call('POST','/api/v1/auth/login',{email:'a@b.com',password:'SecurePass1234'})).status,404);assert.equal((await call('GET','/api/v1/auth/me')).status,404);});
 
 test('línguas em preparação são bloqueadas na tradução e nas propostas',async()=>{const{call}=setup();const t=await call('GET','/api/v1/translate?from=pt&to=ngangela&q=olá');assert.equal(t.status,409);assert.equal(t.data.error.code,'language_preparing');const p=await call('POST','/api/v1/proposals',{...valid,to:'ngangela'});assert.equal(p.status,409);assert.equal(p.data.error.code,'language_preparing');});
+
+
+test('pesquisa consulta apenas o índice próprio',async()=>{
+ const{call,repo}=setup();
+ await repo.upsertSearchDocument({url:'https://lingua.example/dicionario',host:'lingua.example',title:'Dicionário Umbundu',text:'Bom dia em Umbundu'});
+ const result=await call('GET','/api/v1/search?q=Umbundu');
+ assert.equal(result.status,200);assert.equal(result.data.results.length,1);assert.equal(result.data.results[0].host,'lingua.example');
+ assert.equal((await call('GET','/api/v1/search')).status,400);
+});
+test('recolha exige autenticação e valida sementes',async()=>{
+ const repo=createMemoryRepo();let invoked=false;
+ const handle=createApp({repo,adminToken:TOKEN,crawler:async({seeds})=>{invoked=true;assert.equal(seeds[0],'https://lingua.example');return{visited:1,indexed:1,skipped:0};}});
+ const call=(method,path,body,headers={})=>handle({method,headers,ip:'2.2.2.2'},new URL(path,'http://x'),body);
+ assert.equal((await call('POST','/api/v1/admin/search/crawl',{seeds:['https://lingua.example']})).status,401);
+ const ok=await call('POST','/api/v1/admin/search/crawl',{seeds:['https://lingua.example']},{authorization:`Bearer ${TOKEN}`});
+ assert.equal(ok.status,200);assert.equal(ok.data.indexed,1);assert.equal(invoked,true);
+ assert.equal((await call('POST','/api/v1/admin/search/crawl',{seeds:[]},{authorization:`Bearer ${TOKEN}`})).status,400);
+});
