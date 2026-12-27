@@ -1,4 +1,5 @@
 import { isIP } from 'node:net';
+import { lookup } from 'node:dns/promises';
 
 const USER_AGENT = '75IdiomasBot/1.0 (+https://joselio-joao.github.io/75-Idiomas/)';
 const MAX_BYTES = 1_000_000;
@@ -21,6 +22,21 @@ function extract(html) {
   const text = decode(html.replace(/<!--[\s\S]*?-->/g,' ').replace(/<(script|style|noscript|svg|nav|footer|header)[^>]*>[\s\S]*?<\/\1>/gi,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ')).trim().slice(0,MAX_TEXT);
   const links = [...html.matchAll(/<a\b[^>]*href\s*=\s*["']([^"'#]+)["'][^>]*>/gi)].map(m=>m[1]);
   return {title,text,links};
+}
+function isPublicAddress(address){
+  if(isIP(address)===4){
+    const p=address.split('.').map(Number),a=p[0],b=p[1];
+    if(a===0||a===10||a===127||a>=224||a===169&&b===254||a===172&&b>=16&&b<=31||a===192&&b===168||a===100&&b>=64&&b<=127||a===198&&(b===18||b===19))return false;
+    return true;
+  }
+  const value=address.toLowerCase();
+  return value.startsWith('2')||value.startsWith('3')||value.startsWith('200')||value.startsWith('201')||value.startsWith('2001:')||value.startsWith('2002:')||value.startsWith('2600:')||value.startsWith('2400:')||value.startsWith('2800:')||value.startsWith('2a00:')||value.startsWith('2c00:');
+}
+async function assertPublicHost(url){
+  const host=url.hostname.replace(/^\\[|\\]$/g,'');
+  if(isIP(host)){if(!isPublicAddress(host))throw new Error('Destino de rede privada não permitido');return;}
+  const addresses=await lookup(host,{all:true,verbatim:true});
+  if(!addresses.length||addresses.some(item=>!isPublicAddress(item.address)))throw new Error('Destino não público ou não resolvido');
 }
 async function fetchText(url, headers={}) {
   const response = await fetch(url,{headers:{'user-agent':USER_AGENT,'accept':'text/html, text/plain;q=0.9',...headers},redirect:'manual',signal:AbortSignal.timeout(10000)});
