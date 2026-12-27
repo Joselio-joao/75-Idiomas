@@ -12,7 +12,8 @@ Este módulo é um crawler e índice de pesquisa próprios. Não chama Google Tr
 
 ## Rotas
 
-- `GET /api/v1/search?q=...`: pesquisa o índice próprio.
+- `GET /api/v1/lexicon/search?q=...`: procura um termo em qualquer idioma registado e devolve todas as línguas presentes no mesmo registo lexical, incluindo candidatos em revisão.
+- `GET /api/v1/search?q=...`: pesquisa o índice próprio de documentos públicos.
 - `POST /api/v1/admin/search/crawl`: inicia recolha; requer `Authorization: Bearer <ADMIN_TOKEN>`. Corpo: `{"seeds":["https://exemplo.org/dicionario"],"maxPages":20,"maxDepth":1}`.
 
 ## Limites e segurança
@@ -31,3 +32,7 @@ A interface lê o endereço da API no elemento `meta[name="75idiomas-api-base"]`
 ## Próxima etapa operacional
 
 Configurar `ADMIN_TOKEN` no serviço de backend, depois enviar uma lista de fontes linguísticas públicas cujos termos permitam recolha. O crawler não deve ser apontado indiscriminadamente para sites sem verificar permissões e qualidade linguística.
+
+## Pesquisa lexical multilingue
+
+A rota lexical procura a expressão em todos os campos linguísticos da base de dados. Quando encontra um registo, devolve em conjunto todas as traduções/variantes que esse registo contém, com o código e o nome de cada idioma. A interface também pesquisa a base linguística incluída no dispositivo, pelo que esta correspondência continua disponível offline. Apenas idiomas com conteúdo guardado no registo devolvem texto; o catálogo pode conter línguas em preparação sem vocabulário ainda disponível. O estado de validação acompanha cada resultado e candidatos não são apresentados como traduções confirmadas.
