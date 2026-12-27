@@ -1,6 +1,6 @@
 import { norm } from '../src/util.mjs';
 export function createMemoryRepo(){
- const languages=new Map([['pt',{code:'pt',group:'base'}],['en',{code:'en',group:'base'}],['umbundu',{code:'umbundu',group:'national',availabilityStatus:'available'}],['kimbundu',{code:'kimbundu',group:'national',availabilityStatus:'available'}]]);
+ const languages=new Map([['pt',{code:'pt',name:'Português',group:'base'}],['en',{code:'en',name:'Inglês',group:'base'}],['fr',{code:'fr',name:'Francês',group:'base'}],['umbundu',{code:'umbundu',name:'Umbundu',group:'national',availabilityStatus:'available'}],['kimbundu',{code:'kimbundu',name:'Kimbundu',group:'national',availabilityStatus:'available'}],['kikongo',{code:'kikongo',name:'Kikongo',group:'national',availabilityStatus:'available'}],['cokwe',{code:'cokwe',name:'Cokwe',group:'national',availabilityStatus:'available'}]]);
  const entries=new Map(),proposals=[],users=new Map(),sessions=new Map(),resets=new Map(),events=[],searchDocs=new Map();let seq=0,userSeq=0;
  return{
  entries,proposals,users,sessions,events,searchDocs,
@@ -18,6 +18,7 @@ export function createMemoryRepo(){
  listSecurityEvents:async({limit=50,offset=0})=>events.slice(offset,offset+limit),
  ensureBootstrapAdmin:async({email,passwordHash})=>{const u=users.get(email);if(u){u.role='admin';return;}users.set(email,{id:++userSeq,email,password_hash:passwordHash,role:'admin',is_active:true});},
 
+ searchLexicon:async q=>[...entries.values()].filter(e=>e.status!=='rejected'&&Object.values(e.translations||{}).some(v=>norm(v).includes(q))).slice(0,40).map(e=>({entryId:e.id,context:e.context||'',variant:e.variant||null,status:e.status,matches:Object.entries(e.translations||{}).map(([code,text])=>({code,name:languages.get(code)?.name||code,group:languages.get(code)?.group||'national',text}))})),
  upsertSearchDocument:async d=>searchDocs.set(d.url,{...d,indexedAt:new Date().toISOString()}),
  searchDocuments:async q=>[...searchDocs.values()].filter(d=>(d.title+' '+d.text).toLowerCase().includes(q.toLowerCase())).slice(0,10).map(d=>({url:d.url,host:d.host,title:d.title,snippet:d.text.slice(0,420),indexedAt:d.indexedAt})),
  listLanguages:async({group})=>[...languages.values()].filter(l=>!group||l.group===group),
