@@ -4,6 +4,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   "use strict";
 
   const DATA_PATH = "data/";
+  const API_BASE = (document.querySelector('meta[name="75idiomas-api-base"]')?.content || "").trim().replace(/\\/$/, "");
   const COOKIE_NOTICE_KEY = "75idiomas-cookie-notice-v1";
   const THEME_KEY = "75idiomas-theme-v1";
   const $ = (id) => document.getElementById(id);
@@ -289,6 +290,57 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     $("result-note").textContent = detail;
   }
 
+  async function searchIndependentIndex(query) {
+    const panel = $("independent-search");
+    const status = $("independent-search-status");
+    const results = $("independent-search-results");
+    if (!panel || !status || !results) return;
+    panel.hidden = false;
+    results.replaceChildren();
+    if (!API_BASE) {
+      status.textContent = "A pesquisa online ainda não está ligada: falta configurar o endereço público da API. A base local continua disponível.";
+      return;
+    }
+    status.textContent = "A pesquisar no índice independente…";
+    try {
+      const endpoint = new URL(API_BASE + "/api/v1/search");
+      endpoint.searchParams.set("q", query);
+      const response = await fetch(endpoint, { headers: { "Accept": "application/json" }, signal: AbortSignal.timeout(10000) });
+      if (!response.ok) throw new Error("Pesquisa indisponível");
+      const payload = await response.json();
+      const items = Array.isArray(payload.results) ? payload.results : [];
+      if (!items.length) {
+        status.textContent = "Não foram encontradas referências no índice independente.";
+        return;
+      }
+      status.textContent = items.length + " referência(s) encontrada(s).";
+      items.forEach((item) => {
+        let href;
+        try {
+          const parsed = new URL(item.url);
+          if (!["http:", "https:"].includes(parsed.protocol)) return;
+          href = parsed.href;
+        } catch (_) { return; }
+        const article = document.createElement("article");
+        article.className = "independent-search-result";
+        const title = document.createElement("a");
+        title.href = href;
+        title.target = "_blank";
+        title.rel = "noopener noreferrer";
+        title.textContent = item.title || item.host || "Documento consultado";
+        const host = document.createElement("span");
+        host.textContent = item.host || new URL(href).hostname;
+        const snippet = document.createElement("p");
+        snippet.textContent = item.snippet || "Sem excerto disponível.";
+        article.append(title, host, snippet);
+        results.append(article);
+      });
+      if (!results.childElementCount) status.textContent = "O índice devolveu resultados sem endereços válidos.";
+    } catch (_) {
+      status.textContent = "Não foi possível contactar a pesquisa online. Verifica a ligação e tenta novamente; a base local continua disponível.";
+    }
+  }
+
   function translate() {
     const sourceCode = $("source-language").value;
     const targetCode = $("target-language").value;
@@ -311,7 +363,8 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     });
 
     if (!matches.length) {
-      renderMessage("Tradução não encontrada na base local.", "Esta pesquisa não encontrou correspondência exacta na base instalada. Não foi feita nenhuma chamada à Internet.");
+      renderMessage("Tradução não encontrada na base local.", "A base instalada não encontrou uma correspondência exacta. A pesquisa complementar pode localizar documentos, mas não confirma traduções.");
+      searchIndependentIndex(input);
       return;
     }
 
