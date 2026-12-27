@@ -293,22 +293,23 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   function findLocalLanguageMatches(query) {
     const term = normalize(query);
     if (!term) return [];
-    return dictionary.filter((entry) => {
-      if (entry.status === "rejected") return false;
-      return Object.values(entry.translations || {}).some((value) => {
-        const candidate = normalize(value);
-        return candidate && (candidate === term || candidate.startsWith(term) || candidate.includes(term));
-      });
-    }).slice(0, 40).map((entry, index) => ({
-      entryId: entry.id || "local-" + index,
-      context: entry.context || "",
-      variant: entry.variant || "",
-      status: entry.status || "candidate",
-      matches: Object.entries(entry.translations || {}).map(([code, value]) => {
-        const language = languages.find((item) => item.code === code);
-        return { code, name: language?.name || code, group: language?.group || "national", text: value };
-      })
+    const matched = dictionary.filter((entry) => entry.status !== "rejected" && Object.values(entry.translations || {}).some((value) => {
+      const candidate = normalize(value);
+      return candidate && (candidate === term || candidate.startsWith(term) || candidate.includes(term));
     }));
+    const concepts = new Set(matched.map((entry) => normalize(entry.translations?.pt || Object.values(entry.translations || {})[0] || "")));
+    const groups = new Map();
+    dictionary.filter((entry) => entry.status !== "rejected" && concepts.has(normalize(entry.translations?.pt || Object.values(entry.translations || {})[0] || ""))).forEach((entry, index) => {
+      const key = normalize(entry.translations?.pt || Object.values(entry.translations || {})[0] || "");
+      if (!groups.has(key)) groups.set(key, { entryId: entry.id || "local-" + index, context: entry.context || "", variant: entry.variant || "", status: "validated", matches: [] });
+      const group = groups.get(key);
+      if (entry.status !== "validated") group.status = "candidate";
+      Object.entries(entry.translations || {}).forEach(([code, value]) => {
+        const language = languages.find((item) => item.code === code);
+        if (!group.matches.some((item) => item.code === code && normalize(item.text) === normalize(value))) group.matches.push({ code, name: language?.name || code, group: language?.group || "national", text: value, status: entry.status || "candidate" });
+      });
+    });
+    return [...groups.values()].slice(0, 40);
   }
 
   function appendLexiconResults(results, seen = new Set()) {
