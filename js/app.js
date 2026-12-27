@@ -4,7 +4,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   "use strict";
 
   const DATA_PATH = "data/";
-  const API_BASE = (document.querySelector('meta[name="75idiomas-api-base"]')?.content || "").trim().replace(/\\/$/, "");
+  const API_BASE = (document.querySelector('meta[name="75idiomas-api-base"]')?.content || "").trim().replace(/\/$/, "");
   const COOKIE_NOTICE_KEY = "75idiomas-cookie-notice-v1";
   const THEME_KEY = "75idiomas-theme-v1";
   const $ = (id) => document.getElementById(id);
