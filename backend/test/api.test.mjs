@@ -38,3 +38,14 @@ test('recolha exige autenticação e valida sementes',async()=>{
  assert.equal(ok.status,200);assert.equal(ok.data.indexed,1);assert.equal(invoked,true);
  assert.equal((await call('POST','/api/v1/admin/search/crawl',{seeds:[]},{authorization:`Bearer ${TOKEN}`})).status,400);
 });
+
+
+test('pesquisa lexical devolve correspondências do mesmo registo em todos os idiomas',async()=>{
+ const{call,repo}=setup();
+ repo.entries.set('lex-1',{id:'lex-1',context:'saudação',status:'proposed',translations:{pt:'Bom dia',en:'Good morning',fr:'Bonjour',umbundu:'Wa',kikongo:'Mbote'}});
+ const result=await call('GET','/api/v1/lexicon/search?q=Bom%20dia');
+ assert.equal(result.status,200);assert.equal(result.data.results.length,1);
+ const codes=result.data.results[0].matches.map(x=>x.code);
+ assert.deepEqual(codes,['pt','en','fr','umbundu','kikongo']);
+ assert.equal((await call('GET','/api/v1/lexicon/search')).status,400);
+});
