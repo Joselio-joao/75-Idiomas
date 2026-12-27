@@ -24,6 +24,10 @@ Este módulo é um crawler e índice de pesquisa próprios. Não chama Google Tr
 - O índice depende do PostgreSQL do próprio projeto. Depois de recolhido, o conteúdo fica pesquisável sem voltar ao site de origem.
 - A disponibilidade da API e do PostgreSQL continua a depender da infraestrutura onde o projeto está alojado.
 
+## Ligação da interface web
+
+A interface lê o endereço da API no elemento `meta[name="75idiomas-api-base"]` do `index.html`. Define o atributo `content` com a origem HTTPS do serviço (sem `/api/v1` no final). Se ficar vazio, a pesquisa local continua funcional e a interface informa que a pesquisa online ainda não foi configurada. Os resultados do índice são mostrados separadamente e nunca são injectados no campo de tradução como se fossem traduções validadas.
+
 ## Próxima etapa operacional
 
 Configurar `ADMIN_TOKEN` no serviço de backend, depois enviar uma lista de fontes linguísticas públicas cujos termos permitam recolha. O crawler não deve ser apontado indiscriminadamente para sites sem verificar permissões e qualidade linguística.
