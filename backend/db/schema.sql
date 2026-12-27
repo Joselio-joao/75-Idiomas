@@ -80,3 +80,16 @@ CREATE TABLE IF NOT EXISTS security_events (
  created_at timestamptz NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS security_events_created ON security_events(created_at DESC);
+
+
+-- Índice próprio de páginas públicas recolhidas pelo crawler do 75 Línguas.
+CREATE TABLE IF NOT EXISTS search_documents (
+ id bigserial PRIMARY KEY,
+ url text NOT NULL UNIQUE,
+ host text NOT NULL,
+ title text NOT NULL DEFAULT '',
+ body_text text NOT NULL,
+ indexed_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS search_documents_host ON search_documents(host);
+CREATE INDEX IF NOT EXISTS search_documents_indexed ON search_documents(indexed_at DESC);

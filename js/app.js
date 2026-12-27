@@ -4,6 +4,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   "use strict";
 
   const DATA_PATH = "data/";
+  const API_BASE = (document.querySelector('meta[name="75idiomas-api-base"]')?.content || "").trim().replace(/\/$/, "");
   const COOKIE_NOTICE_KEY = "75idiomas-cookie-notice-v1";
   const THEME_KEY = "75idiomas-theme-v1";
   const $ = (id) => document.getElementById(id);
@@ -289,6 +290,115 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     $("result-note").textContent = detail;
   }
 
+  function findLocalLanguageMatches(query) {
+    const term = normalize(query);
+    if (!term) return [];
+    const matched = dictionary.filter((entry) => entry.status !== "rejected" && Object.values(entry.translations || {}).some((value) => {
+      const candidate = normalize(value);
+      return candidate && (candidate === term || candidate.startsWith(term) || candidate.includes(term));
+    }));
+    const concepts = new Set(matched.map((entry) => normalize(entry.translations?.pt || Object.values(entry.translations || {})[0] || "")));
+    const groups = new Map();
+    dictionary.filter((entry) => entry.status !== "rejected" && concepts.has(normalize(entry.translations?.pt || Object.values(entry.translations || {})[0] || ""))).forEach((entry, index) => {
+      const key = normalize(entry.translations?.pt || Object.values(entry.translations || {})[0] || "");
+      if (!groups.has(key)) groups.set(key, { entryId: entry.id || "local-" + index, context: entry.context || "", variant: entry.variant || "", status: "validated", matches: [] });
+      const group = groups.get(key);
+      if (entry.status !== "validated") group.status = "candidate";
+      Object.entries(entry.translations || {}).forEach(([code, value]) => {
+        const language = languages.find((item) => item.code === code);
+        if (!group.matches.some((item) => item.code === code && normalize(item.text) === normalize(value))) group.matches.push({ code, name: language?.name || code, group: language?.group || "national", text: value, status: entry.status || "candidate" });
+      });
+    });
+    return [...groups.values()].slice(0, 40);
+  }
+
+  function appendLexiconResults(results, seen = new Set()) {
+    const container = $("independent-search-results");
+    let added = 0;
+    results.forEach((entry) => {
+      const signature = (entry.matches || []).map((item) => item.code + ":" + normalize(item.text)).sort().join("|");
+      if (!signature || seen.has(signature)) return;
+      seen.add(signature);
+      const article = document.createElement("article");
+      article.className = "independent-search-result";
+      const heading = document.createElement("strong");
+      heading.textContent = entry.context || "Correspondência linguística";
+      const list = document.createElement("p");
+      list.className = "lexicon-match-list";
+      list.textContent = (entry.matches || []).map((item) => item.name + ": " + item.text).join(" · ");
+      const state = document.createElement("span");
+      state.textContent = entry.status === "validated" ? "Registo validado" : "Registo por validar";
+      article.append(heading, list, state);
+      container.append(article);
+      added++;
+    });
+    return added;
+  }
+
+  async function searchIndependentIndex(query) {
+    const panel = $("independent-search");
+    const status = $("independent-search-status");
+    const results = $("independent-search-results");
+    if (!panel || !status || !results) return;
+    panel.hidden = false;
+    results.replaceChildren();
+    const seenLexicon = new Set();
+    const localMatches = findLocalLanguageMatches(query);
+    const localCount = appendLexiconResults(localMatches, seenLexicon);
+    if (!API_BASE) {
+      status.textContent = localCount
+        ? localCount + " correspondência(s) linguística(s) encontradas na base instalada. A pesquisa online não está configurada."
+        : "Não foram encontradas correspondências na base instalada. A pesquisa online ainda não está configurada.";
+      return;
+    }
+    status.textContent = "A pesquisar correspondências em todos os idiomas e no índice independente…";
+    let remoteCount = 0;
+    try {
+      const endpoint = new URL(API_BASE + "/api/v1/lexicon/search");
+      endpoint.searchParams.set("q", query);
+      const response = await fetch(endpoint, { headers: { "Accept": "application/json" }, signal: AbortSignal.timeout(10000) });
+      if (response.ok) {
+        const payload = await response.json();
+        remoteCount = appendLexiconResults(Array.isArray(payload.results) ? payload.results : [], seenLexicon);
+      }
+    } catch (_) {}
+    let documentCount = 0;
+    try {
+      const endpoint = new URL(API_BASE + "/api/v1/search");
+      endpoint.searchParams.set("q", query);
+      const response = await fetch(endpoint, { headers: { "Accept": "application/json" }, signal: AbortSignal.timeout(10000) });
+      if (response.ok) {
+        const payload = await response.json();
+        const items = Array.isArray(payload.results) ? payload.results : [];
+        items.forEach((item) => {
+          let href;
+          try {
+            const parsed = new URL(item.url);
+            if (!["http:", "https:"].includes(parsed.protocol)) return;
+            href = parsed.href;
+          } catch (_) { return; }
+          const article = document.createElement("article");
+          article.className = "independent-search-result";
+          const title = document.createElement("a");
+          title.href = href;
+          title.target = "_blank";
+          title.rel = "noopener noreferrer";
+          title.textContent = item.title || item.host || "Documento consultado";
+          const host = document.createElement("span");
+          host.textContent = item.host || new URL(href).hostname;
+          const snippet = document.createElement("p");
+          snippet.textContent = item.snippet || "Sem excerto disponível.";
+          article.append(title, host, snippet);
+          results.append(article);
+          documentCount++;
+        });
+      }
+    } catch (_) {}
+    const total = localCount + remoteCount;
+    status.textContent = total + " correspondência(s) linguística(s) e " + documentCount + " referência(s) documental(is). As correspondências incluem os idiomas presentes em cada registo; os registos por validar não são traduções confirmadas.";
+    if (!total && !documentCount) status.textContent = "Não foram encontradas correspondências linguísticas nem referências no índice independente.";
+  }
+
   function translate() {
     const sourceCode = $("source-language").value;
     const targetCode = $("target-language").value;
@@ -311,7 +421,8 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     });
 
     if (!matches.length) {
-      renderMessage("Tradução não encontrada na base local.", "Esta pesquisa não encontrou correspondência exacta na base instalada. Não foi feita nenhuma chamada à Internet.");
+      renderMessage("Tradução não encontrada na base local.", "A base instalada não encontrou uma correspondência exacta. A pesquisa complementar pode localizar documentos, mas não confirma traduções.");
+      searchIndependentIndex(input);
       return;
     }
 
@@ -326,6 +437,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     renderMessage(result.translations[targetCode], details.filter(Boolean).join(" · "));
     const state = $("translation-state");
     if (state) state.textContent = isValidated ? "Tradução local" : "Candidato em revisão";
+    searchIndependentIndex(input);
   }
 
   function swapLanguages() {

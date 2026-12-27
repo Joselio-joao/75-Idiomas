@@ -1989,3 +1989,16 @@ html[data-theme="dark"] img[data-logo]{
 .language-item .language-availability.is-preparing{font-weight:600}
 @media(max-width:600px){.language-list{grid-template-columns:1fr}.language-meta{max-width:58%;text-align:right}.language-item .language-validation{max-width:100%}}
 
+
+
+/* Referências documentais do índice de pesquisa independente. */
+.independent-search{width:100%;max-width:900px;margin:22px 0 0;padding-top:18px;border-top:1px solid var(--line)}
+.independent-search[hidden]{display:none!important}
+.independent-search h2{margin:0 0 8px;font-size:16px;font-weight:650;color:var(--ink)}
+.independent-search>p{margin:0 0 12px;color:var(--muted);font-size:12px;line-height:1.6}
+.independent-search-results{display:grid;gap:12px}
+.independent-search-result{padding:0 0 12px;border-bottom:1px solid var(--line)}
+.independent-search-result a{display:inline-block;color:var(--ink);font-size:13px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.independent-search-result span{display:block;margin-top:3px;color:var(--muted);font-size:10px}
+.independent-search-result p{margin:6px 0 0;color:var(--muted);font-size:12px;line-height:1.55}
+.independent-search .independent-search-note{margin-top:14px;font-size:10px}

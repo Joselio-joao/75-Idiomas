@@ -8,7 +8,7 @@ function makeLimiter(max,windowMs){
  return(key,now=Date.now())=>{const arr=(hits.get(key)??[]).filter(t=>now-t<windowMs);if(arr.length>=max){hits.set(key,arr);return false;}arr.push(now);hits.set(key,arr);
  if(hits.size>5000)for(const[k,v]of hits)if(!v.some(t=>now-t<windowMs))hits.delete(k);return true;};
 }
-export function createApp({repo,adminToken='',proposalLimit={max:10,windowMs:3600000}}){
+export function createApp({repo,adminToken='',proposalLimit={max:10,windowMs:3600000},crawler=null}){
  const proposalAllow=makeLimiter(proposalLimit.max,proposalLimit.windowMs);
  const translateAllow=makeLimiter(30,60*1000),apiAllow=makeLimiter(120,60*1000);
  const ipHash=req=>tokenHash(String(req.ip??'unknown'));
@@ -18,6 +18,9 @@ export function createApp({repo,adminToken='',proposalLimit={max:10,windowMs:360
   return {id:null,role:'admin',email:'admin-token'};
  };
  const routes=[
+ ['GET',/^\/api\/v1\/lexicon\/search$/,async(req,_m,url)=>{const q=(url.searchParams.get('q')??'').trim();if(!q||q.length>180)throw new HttpError(400,'validation','Consulta inválida');return json(200,{query:q,results:await repo.searchLexicon(norm(q))});}],
+ ['GET',/^\/api\/v1\/search$/,async(req,_m,url)=>{const q=(url.searchParams.get('q')??'').trim();if(!q||q.length>180)throw new HttpError(400,'validation','Consulta inválida');return json(200,{query:q,results:await repo.searchDocuments(q)});}],
+ ['POST',/^\/api\/v1\/admin\/search\/crawl$/,async(req,_m,_url,body)=>{await requireAdmin(req);if(typeof crawler!=='function')throw new HttpError(503,'crawler_unavailable','Motor de recolha indisponível');const seeds=body?.seeds;if(!Array.isArray(seeds)||seeds.length<1||seeds.length>10||seeds.some(x=>typeof x!=='string'||x.length>2048))throw new HttpError(400,'validation','Indica entre 1 e 10 URLs iniciais válidas');const maxPages=Math.min(Math.max(Number(body.maxPages)||20,1),50),maxDepth=Math.min(Math.max(Number(body.maxDepth)||1,0),2);const result=await crawler({seeds,repo,maxPages,maxDepth});return json(200,{...result,message:'Recolha concluída. Os resultados estão no índice próprio do 75 Línguas.'});}],
  ['GET',/^\/health$/,async()=>json(200,{ok:true})],
  ['GET',/^\/api\/v1\/languages$/,async(req,_m,url)=>{const group=url.searchParams.get('group');if(group&&!['base','national'].includes(group))throw new HttpError(400,'validation','group inválido');return json(200,{items:await repo.listLanguages({group})});}],
  ['GET',/^\/api\/v1\/translate$/,async(req,_m,url)=>{if(!translateAllow(req.ip))throw new HttpError(429,'translation_rate_limited','Atingiste o limite de pesquisas. Aguarda um minuto e tenta novamente.');const from=url.searchParams.get('from'),to=url.searchParams.get('to'),q=url.searchParams.get('q')??'';

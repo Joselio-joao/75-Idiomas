@@ -1,6 +1,7 @@
 import http from 'node:http';
 import { createApp } from './app.mjs';
 import { createPgRepo } from './repo-pg.mjs';
+import { crawlPublicWeb } from './search-engine.mjs';
 
 const PORT=Number(process.env.PORT??3000);
 const production=process.env.NODE_ENV==='production';
@@ -16,7 +17,7 @@ if(ORIGINS.some(origin=>{try{const u=new URL(origin);return u.origin!==origin||!
 if(production&&ORIGINS.some(origin=>!origin.startsWith('https://')))throw new Error('Production CORS_ORIGINS must contain HTTPS origins only');
 if(production&&process.env.TRUST_PROXY!=='1')throw new Error('TRUST_PROXY=1 is required behind Render HTTPS proxy');
 const repo=createPgRepo(process.env.DATABASE_URL);
-const handle=createApp({repo,adminToken:process.env.ADMIN_TOKEN??''});
+const handle=createApp({repo,adminToken:process.env.ADMIN_TOKEN??'',crawler:crawlPublicWeb});
 function readBody(req){return new Promise((resolve,reject)=>{let size=0,done=false;const chunks=[];req.on('data',c=>{size+=c.length;if(size>MAX_BODY&&!done){done=true;reject({status:413});req.resume();}else if(!done)chunks.push(c);});req.on('end',()=>{if(!done)resolve(Buffer.concat(chunks).toString('utf8'));});req.on('error',e=>{if(!done)reject(e);});});}
 const server=http.createServer(async(req,res)=>{
  const origin=req.headers.origin;
