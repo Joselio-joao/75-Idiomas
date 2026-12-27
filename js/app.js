@@ -437,6 +437,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     renderMessage(result.translations[targetCode], details.filter(Boolean).join(" · "));
     const state = $("translation-state");
     if (state) state.textContent = isValidated ? "Tradução local" : "Candidato em revisão";
+    searchIndependentIndex(input);
   }
 
   function swapLanguages() {
