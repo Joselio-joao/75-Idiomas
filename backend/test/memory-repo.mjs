@@ -1,9 +1,9 @@
 import { norm } from '../src/util.mjs';
 export function createMemoryRepo(){
  const languages=new Map([['pt',{code:'pt',group:'base'}],['en',{code:'en',group:'base'}],['umbundu',{code:'umbundu',group:'national',availabilityStatus:'available'}],['kimbundu',{code:'kimbundu',group:'national',availabilityStatus:'available'}]]);
- const entries=new Map(),proposals=[],users=new Map(),sessions=new Map(),resets=new Map(),events=[];let seq=0,userSeq=0;
+ const entries=new Map(),proposals=[],users=new Map(),sessions=new Map(),resets=new Map(),events=[],searchDocs=new Map();let seq=0,userSeq=0;
  return{
- entries,proposals,users,sessions,events,
+ entries,proposals,users,sessions,events,searchDocs,
  createUser:async({email,passwordHash,role='user'})=>{const user={id:++userSeq,email,password_hash:passwordHash,role,is_active:true};users.set(email,user);return user;},
  findUserByEmail:async email=>users.get(email)??null,
  findUserById:async id=>[...users.values()].find(u=>u.id===id)??null,
@@ -18,6 +18,8 @@ export function createMemoryRepo(){
  listSecurityEvents:async({limit=50,offset=0})=>events.slice(offset,offset+limit),
  ensureBootstrapAdmin:async({email,passwordHash})=>{const u=users.get(email);if(u){u.role='admin';return;}users.set(email,{id:++userSeq,email,password_hash:passwordHash,role:'admin',is_active:true});},
 
+ upsertSearchDocument:async d=>searchDocs.set(d.url,{...d,indexedAt:new Date().toISOString()}),
+ searchDocuments:async q=>[...searchDocs.values()].filter(d=>(d.title+' '+d.text).toLowerCase().includes(q.toLowerCase())).slice(0,10).map(d=>({url:d.url,host:d.host,title:d.title,snippet:d.text.slice(0,420),indexedAt:d.indexedAt})),
  listLanguages:async({group})=>[...languages.values()].filter(l=>!group||l.group===group),
  getLanguage:async c=>languages.get(c)??(c==='ngangela'?{code:c,group:'national',availabilityStatus:'preparing'}:null),
  translate:async({from,to,qNorm})=>[...entries.values()].filter(e=>e.status==='validated'&&e.sourceReference&&e.translations[from]&&e.translations[to]&&norm(e.translations[from])===qNorm).map(e=>({entryId:e.id,text:e.translations[to],status:e.status,source:e.source})),
