@@ -35,6 +35,8 @@ export function createPgRepo(connectionString){
  async logSecurityEvent({eventType,userId=null,ipHash=null,details={}}){await pool.query('INSERT INTO security_events(event_type,user_id,ip_hash,details) VALUES($1,$2,$3,$4)',[eventType,userId,ipHash,JSON.stringify(details)]);},
  async listSecurityEvents({limit=50,offset=0}){const{rows}=await pool.query('SELECT id,event_type,user_id,ip_hash,details,created_at FROM security_events ORDER BY created_at DESC,id DESC LIMIT $1 OFFSET $2',[limit,offset]);return rows;},
  async ensureBootstrapAdmin({email,passwordHash}){await pool.query("INSERT INTO users(email,password_hash,role) VALUES($1,$2,'admin') ON CONFLICT(email) DO UPDATE SET role='admin',updated_at=now()",[email,passwordHash]);},
+ async upsertSearchDocument({url,host,title,text}){await pool.query(`INSERT INTO search_documents(url,host,title,body_text) VALUES($1,$2,$3,$4) ON CONFLICT(url) DO UPDATE SET host=EXCLUDED.host,title=EXCLUDED.title,body_text=EXCLUDED.body_text,indexed_at=now()`,[url,host,title,text]);},
+ async searchDocuments(query){const terms=String(query).toLocaleLowerCase('pt').split(/\\s+/).filter(Boolean).slice(0,8);if(!terms.length)return[];const pattern='%'+terms.join('%')+'%';const{rows}=await pool.query(`SELECT url,host,title,substring(body_text from greatest(1,position($1 in lower(body_text))-180) for 420) AS snippet,indexed_at FROM search_documents WHERE lower(title||' '||body_text) LIKE $2 ORDER BY CASE WHEN lower(title) LIKE $2 THEN 0 ELSE 1 END,indexed_at DESC LIMIT 10`,[terms[0],pattern]);return rows.map(r=>({url:r.url,host:r.host,title:r.title,snippet:r.snippet,indexedAt:r.indexed_at}));},
  query:(...a)=>pool.query(...a)
  };
 }
