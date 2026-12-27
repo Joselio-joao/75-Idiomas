@@ -290,6 +290,50 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     $("result-note").textContent = detail;
   }
 
+  function findLocalLanguageMatches(query) {
+    const term = normalize(query);
+    if (!term) return [];
+    return dictionary.filter((entry) => {
+      if (entry.status === "rejected") return false;
+      return Object.values(entry.translations || {}).some((value) => {
+        const candidate = normalize(value);
+        return candidate && (candidate === term || candidate.startsWith(term) || candidate.includes(term));
+      });
+    }).slice(0, 40).map((entry, index) => ({
+      entryId: entry.id || "local-" + index,
+      context: entry.context || "",
+      variant: entry.variant || "",
+      status: entry.status || "candidate",
+      matches: Object.entries(entry.translations || {}).map(([code, value]) => {
+        const language = languages.find((item) => item.code === code);
+        return { code, name: language?.name || code, group: language?.group || "national", text: value };
+      })
+    }));
+  }
+
+  function appendLexiconResults(results, seen = new Set()) {
+    const container = $("independent-search-results");
+    let added = 0;
+    results.forEach((entry) => {
+      const signature = (entry.matches || []).map((item) => item.code + ":" + normalize(item.text)).sort().join("|");
+      if (!signature || seen.has(signature)) return;
+      seen.add(signature);
+      const article = document.createElement("article");
+      article.className = "independent-search-result";
+      const heading = document.createElement("strong");
+      heading.textContent = entry.context || "Correspondência linguística";
+      const list = document.createElement("p");
+      list.className = "lexicon-match-list";
+      list.textContent = (entry.matches || []).map((item) => item.name + ": " + item.text).join(" · ");
+      const state = document.createElement("span");
+      state.textContent = entry.status === "validated" ? "Registo validado" : "Registo por validar";
+      article.append(heading, list, state);
+      container.append(article);
+      added++;
+    });
+    return added;
+  }
+
   async function searchIndependentIndex(query) {
     const panel = $("independent-search");
     const status = $("independent-search-status");
@@ -297,48 +341,61 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     if (!panel || !status || !results) return;
     panel.hidden = false;
     results.replaceChildren();
+    const seenLexicon = new Set();
+    const localMatches = findLocalLanguageMatches(query);
+    const localCount = appendLexiconResults(localMatches, seenLexicon);
     if (!API_BASE) {
-      status.textContent = "A pesquisa online ainda não está ligada: falta configurar o endereço público da API. A base local continua disponível.";
+      status.textContent = localCount
+        ? localCount + " correspondência(s) linguística(s) encontradas na base instalada. A pesquisa online não está configurada."
+        : "Não foram encontradas correspondências na base instalada. A pesquisa online ainda não está configurada.";
       return;
     }
-    status.textContent = "A pesquisar no índice independente…";
+    status.textContent = "A pesquisar correspondências em todos os idiomas e no índice independente…";
+    let remoteCount = 0;
+    try {
+      const endpoint = new URL(API_BASE + "/api/v1/lexicon/search");
+      endpoint.searchParams.set("q", query);
+      const response = await fetch(endpoint, { headers: { "Accept": "application/json" }, signal: AbortSignal.timeout(10000) });
+      if (response.ok) {
+        const payload = await response.json();
+        remoteCount = appendLexiconResults(Array.isArray(payload.results) ? payload.results : [], seenLexicon);
+      }
+    } catch (_) {}
+    let documentCount = 0;
     try {
       const endpoint = new URL(API_BASE + "/api/v1/search");
       endpoint.searchParams.set("q", query);
       const response = await fetch(endpoint, { headers: { "Accept": "application/json" }, signal: AbortSignal.timeout(10000) });
-      if (!response.ok) throw new Error("Pesquisa indisponível");
-      const payload = await response.json();
-      const items = Array.isArray(payload.results) ? payload.results : [];
-      if (!items.length) {
-        status.textContent = "Não foram encontradas referências no índice independente.";
-        return;
+      if (response.ok) {
+        const payload = await response.json();
+        const items = Array.isArray(payload.results) ? payload.results : [];
+        items.forEach((item) => {
+          let href;
+          try {
+            const parsed = new URL(item.url);
+            if (!["http:", "https:"].includes(parsed.protocol)) return;
+            href = parsed.href;
+          } catch (_) { return; }
+          const article = document.createElement("article");
+          article.className = "independent-search-result";
+          const title = document.createElement("a");
+          title.href = href;
+          title.target = "_blank";
+          title.rel = "noopener noreferrer";
+          title.textContent = item.title || item.host || "Documento consultado";
+          const host = document.createElement("span");
+          host.textContent = item.host || new URL(href).hostname;
+          const snippet = document.createElement("p");
+          snippet.textContent = item.snippet || "Sem excerto disponível.";
+          article.append(title, host, snippet);
+          results.append(article);
+          documentCount++;
+        });
       }
-      status.textContent = items.length + " referência(s) encontrada(s).";
-      items.forEach((item) => {
-        let href;
-        try {
-          const parsed = new URL(item.url);
-          if (!["http:", "https:"].includes(parsed.protocol)) return;
-          href = parsed.href;
-        } catch (_) { return; }
-        const article = document.createElement("article");
-        article.className = "independent-search-result";
-        const title = document.createElement("a");
-        title.href = href;
-        title.target = "_blank";
-        title.rel = "noopener noreferrer";
-        title.textContent = item.title || item.host || "Documento consultado";
-        const host = document.createElement("span");
-        host.textContent = item.host || new URL(href).hostname;
-        const snippet = document.createElement("p");
-        snippet.textContent = item.snippet || "Sem excerto disponível.";
-        article.append(title, host, snippet);
-        results.append(article);
-      });
-      if (!results.childElementCount) status.textContent = "O índice devolveu resultados sem endereços válidos.";
-    } catch (_) {
-      status.textContent = "Não foi possível contactar a pesquisa online. Verifica a ligação e tenta novamente; a base local continua disponível.";
-    }
+    } catch (_) {}
+    const total = localCount + remoteCount;
+    status.textContent = total + " correspondência(s) linguística(s) e " + documentCount + " referência(s) documental(is). As correspondências incluem os idiomas presentes em cada registo; os registos por validar não são traduções confirmadas.";
+    if (!total && !documentCount) status.textContent = "Não foram encontradas correspondências linguísticas nem referências no índice independente.";
   }
 
   function translate() {
