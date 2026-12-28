@@ -9112,7 +9112,8 @@
     "id": "fr-core-0020",
     "translations": {
       "pt": "pessoa",
-      "fr": "personne"
+      "fr": "personne",
+      "en": "person"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -9130,7 +9131,8 @@
     "id": "fr-core-0021",
     "translations": {
       "pt": "homem",
-      "fr": "homme"
+      "fr": "homme",
+      "en": "man"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -9148,7 +9150,8 @@
     "id": "fr-core-0022",
     "translations": {
       "pt": "mulher",
-      "fr": "femme"
+      "fr": "femme",
+      "en": "woman"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -9166,7 +9169,8 @@
     "id": "fr-core-0023",
     "translations": {
       "pt": "criança",
-      "fr": "enfant"
+      "fr": "enfant",
+      "en": "child"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -9328,7 +9332,8 @@
     "id": "fr-core-0032",
     "translations": {
       "pt": "casa",
-      "fr": "maison"
+      "fr": "maison",
+      "en": "house"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -9418,7 +9423,8 @@
     "id": "fr-core-0037",
     "translations": {
       "pt": "cadeira",
-      "fr": "chaise"
+      "fr": "chaise",
+      "en": "chair"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -9670,7 +9676,8 @@
     "id": "fr-core-0051",
     "translations": {
       "pt": "água",
-      "fr": "eau"
+      "fr": "eau",
+      "en": "water"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -9706,7 +9713,8 @@
     "id": "fr-core-0053",
     "translations": {
       "pt": "pão",
-      "fr": "pain"
+      "fr": "pain",
+      "en": "bread"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -9796,7 +9804,8 @@
     "id": "fr-core-0058",
     "translations": {
       "pt": "peixe",
-      "fr": "poisson"
+      "fr": "poisson",
+      "en": "fish"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -9886,7 +9895,8 @@
     "id": "fr-core-0063",
     "translations": {
       "pt": "dia",
-      "fr": "jour"
+      "fr": "jour",
+      "en": "day"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -9904,7 +9914,8 @@
     "id": "fr-core-0064",
     "translations": {
       "pt": "noite",
-      "fr": "nuit"
+      "fr": "nuit",
+      "en": "night"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10120,7 +10131,8 @@
     "id": "fr-core-0076",
     "translations": {
       "pt": "sol",
-      "fr": "soleil"
+      "fr": "soleil",
+      "en": "sun"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10138,7 +10150,8 @@
     "id": "fr-core-0077",
     "translations": {
       "pt": "lua",
-      "fr": "lune"
+      "fr": "lune",
+      "en": "moon"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10156,7 +10169,8 @@
     "id": "fr-core-0078",
     "translations": {
       "pt": "estrela",
-      "fr": "étoile"
+      "fr": "étoile",
+      "en": "star"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10246,7 +10260,8 @@
     "id": "fr-core-0083",
     "translations": {
       "pt": "montanha",
-      "fr": "montagne"
+      "fr": "montagne",
+      "en": "mountain"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10264,7 +10279,8 @@
     "id": "fr-core-0084",
     "translations": {
       "pt": "árvore",
-      "fr": "arbre"
+      "fr": "arbre",
+      "en": "tree"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10300,7 +10316,8 @@
     "id": "fr-core-0086",
     "translations": {
       "pt": "animal",
-      "fr": "animal"
+      "fr": "animal",
+      "en": "animal"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10318,7 +10335,8 @@
     "id": "fr-core-0087",
     "translations": {
       "pt": "cão",
-      "fr": "chien"
+      "fr": "chien",
+      "en": "dog"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10372,7 +10390,8 @@
     "id": "fr-core-0090",
     "translations": {
       "pt": "pássaro",
-      "fr": "oiseau"
+      "fr": "oiseau",
+      "en": "bird"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10390,7 +10409,8 @@
     "id": "fr-core-0091",
     "translations": {
       "pt": "bom",
-      "fr": "bon"
+      "fr": "bon",
+      "en": "good"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10462,7 +10482,8 @@
     "id": "fr-core-0095",
     "translations": {
       "pt": "grande",
-      "fr": "grand"
+      "fr": "grand",
+      "en": "big"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10516,7 +10537,8 @@
     "id": "fr-core-0098",
     "translations": {
       "pt": "novo",
-      "fr": "nouveau"
+      "fr": "nouveau",
+      "en": "new"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10732,7 +10754,8 @@
     "id": "fr-core-0110",
     "translations": {
       "pt": "quente",
-      "fr": "chaud"
+      "fr": "chaud",
+      "en": "hot"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10750,7 +10773,8 @@
     "id": "fr-core-0111",
     "translations": {
       "pt": "frio",
-      "fr": "froid"
+      "fr": "froid",
+      "en": "cold"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10768,7 +10792,8 @@
     "id": "fr-core-0112",
     "translations": {
       "pt": "limpo",
-      "fr": "propre"
+      "fr": "propre",
+      "en": "clean"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10858,7 +10883,8 @@
     "id": "fr-core-0117",
     "translations": {
       "pt": "fazer",
-      "fr": "faire"
+      "fr": "faire",
+      "en": "act (do)"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10894,7 +10920,8 @@
     "id": "fr-core-0119",
     "translations": {
       "pt": "vir",
-      "fr": "venir"
+      "fr": "venir",
+      "en": "come"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10930,7 +10957,8 @@
     "id": "fr-core-0121",
     "translations": {
       "pt": "comer",
-      "fr": "manger"
+      "fr": "manger",
+      "en": "eat"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10948,7 +10976,8 @@
     "id": "fr-core-0122",
     "translations": {
       "pt": "beber",
-      "fr": "boire"
+      "fr": "boire",
+      "en": "drink"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -10966,7 +10995,8 @@
     "id": "fr-core-0123",
     "translations": {
       "pt": "dormir",
-      "fr": "dormir"
+      "fr": "dormir",
+      "en": "sleep"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -11218,7 +11248,8 @@
     "id": "fr-core-0137",
     "translations": {
       "pt": "comprar",
-      "fr": "acheter"
+      "fr": "acheter",
+      "en": "buy"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -11416,7 +11447,8 @@
     "id": "fr-core-0148",
     "translations": {
       "pt": "trazer",
-      "fr": "apporter"
+      "fr": "apporter",
+      "en": "bring"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -11452,7 +11484,8 @@
     "id": "fr-core-0150",
     "translations": {
       "pt": "dar",
-      "fr": "donner"
+      "fr": "donner",
+      "en": "give"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -11488,7 +11521,8 @@
     "id": "fr-core-0152",
     "translations": {
       "pt": "ver",
-      "fr": "voir"
+      "fr": "voir",
+      "en": "see"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -11506,7 +11540,8 @@
     "id": "fr-core-0153",
     "translations": {
       "pt": "ouvir",
-      "fr": "entendre"
+      "fr": "entendre",
+      "en": "hear"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -11560,7 +11595,8 @@
     "id": "fr-core-0156",
     "translations": {
       "pt": "perguntar",
-      "fr": "demander"
+      "fr": "demander",
+      "en": "ask"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -11578,7 +11614,8 @@
     "id": "fr-core-0157",
     "translations": {
       "pt": "responder",
-      "fr": "répondre"
+      "fr": "répondre",
+      "en": "answer"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -11596,7 +11633,8 @@
     "id": "fr-core-0158",
     "translations": {
       "pt": "chamar",
-      "fr": "appeler"
+      "fr": "appeler",
+      "en": "call"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -11686,7 +11724,8 @@
     "id": "fr-core-0163",
     "translations": {
       "pt": "dançar",
-      "fr": "danser"
+      "fr": "danser",
+      "en": "dance"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -11794,7 +11833,8 @@
     "id": "fr-core-0169",
     "translations": {
       "pt": "escolher",
-      "fr": "choisir"
+      "fr": "choisir",
+      "en": "choose"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -11902,7 +11942,8 @@
     "id": "fr-core-0175",
     "translations": {
       "pt": "sempre",
-      "fr": "toujours"
+      "fr": "toujours",
+      "en": "always"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -12226,7 +12267,8 @@
     "id": "fr-core-0193",
     "translations": {
       "pt": "trabalho",
-      "fr": "travail"
+      "fr": "travail",
+      "en": "activity (work)"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
@@ -12352,7 +12394,8 @@
     "id": "fr-core-0200",
     "translations": {
       "pt": "língua",
-      "fr": "langue"
+      "fr": "langue",
+      "en": "tongue"
     },
     "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
     "variant": "Francês padrão",
