@@ -8765,5 +8765,3893 @@
       "reviewedAt": "2026-12-24T04:01:00+01:00",
       "notes": "Candidato extraído de conjunto lexical com licença CC BY 4.0. A forma está em transcrição ASJP simplificada e pode não corresponder à grafia corrente. Confirmar forma, pronúncia, significado, classe gramatical, variedade e equivalência portuguesa com falantes competentes antes de validar. Incluída no catálogo local por decisão do responsável pelo projeto; isto não equivale a validação linguística. Confirmar grafia, significado, variante e uso antes de a apresentar como tradução validada."
     }
+  },
+  {
+    "id": "fr-core-0001",
+    "translations": {
+      "pt": "olá",
+      "fr": "bonjour"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0002",
+    "translations": {
+      "pt": "adeus",
+      "fr": "au revoir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0003",
+    "translations": {
+      "pt": "obrigado",
+      "fr": "merci"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0004",
+    "translations": {
+      "pt": "obrigada",
+      "fr": "merci"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0005",
+    "translations": {
+      "pt": "por favor",
+      "fr": "s'il vous plaît"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0006",
+    "translations": {
+      "pt": "sim",
+      "fr": "oui"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0007",
+    "translations": {
+      "pt": "não",
+      "fr": "non"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0008",
+    "translations": {
+      "pt": "bom dia",
+      "fr": "bonjour"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0009",
+    "translations": {
+      "pt": "boa tarde",
+      "fr": "bon après-midi"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0010",
+    "translations": {
+      "pt": "boa noite",
+      "fr": "bonne nuit"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0011",
+    "translations": {
+      "pt": "até logo",
+      "fr": "à bientôt"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0012",
+    "translations": {
+      "pt": "até amanhã",
+      "fr": "à demain"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0013",
+    "translations": {
+      "pt": "desculpa",
+      "fr": "pardon"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0014",
+    "translations": {
+      "pt": "com licença",
+      "fr": "excusez-moi"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0015",
+    "translations": {
+      "pt": "bem-vindo",
+      "fr": "bienvenue"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0016",
+    "translations": {
+      "pt": "bem-vinda",
+      "fr": "bienvenue"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0017",
+    "translations": {
+      "pt": "amigo",
+      "fr": "ami"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0018",
+    "translations": {
+      "pt": "amiga",
+      "fr": "amie"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0019",
+    "translations": {
+      "pt": "família",
+      "fr": "famille"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0020",
+    "translations": {
+      "pt": "pessoa",
+      "fr": "personne"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0021",
+    "translations": {
+      "pt": "homem",
+      "fr": "homme"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0022",
+    "translations": {
+      "pt": "mulher",
+      "fr": "femme"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0023",
+    "translations": {
+      "pt": "criança",
+      "fr": "enfant"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0024",
+    "translations": {
+      "pt": "menino",
+      "fr": "garçon"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0025",
+    "translations": {
+      "pt": "menina",
+      "fr": "fille"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0026",
+    "translations": {
+      "pt": "pai",
+      "fr": "père"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0027",
+    "translations": {
+      "pt": "mãe",
+      "fr": "mère"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0028",
+    "translations": {
+      "pt": "irmão",
+      "fr": "frère"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0029",
+    "translations": {
+      "pt": "irmã",
+      "fr": "sœur"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0030",
+    "translations": {
+      "pt": "filho",
+      "fr": "fils"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0031",
+    "translations": {
+      "pt": "filha",
+      "fr": "fille"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0032",
+    "translations": {
+      "pt": "casa",
+      "fr": "maison"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0033",
+    "translations": {
+      "pt": "escola",
+      "fr": "école"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0034",
+    "translations": {
+      "pt": "livro",
+      "fr": "livre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0035",
+    "translations": {
+      "pt": "caderno",
+      "fr": "cahier"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0036",
+    "translations": {
+      "pt": "mesa",
+      "fr": "table"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0037",
+    "translations": {
+      "pt": "cadeira",
+      "fr": "chaise"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0038",
+    "translations": {
+      "pt": "porta",
+      "fr": "porte"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0039",
+    "translations": {
+      "pt": "janela",
+      "fr": "fenêtre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0040",
+    "translations": {
+      "pt": "quarto",
+      "fr": "chambre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0041",
+    "translations": {
+      "pt": "cozinha",
+      "fr": "cuisine"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0042",
+    "translations": {
+      "pt": "cidade",
+      "fr": "ville"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0043",
+    "translations": {
+      "pt": "país",
+      "fr": "pays"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0044",
+    "translations": {
+      "pt": "rua",
+      "fr": "rue"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0045",
+    "translations": {
+      "pt": "estrada",
+      "fr": "route"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0046",
+    "translations": {
+      "pt": "carro",
+      "fr": "voiture"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0047",
+    "translations": {
+      "pt": "autocarro",
+      "fr": "bus"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0048",
+    "translations": {
+      "pt": "comboio",
+      "fr": "train"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0049",
+    "translations": {
+      "pt": "avião",
+      "fr": "avion"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0050",
+    "translations": {
+      "pt": "bicicleta",
+      "fr": "vélo"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0051",
+    "translations": {
+      "pt": "água",
+      "fr": "eau"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0052",
+    "translations": {
+      "pt": "comida",
+      "fr": "nourriture"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0053",
+    "translations": {
+      "pt": "pão",
+      "fr": "pain"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0054",
+    "translations": {
+      "pt": "leite",
+      "fr": "lait"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0055",
+    "translations": {
+      "pt": "café",
+      "fr": "café"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0056",
+    "translations": {
+      "pt": "chá",
+      "fr": "thé"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0057",
+    "translations": {
+      "pt": "arroz",
+      "fr": "riz"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0058",
+    "translations": {
+      "pt": "peixe",
+      "fr": "poisson"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0059",
+    "translations": {
+      "pt": "carne",
+      "fr": "viande"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0060",
+    "translations": {
+      "pt": "fruta",
+      "fr": "fruit"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0061",
+    "translations": {
+      "pt": "maçã",
+      "fr": "pomme"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0062",
+    "translations": {
+      "pt": "banana",
+      "fr": "banane"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0063",
+    "translations": {
+      "pt": "dia",
+      "fr": "jour"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0064",
+    "translations": {
+      "pt": "noite",
+      "fr": "nuit"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0065",
+    "translations": {
+      "pt": "manhã",
+      "fr": "matin"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0066",
+    "translations": {
+      "pt": "tarde",
+      "fr": "après-midi"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0067",
+    "translations": {
+      "pt": "hoje",
+      "fr": "aujourd'hui"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0068",
+    "translations": {
+      "pt": "amanhã",
+      "fr": "demain"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0069",
+    "translations": {
+      "pt": "ontem",
+      "fr": "hier"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0070",
+    "translations": {
+      "pt": "tempo",
+      "fr": "temps"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0071",
+    "translations": {
+      "pt": "hora",
+      "fr": "heure"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0072",
+    "translations": {
+      "pt": "minuto",
+      "fr": "minute"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0073",
+    "translations": {
+      "pt": "semana",
+      "fr": "semaine"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0074",
+    "translations": {
+      "pt": "mês",
+      "fr": "mois"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0075",
+    "translations": {
+      "pt": "ano",
+      "fr": "année"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0076",
+    "translations": {
+      "pt": "sol",
+      "fr": "soleil"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0077",
+    "translations": {
+      "pt": "lua",
+      "fr": "lune"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0078",
+    "translations": {
+      "pt": "estrela",
+      "fr": "étoile"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0079",
+    "translations": {
+      "pt": "céu",
+      "fr": "ciel"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0080",
+    "translations": {
+      "pt": "terra",
+      "fr": "terre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0081",
+    "translations": {
+      "pt": "mar",
+      "fr": "mer"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0082",
+    "translations": {
+      "pt": "rio",
+      "fr": "rivière"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0083",
+    "translations": {
+      "pt": "montanha",
+      "fr": "montagne"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0084",
+    "translations": {
+      "pt": "árvore",
+      "fr": "arbre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0085",
+    "translations": {
+      "pt": "flor",
+      "fr": "fleur"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0086",
+    "translations": {
+      "pt": "animal",
+      "fr": "animal"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0087",
+    "translations": {
+      "pt": "cão",
+      "fr": "chien"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0088",
+    "translations": {
+      "pt": "gato",
+      "fr": "chat"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0089",
+    "translations": {
+      "pt": "cavalo",
+      "fr": "cheval"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0090",
+    "translations": {
+      "pt": "pássaro",
+      "fr": "oiseau"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0091",
+    "translations": {
+      "pt": "bom",
+      "fr": "bon"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0092",
+    "translations": {
+      "pt": "boa",
+      "fr": "bonne"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0093",
+    "translations": {
+      "pt": "mau",
+      "fr": "mauvais"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0094",
+    "translations": {
+      "pt": "má",
+      "fr": "mauvaise"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0095",
+    "translations": {
+      "pt": "grande",
+      "fr": "grand"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0096",
+    "translations": {
+      "pt": "pequeno",
+      "fr": "petit"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0097",
+    "translations": {
+      "pt": "pequena",
+      "fr": "petite"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0098",
+    "translations": {
+      "pt": "novo",
+      "fr": "nouveau"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0099",
+    "translations": {
+      "pt": "nova",
+      "fr": "nouvelle"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0100",
+    "translations": {
+      "pt": "velho",
+      "fr": "vieux"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0101",
+    "translations": {
+      "pt": "velha",
+      "fr": "vieille"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0102",
+    "translations": {
+      "pt": "bonito",
+      "fr": "beau"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0103",
+    "translations": {
+      "pt": "bonita",
+      "fr": "belle"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0104",
+    "translations": {
+      "pt": "feliz",
+      "fr": "heureux"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0105",
+    "translations": {
+      "pt": "triste",
+      "fr": "triste"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0106",
+    "translations": {
+      "pt": "fácil",
+      "fr": "facile"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0107",
+    "translations": {
+      "pt": "difícil",
+      "fr": "difficile"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0108",
+    "translations": {
+      "pt": "rápido",
+      "fr": "rapide"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0109",
+    "translations": {
+      "pt": "lento",
+      "fr": "lent"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0110",
+    "translations": {
+      "pt": "quente",
+      "fr": "chaud"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0111",
+    "translations": {
+      "pt": "frio",
+      "fr": "froid"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0112",
+    "translations": {
+      "pt": "limpo",
+      "fr": "propre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0113",
+    "translations": {
+      "pt": "sujo",
+      "fr": "sale"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0114",
+    "translations": {
+      "pt": "ser",
+      "fr": "être"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0115",
+    "translations": {
+      "pt": "estar",
+      "fr": "être"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0116",
+    "translations": {
+      "pt": "ter",
+      "fr": "avoir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0117",
+    "translations": {
+      "pt": "fazer",
+      "fr": "faire"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0118",
+    "translations": {
+      "pt": "ir",
+      "fr": "aller"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0119",
+    "translations": {
+      "pt": "vir",
+      "fr": "venir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0120",
+    "translations": {
+      "pt": "falar",
+      "fr": "parler"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0121",
+    "translations": {
+      "pt": "comer",
+      "fr": "manger"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0122",
+    "translations": {
+      "pt": "beber",
+      "fr": "boire"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0123",
+    "translations": {
+      "pt": "dormir",
+      "fr": "dormir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0124",
+    "translations": {
+      "pt": "ler",
+      "fr": "lire"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0125",
+    "translations": {
+      "pt": "escrever",
+      "fr": "écrire"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0126",
+    "translations": {
+      "pt": "trabalhar",
+      "fr": "travailler"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0127",
+    "translations": {
+      "pt": "estudar",
+      "fr": "étudier"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0128",
+    "translations": {
+      "pt": "aprender",
+      "fr": "apprendre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0129",
+    "translations": {
+      "pt": "ensinar",
+      "fr": "enseigner"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0130",
+    "translations": {
+      "pt": "compreender",
+      "fr": "comprendre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0131",
+    "translations": {
+      "pt": "saber",
+      "fr": "savoir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0132",
+    "translations": {
+      "pt": "querer",
+      "fr": "vouloir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0133",
+    "translations": {
+      "pt": "poder",
+      "fr": "pouvoir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0134",
+    "translations": {
+      "pt": "gostar",
+      "fr": "aimer"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0135",
+    "translations": {
+      "pt": "viver",
+      "fr": "vivre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0136",
+    "translations": {
+      "pt": "morar",
+      "fr": "habiter"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0137",
+    "translations": {
+      "pt": "comprar",
+      "fr": "acheter"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0138",
+    "translations": {
+      "pt": "vender",
+      "fr": "vendre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0139",
+    "translations": {
+      "pt": "abrir",
+      "fr": "ouvrir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0140",
+    "translations": {
+      "pt": "fechar",
+      "fr": "fermer"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0141",
+    "translations": {
+      "pt": "começar",
+      "fr": "commencer"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0142",
+    "translations": {
+      "pt": "terminar",
+      "fr": "terminer"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0143",
+    "translations": {
+      "pt": "esperar",
+      "fr": "attendre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0144",
+    "translations": {
+      "pt": "ajudar",
+      "fr": "aider"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0145",
+    "translations": {
+      "pt": "procurar",
+      "fr": "chercher"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0146",
+    "translations": {
+      "pt": "encontrar",
+      "fr": "trouver"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0147",
+    "translations": {
+      "pt": "usar",
+      "fr": "utiliser"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0148",
+    "translations": {
+      "pt": "trazer",
+      "fr": "apporter"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0149",
+    "translations": {
+      "pt": "levar",
+      "fr": "emporter"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0150",
+    "translations": {
+      "pt": "dar",
+      "fr": "donner"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0151",
+    "translations": {
+      "pt": "receber",
+      "fr": "recevoir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0152",
+    "translations": {
+      "pt": "ver",
+      "fr": "voir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0153",
+    "translations": {
+      "pt": "ouvir",
+      "fr": "entendre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0154",
+    "translations": {
+      "pt": "sentir",
+      "fr": "sentir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0155",
+    "translations": {
+      "pt": "pensar",
+      "fr": "penser"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0156",
+    "translations": {
+      "pt": "perguntar",
+      "fr": "demander"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0157",
+    "translations": {
+      "pt": "responder",
+      "fr": "répondre"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0158",
+    "translations": {
+      "pt": "chamar",
+      "fr": "appeler"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0159",
+    "translations": {
+      "pt": "andar",
+      "fr": "marchER"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0160",
+    "translations": {
+      "pt": "correr",
+      "fr": "courir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0161",
+    "translations": {
+      "pt": "jogar",
+      "fr": "jouer"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0162",
+    "translations": {
+      "pt": "cantar",
+      "fr": "chanter"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0163",
+    "translations": {
+      "pt": "dançar",
+      "fr": "danser"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0164",
+    "translations": {
+      "pt": "viajar",
+      "fr": "voyager"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0165",
+    "translations": {
+      "pt": "cozinhar",
+      "fr": "cuisiner"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0166",
+    "translations": {
+      "pt": "lavar",
+      "fr": "laver"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0167",
+    "translations": {
+      "pt": "limpar",
+      "fr": "nettoyer"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0168",
+    "translations": {
+      "pt": "pagar",
+      "fr": "payer"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0169",
+    "translations": {
+      "pt": "escolher",
+      "fr": "choisir"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0170",
+    "translations": {
+      "pt": "precisar",
+      "fr": "avoir besoin de"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0171",
+    "translations": {
+      "pt": "muito",
+      "fr": "beaucoup"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0172",
+    "translations": {
+      "pt": "pouco",
+      "fr": "peu"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0173",
+    "translations": {
+      "pt": "mais",
+      "fr": "plus"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0174",
+    "translations": {
+      "pt": "menos",
+      "fr": "moins"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0175",
+    "translations": {
+      "pt": "sempre",
+      "fr": "toujours"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0176",
+    "translations": {
+      "pt": "nunca",
+      "fr": "jamais"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0177",
+    "translations": {
+      "pt": "aqui",
+      "fr": "ici"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0178",
+    "translations": {
+      "pt": "ali",
+      "fr": "là"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0179",
+    "translations": {
+      "pt": "onde",
+      "fr": "où"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0180",
+    "translations": {
+      "pt": "quando",
+      "fr": "quand"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0181",
+    "translations": {
+      "pt": "como",
+      "fr": "comment"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0182",
+    "translations": {
+      "pt": "porque",
+      "fr": "pourquoi"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0183",
+    "translations": {
+      "pt": "quem",
+      "fr": "qui"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0184",
+    "translations": {
+      "pt": "quê",
+      "fr": "quoi"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0185",
+    "translations": {
+      "pt": "quanto",
+      "fr": "combien"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0186",
+    "translations": {
+      "pt": "esquerda",
+      "fr": "gauche"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0187",
+    "translations": {
+      "pt": "direita",
+      "fr": "droite"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0188",
+    "translations": {
+      "pt": "perto",
+      "fr": "près"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0189",
+    "translations": {
+      "pt": "longe",
+      "fr": "loin"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0190",
+    "translations": {
+      "pt": "entrada",
+      "fr": "entrée"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0191",
+    "translations": {
+      "pt": "saída",
+      "fr": "sortie"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0192",
+    "translations": {
+      "pt": "ajuda",
+      "fr": "aide"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0193",
+    "translations": {
+      "pt": "trabalho",
+      "fr": "travail"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0194",
+    "translations": {
+      "pt": "dinheiro",
+      "fr": "argent"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0195",
+    "translations": {
+      "pt": "saúde",
+      "fr": "santé"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0196",
+    "translations": {
+      "pt": "hospital",
+      "fr": "hôpital"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0197",
+    "translations": {
+      "pt": "médico",
+      "fr": "médecin"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0198",
+    "translations": {
+      "pt": "professor",
+      "fr": "professeur"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0199",
+    "translations": {
+      "pt": "estudante",
+      "fr": "étudiant"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0200",
+    "translations": {
+      "pt": "língua",
+      "fr": "langue"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0201",
+    "translations": {
+      "pt": "palavra",
+      "fr": "mot"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0202",
+    "translations": {
+      "pt": "frase",
+      "fr": "phrase"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0203",
+    "translations": {
+      "pt": "pergunta",
+      "fr": "question"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0204",
+    "translations": {
+      "pt": "resposta",
+      "fr": "réponse"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0205",
+    "translations": {
+      "pt": "verdade",
+      "fr": "vérité"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0206",
+    "translations": {
+      "pt": "liberdade",
+      "fr": "liberté"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0207",
+    "translations": {
+      "pt": "paz",
+      "fr": "paix"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0208",
+    "translations": {
+      "pt": "amor",
+      "fr": "amour"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0209",
+    "translations": {
+      "pt": "vida",
+      "fr": "vie"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0210",
+    "translations": {
+      "pt": "mundo",
+      "fr": "monde"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0211",
+    "translations": {
+      "pt": "problema",
+      "fr": "problème"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0212",
+    "translations": {
+      "pt": "solução",
+      "fr": "solution"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0213",
+    "translations": {
+      "pt": "importante",
+      "fr": "important"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0214",
+    "translations": {
+      "pt": "necessário",
+      "fr": "nécessaire"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0215",
+    "translations": {
+      "pt": "possível",
+      "fr": "possible"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
+  },
+  {
+    "id": "fr-core-0216",
+    "translations": {
+      "pt": "impossível",
+      "fr": "impossible"
+    },
+    "context": "Vocabulário inicial de uso geral. A equivalência pode variar conforme o contexto.",
+    "variant": "Francês padrão",
+    "source": {
+      "type": "curated-starter-vocabulary",
+      "reference": null
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
+    }
   }
 ]
