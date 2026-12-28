@@ -552,10 +552,14 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
         const saved = localStorage.getItem(SNAPSHOT_KEY);
         if (saved) {
           const snapshot = JSON.parse(saved);
-          if (Array.isArray(snapshot.entries)) { const known = new Set(dictionary.map((entry) => entry.id)); snapshot.entries.forEach((entry) => { if (!known.has(entry.id)) dictionary.push(entry); }); }
+          if (Array.isArray(snapshot.entries)) {
+            const byId = new Map(dictionary.map((entry, index) => [entry.id || "local-" + index, entry]));
+            snapshot.entries.forEach((entry) => byId.set(entry.id, entry));
+            dictionary = [...byId.values()];
+          }
           if (Array.isArray(snapshot.languages)) {
             const byCode = new Map(languages.map((item) => [item.code, item]));
-            snapshot.languages.forEach((item) => { if (!byCode.has(item.code)) byCode.set(item.code, item); });
+            snapshot.languages.forEach((item) => byCode.set(item.code, { ...(byCode.get(item.code) || {}), ...item, aliases: item.aliases || byCode.get(item.code)?.aliases || [] }));
             languages = [...byCode.values()];
           }
         }
@@ -582,10 +586,11 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       const snapshot = await response.json();
       if (!Array.isArray(snapshot.entries) || !Array.isArray(snapshot.languages)) throw new Error("Snapshot inválido");
       localStorage.setItem(SNAPSHOT_KEY, JSON.stringify(snapshot));
-      const known = new Set(dictionary.map((entry) => entry.id));
-      snapshot.entries.forEach((entry) => { if (!known.has(entry.id)) dictionary.push(entry); });
+      const entriesById = new Map(dictionary.map((entry, index) => [entry.id || "local-" + index, entry]));
+      snapshot.entries.forEach((entry) => entriesById.set(entry.id, entry));
+      dictionary = [...entriesById.values()];
       const languageMap = new Map(languages.map((item) => [item.code, item]));
-      snapshot.languages.forEach((item) => { if (!languageMap.has(item.code)) languageMap.set(item.code, item); });
+      snapshot.languages.forEach((item) => languageMap.set(item.code, { ...(languageMap.get(item.code) || {}), ...item, aliases: item.aliases || languageMap.get(item.code)?.aliases || [] }));
       languages = [...languageMap.values()];
       fillSelect("source-language", $("source-language")?.value || "pt");
       fillSelect("target-language", $("target-language")?.value || "kimbundu");
