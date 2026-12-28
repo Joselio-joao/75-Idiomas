@@ -50,3 +50,11 @@ test('pesquisa lexical devolve correspondências do mesmo registo em todos os id
  assert.deepEqual(codes,['pt','en','umbundu','kikongo','cokwe']);
  assert.equal((await call('GET','/api/v1/lexicon/search')).status,400);
 });
+
+
+test('tradução devolve candidatos do corpus inglês-francês sem os marcar como validados',async()=>{
+ const{call,repo}=setup();
+ repo.entries.set('fr-en-candidate',{id:'fr-en-candidate',context:'vocabulário inicial',status:'proposed',translations:{en:'good morning',fr:'bonjour'}});
+ const result=await call('GET','/api/v1/translate?from=en&to=fr&q=good%20morning');
+ assert.equal(result.status,200);assert.equal(result.data.results.length,1);assert.equal(result.data.results[0].text,'bonjour');assert.equal(result.data.results[0].status,'proposed');
+});
