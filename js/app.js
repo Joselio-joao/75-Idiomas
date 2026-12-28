@@ -552,7 +552,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
         const saved = localStorage.getItem(SNAPSHOT_KEY);
         if (saved) {
           const snapshot = JSON.parse(saved);
-          if (Array.isArray(snapshot.entries)) dictionary = dictionary.concat(snapshot.entries);
+          if (Array.isArray(snapshot.entries)) { const known = new Set(dictionary.map((entry) => entry.id)); snapshot.entries.forEach((entry) => { if (!known.has(entry.id)) dictionary.push(entry); }); }
           if (Array.isArray(snapshot.languages)) {
             const byCode = new Map(languages.map((item) => [item.code, item]));
             snapshot.languages.forEach((item) => { if (!byCode.has(item.code)) byCode.set(item.code, item); });
