@@ -414,11 +414,17 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     }
 
     const query = normalize(input);
-    const matches = dictionary.filter((entry) => {
+    const candidates = dictionary.filter((entry) => {
       const translations = entry.translations || {};
-      return normalize(translations[sourceCode]) === query
-        && String(translations[targetCode] || "").trim()
-        && entry.status !== "rejected";
+      const source = normalize(translations[sourceCode] || "");
+      return source && String(translations[targetCode] || "").trim()
+        && entry.status !== "rejected"
+        && (source === query || source.startsWith(query) || source.includes(query));
+    });
+    const matches = candidates.sort((a, b) => {
+      const aExact = normalize(a.translations?.[sourceCode] || "") === query ? 0 : 1;
+      const bExact = normalize(b.translations?.[sourceCode] || "") === query ? 0 : 1;
+      return aExact - bExact;
     });
 
     if (!matches.length) {
@@ -429,15 +435,17 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
 
     const result = matches[0];
     const isValidated = result.status === "validated";
+    const isExact = normalize(result.translations[sourceCode]) === query;
     const details = [
       result.context,
+      !isExact ? "Correspondência parcial — confirma o contexto" : "",
       result.variant ? "Variante: " + result.variant : "",
       result.source?.reference ? "Referência: " + result.source.reference : "",
       isValidated ? "Registo validado" : "Candidato por validar — confirme com um falante competente"
     ];
     renderMessage(result.translations[targetCode], details.filter(Boolean).join(" · "));
     const state = $("translation-state");
-    if (state) state.textContent = isValidated ? "Tradução local" : "Candidato em revisão";
+    if (state) state.textContent = !isExact ? "Correspondência aproximada" : (isValidated ? "Tradução local" : "Candidato em revisão");
     searchIndependentIndex(input);
   }
 
