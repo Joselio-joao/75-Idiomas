@@ -18,6 +18,7 @@ export function createApp({repo,adminToken='',proposalLimit={max:10,windowMs:360
   return {id:null,role:'admin',email:'admin-token'};
  };
  const routes=[
+ ['GET',/^\/api\/v1\/snapshot$/,async()=>json(200,await repo.getSnapshot(),{'cache-control':'public, max-age=300'})],
  ['GET',/^\/api\/v1\/lexicon\/search$/,async(req,_m,url)=>{const q=(url.searchParams.get('q')??'').trim();if(!q||q.length>180)throw new HttpError(400,'validation','Consulta inválida');return json(200,{query:q,results:await repo.searchLexicon(norm(q))});}],
  ['GET',/^\/api\/v1\/search$/,async(req,_m,url)=>{const q=(url.searchParams.get('q')??'').trim();if(!q||q.length>180)throw new HttpError(400,'validation','Consulta inválida');return json(200,{query:q,results:await repo.searchDocuments(q)});}],
  ['POST',/^\/api\/v1\/admin\/search\/crawl$/,async(req,_m,_url,body)=>{await requireAdmin(req);if(typeof crawler!=='function')throw new HttpError(503,'crawler_unavailable','Motor de recolha indisponível');const seeds=body?.seeds;if(!Array.isArray(seeds)||seeds.length<1||seeds.length>10||seeds.some(x=>typeof x!=='string'||x.length>2048))throw new HttpError(400,'validation','Indica entre 1 e 10 URLs iniciais válidas');const maxPages=Math.min(Math.max(Number(body.maxPages)||20,1),50),maxDepth=Math.min(Math.max(Number(body.maxDepth)||1,0),2);const result=await crawler({seeds,repo,maxPages,maxDepth});return json(200,{...result,message:'Recolha concluída. Os resultados estão no índice próprio do 75 Línguas.'});}],
