@@ -24,7 +24,7 @@ export function createMemoryRepo(){
  searchDocuments:async q=>[...searchDocs.values()].filter(d=>(d.title+' '+d.text).toLowerCase().includes(q.toLowerCase())).slice(0,10).map(d=>({url:d.url,host:d.host,title:d.title,snippet:d.text.slice(0,420),indexedAt:d.indexedAt})),
  listLanguages:async({group})=>[...languages.values()].filter(l=>!group||l.group===group),
  getLanguage:async c=>languages.get(c)??(c==='ngangela'?{code:c,group:'national',availabilityStatus:'preparing'}:null),
- translate:async({from,to,qNorm})=>[...entries.values()].filter(e=>e.status==='validated'&&e.sourceReference&&e.translations[from]&&e.translations[to]&&norm(e.translations[from])===qNorm).map(e=>({entryId:e.id,text:e.translations[to],status:e.status,source:e.source})),
+ translate:async({from,to,qNorm})=>[...entries.values()].filter(e=>e.status!=='rejected'&&e.translations[from]&&e.translations[to]&&norm(e.translations[from])===qNorm).map(e=>({entryId:e.id,text:e.translations[to],status:e.status,source:e.source})),
  createProposal:async p=>{const id=++seq;proposals.push({id,...p,status:'pending'});return{id};},
  listProposals:async({status})=>proposals.filter(p=>p.status===status),
  acceptProposal:async(id,{reviewer})=>{const p=proposals.find(x=>x.id===id&&x.status==='pending');if(!p)return null;p.status='accepted';const e={id:`prop-${id}`,status:'proposed',sourceReference:p.sourceReference,source:{type:null,reference:p.sourceReference},translations:{[p.from]:p.sourceText,[p.to]:p.targetText},reviewer};entries.set(e.id,e);return e;},
