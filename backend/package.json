@@ -8,7 +8,7 @@
   },
   "scripts": {
     "start": "node src/server.mjs",
-    "migrate": "node scripts/migrate.mjs",
+    "migrate": "node scripts/migrate.mjs && node scripts/seed.mjs",
     "seed": "node scripts/seed.mjs",
     "test": "node --test test/*.test.mjs",
     "audit": "npm audit --omit=dev"
