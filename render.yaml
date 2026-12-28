@@ -15,7 +15,7 @@ services:
     branch: main
     rootDir: backend
     buildCommand: npm install
-    startCommand: npm run migrate && npm run seed && npm start
+    startCommand: npm run migrate && npm start
     healthCheckPath: /health
     envVars:
       - key: NODE_ENV
