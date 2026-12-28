@@ -7,6 +7,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
   const API_BASE = (document.querySelector('meta[name="75idiomas-api-base"]')?.content || "").trim().replace(/\/$/, "");
   const COOKIE_NOTICE_KEY = "75idiomas-cookie-notice-v1";
   const THEME_KEY = "75idiomas-theme-v1";
+  const SNAPSHOT_KEY = "75idiomas-server-snapshot-v1";
   const $ = (id) => document.getElementById(id);
   const normalize = (value) => String(value || "")
     .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
@@ -546,6 +547,19 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       languages = localLanguages;
       const existingEntries = Array.isArray(dictionaryPayload) ? dictionaryPayload : (dictionaryPayload.entries || []);
       dictionary = existingEntries.concat(Array.isArray(candidateEntries) ? candidateEntries : []);
+      // Snapshot do backend próprio: guarda uma cópia local para uso offline.
+      try {
+        const saved = localStorage.getItem(SNAPSHOT_KEY);
+        if (saved) {
+          const snapshot = JSON.parse(saved);
+          if (Array.isArray(snapshot.entries)) dictionary = dictionary.concat(snapshot.entries);
+          if (Array.isArray(snapshot.languages)) {
+            const byCode = new Map(languages.map((item) => [item.code, item]));
+            snapshot.languages.forEach((item) => { if (!byCode.has(item.code)) byCode.set(item.code, item); });
+            languages = [...byCode.values()];
+          }
+        }
+      } catch (cacheError) { console.warn("Snapshot local indisponível:", cacheError); }
       fillSelect("source-language", "pt");
       fillSelect("target-language", "kimbundu");
       fillSelect("proposal-source-language", "pt");
@@ -558,6 +572,33 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       if (list) list.textContent = "Não foi possível abrir a base linguística instalada. Reinstala ou actualiza a aplicação.";
     }
   }
+
+  async function syncServerSnapshot() {
+    if (!API_BASE || !navigator.onLine) return;
+    try {
+      const response = await fetch(API_BASE + "/api/v1/snapshot", { headers: { Accept: "application/json" } });
+      if (!response.ok) throw new Error("Snapshot indisponível");
+      const snapshot = await response.json();
+      if (!Array.isArray(snapshot.entries) || !Array.isArray(snapshot.languages)) throw new Error("Snapshot inválido");
+      localStorage.setItem(SNAPSHOT_KEY, JSON.stringify(snapshot));
+      const known = new Set(dictionary.map((entry) => entry.id));
+      snapshot.entries.forEach((entry) => { if (!known.has(entry.id)) dictionary.push(entry); });
+      const languageMap = new Map(languages.map((item) => [item.code, item]));
+      snapshot.languages.forEach((item) => { if (!languageMap.has(item.code)) languageMap.set(item.code, item); });
+      languages = [...languageMap.values()];
+      fillSelect("source-language", $("source-language")?.value || "pt");
+      fillSelect("target-language", $("target-language")?.value || "kimbundu");
+      fillSelect("proposal-source-language", "pt");
+      fillSelect("proposal-target-language", "kimbundu");
+      renderCatalog($("language-search")?.value || "");
+      const note = $("result-note");
+      if (note) note.textContent = "Base própria sincronizada · " + dictionary.length + " registos disponíveis, com cópia local para uso offline.";
+    } catch (error) {
+      console.warn("Não foi possível sincronizar a base própria:", error);
+    }
+  }
+
+  window.addEventListener("online", syncServerSnapshot);
 
   function bindControls() {
     $("translate-button").addEventListener("click", translate);
