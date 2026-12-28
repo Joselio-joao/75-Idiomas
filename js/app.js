@@ -567,6 +567,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       renderCatalog($("language-search")?.value || "");
       const count = $("result-note");
       if (count) count.textContent = "Base local carregada · " + dictionary.length + " registos disponíveis neste dispositivo.";
+      syncServerSnapshot();
     } catch (error) {
       console.error("Falha ao carregar a base linguística incluída:", error);
       if (list) list.textContent = "Não foi possível abrir a base linguística instalada. Reinstala ou actualiza a aplicação.";
