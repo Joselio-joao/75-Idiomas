@@ -110,6 +110,14 @@ O validador verifica a estrutura JSON, identificadores duplicados, idiomas de re
 A aplicação é uma fundação funcional de front-end. Quatro línguas nacionais têm registos lexicais no catálogo, mas todos permanecem em revisão (`proposed`); a pesquisa pública só apresenta traduções com estado `validated` e fonte. As outras seis línguas nacionais estão marcadas como `preparing` e não podem ser seleccionadas para tradução nem receber propostas nesta fase.
 
 
+## 12. Backend próprio e funcionamento independente
+
+O backend oficial é mantido pelo projecto 75 Línguas e usa Node.js e PostgreSQL. O motor de tradução não chama serviços externos de tradução: consulta apenas os registos linguísticos do próprio projecto. A pesquisa documental online é um módulo separado e não substitui traduções validadas.
+
+A aplicação web inclui uma base linguística distribuída com os ficheiros estáticos e uma cache PWA. Assim, a consulta local continua disponível sem ligação à Internet; o backend é usado para sincronização de dados, propostas, revisão e pesquisa no índice próprio quando existe ligação. A disponibilidade offline depende dos dados que já foram instalados ou guardados no dispositivo.
+
+O serviço de produção deve acompanhar a branch `main`. As migrações PostgreSQL usam a mesma configuração TLS da ligação da aplicação para evitar falhas de arranque no Render.
+
 ## 9. Termos, privacidade e cookies
 
 A aplicação inclui páginas informativas de Termos e Condições, Privacidade e Política de Cookies. Nesta versão não existem cookies de publicidade, análise ou rastreamento. O aviso de cookies guarda apenas a preferência de fecho em localStorage; as propostas linguísticas são registadas como Issues públicas no GitHub. Estas páginas descrevem o comportamento técnico actual e devem ser revistas juridicamente antes de uma utilização institucional ou comercial.
