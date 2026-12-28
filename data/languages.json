@@ -13,7 +13,11 @@
     "group": "base",
     "identifierType": "iso-639-1",
     "validationStatus": "reference",
-    "validationLabel": "Idioma de partida"
+    "validationLabel": "Idioma de partida",
+    "corpusEntries": 374,
+    "availabilityStatus": "available",
+    "availabilityLabel": "Disponível · dados em revisão",
+    "availabilityNote": "Base inglesa própria integrada no catálogo de pesquisa e tradução."
   },
   {
     "code": "fr",
@@ -21,7 +25,11 @@
     "group": "base",
     "identifierType": "iso-639-1",
     "validationStatus": "reference",
-    "validationLabel": "Idioma de partida"
+    "validationLabel": "Idioma de partida",
+    "corpusEntries": 216,
+    "availabilityStatus": "available",
+    "availabilityLabel": "Disponível · dados em revisão",
+    "availabilityNote": "Base francesa própria integrada no catálogo de pesquisa e tradução."
   },
   {
     "code": "umbundu",
