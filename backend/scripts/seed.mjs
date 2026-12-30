@@ -17,3 +17,5 @@ try {
 } finally { await repo.close(); }
 
 // Vocabulary refresh: 2026-12-30 — re-seed the expanded MT560 candidate catalogue.
+
+// Vocabulary refresh: thematic domain-filtered MT560 candidates added on 2026-12-30.
