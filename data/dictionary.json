@@ -25620,5 +25620,1733 @@
       "reviewedBy": [],
       "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
     }
+  },
+  {
+    "id": "mt560-umb-00232",
+    "translations": {
+      "en": "about",
+      "umbundu": "catiam"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00233",
+    "translations": {
+      "en": "alive",
+      "umbundu": "lomuenyo"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00234",
+    "translations": {
+      "en": "although",
+      "umbundu": "pole"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00235",
+    "translations": {
+      "en": "forever",
+      "umbundu": "otembo"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00236",
+    "translations": {
+      "en": "into",
+      "umbundu": "pondola"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00237",
+    "translations": {
+      "en": "life",
+      "umbundu": "omuenyo"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00238",
+    "translations": {
+      "en": "others",
+      "umbundu": "vakuetu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00239",
+    "translations": {
+      "en": "sin",
+      "umbundu": "ekandu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00240",
+    "translations": {
+      "en": "songs",
+      "umbundu": "ovisungo"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00241",
+    "translations": {
+      "en": "true",
+      "umbundu": "ndano"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00242",
+    "translations": {
+      "en": "two",
+      "umbundu": "lia"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00243",
+    "translations": {
+      "en": "wife",
+      "umbundu": "ukai"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00244",
+    "translations": {
+      "en": "words",
+      "umbundu": "popia"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00245",
+    "translations": {
+      "en": "world",
+      "umbundu": "oluali"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "umbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00244",
+    "translations": {
+      "en": "about",
+      "kimbundu": "lungu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00245",
+    "translations": {
+      "en": "after",
+      "kimbundu": "ngi"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00246",
+    "translations": {
+      "en": "apostle",
+      "kimbundu": "phaulu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00247",
+    "translations": {
+      "en": "before",
+      "kimbundu": "bhana"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00248",
+    "translations": {
+      "en": "give",
+      "kimbundu": "bhana"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00249",
+    "translations": {
+      "en": "help",
+      "kimbundu": "kukuatekesa"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00250",
+    "translations": {
+      "en": "instead",
+      "kimbundu": "veji"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00251",
+    "translations": {
+      "en": "leaders",
+      "kimbundu": "atuameni"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00252",
+    "translations": {
+      "en": "love",
+      "kimbundu": "zola"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00253",
+    "translations": {
+      "en": "loved",
+      "kimbundu": "kiavulu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00254",
+    "translations": {
+      "en": "made",
+      "kimbundu": "iii"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00255",
+    "translations": {
+      "en": "man",
+      "kimbundu": "kexile"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00256",
+    "translations": {
+      "en": "need",
+      "kimbundu": "bhingi"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00257",
+    "translations": {
+      "en": "resurrection",
+      "kimbundu": "difukunukinu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00258",
+    "translations": {
+      "en": "say",
+      "kimbundu": "zuela"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00259",
+    "translations": {
+      "en": "says",
+      "kimbundu": "divulu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00260",
+    "translations": {
+      "en": "scriptures",
+      "kimbundu": "bibidia"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00261",
+    "translations": {
+      "en": "work",
+      "kimbundu": "kalakala"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00262",
+    "translations": {
+      "en": "young",
+      "kimbundu": "kilumba"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "kimbundu · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00135",
+    "translations": {
+      "en": "about",
+      "cokwe": "hakutwala"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00136",
+    "translations": {
+      "en": "because",
+      "cokwe": "mumu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00137",
+    "translations": {
+      "en": "bible",
+      "cokwe": "mbimbiliya"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00138",
+    "translations": {
+      "en": "brother",
+      "cokwe": "ngwenyi"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00139",
+    "translations": {
+      "en": "brothers",
+      "cokwe": "mandumbu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00140",
+    "translations": {
+      "en": "christ",
+      "cokwe": "kristu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00141",
+    "translations": {
+      "en": "congregation",
+      "cokwe": "chikungulwila"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00142",
+    "translations": {
+      "en": "day",
+      "cokwe": "tangwa"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00143",
+    "translations": {
+      "en": "elders",
+      "cokwe": "makulwana"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00144",
+    "translations": {
+      "en": "even",
+      "cokwe": "chipwe"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00145",
+    "translations": {
+      "en": "faith",
+      "cokwe": "ufulielo"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00146",
+    "translations": {
+      "en": "family",
+      "cokwe": "usoko"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00147",
+    "translations": {
+      "en": "future",
+      "cokwe": "kulutwe"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00148",
+    "translations": {
+      "en": "get",
+      "cokwe": "mba"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00149",
+    "translations": {
+      "en": "god",
+      "cokwe": "zambi"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00150",
+    "translations": {
+      "en": "good",
+      "cokwe": "lipema"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00151",
+    "translations": {
+      "en": "helped",
+      "cokwe": "yika"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00152",
+    "translations": {
+      "en": "jehovah",
+      "cokwe": "yehova"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00153",
+    "translations": {
+      "en": "jesus",
+      "cokwe": "yesu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00154",
+    "translations": {
+      "en": "joseph",
+      "cokwe": "yosefwe"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00155",
+    "translations": {
+      "en": "kingdom",
+      "cokwe": "wanangana"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00156",
+    "translations": {
+      "en": "life",
+      "cokwe": "mwono"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00157",
+    "translations": {
+      "en": "love",
+      "cokwe": "zango"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00158",
+    "translations": {
+      "en": "make",
+      "cokwe": "ngwo"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00159",
+    "translations": {
+      "en": "meetings",
+      "cokwe": "kukunguluka"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00160",
+    "translations": {
+      "en": "news",
+      "cokwe": "lipema"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00161",
+    "translations": {
+      "en": "only",
+      "cokwe": "wika"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00162",
+    "translations": {
+      "en": "others",
+      "cokwe": "alioze"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00163",
+    "translations": {
+      "en": "paragraph",
+      "cokwe": "paragrafu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00164",
+    "translations": {
+      "en": "paul",
+      "cokwe": "paulu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00165",
+    "translations": {
+      "en": "people",
+      "cokwe": "atu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00166",
+    "translations": {
+      "en": "preach",
+      "cokwe": "lipema"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00167",
+    "translations": {
+      "en": "problems",
+      "cokwe": "yipikalo"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00168",
+    "translations": {
+      "en": "psalm",
+      "cokwe": "samu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00169",
+    "translations": {
+      "en": "radio",
+      "cokwe": "chisaji"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00170",
+    "translations": {
+      "en": "ransom",
+      "cokwe": "ukuule"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00171",
+    "translations": {
+      "en": "said",
+      "cokwe": "kambile"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00172",
+    "translations": {
+      "en": "satan",
+      "cokwe": "satana"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00173",
+    "translations": {
+      "en": "says",
+      "cokwe": "ngwo"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00174",
+    "translations": {
+      "en": "see",
+      "cokwe": "tala"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00175",
+    "translations": {
+      "en": "sovereignty",
+      "cokwe": "wata"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00176",
+    "translations": {
+      "en": "spirit",
+      "cokwe": "spiritu"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00177",
+    "translations": {
+      "en": "sure",
+      "cokwe": "shindakenyo"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00178",
+    "translations": {
+      "en": "things",
+      "cokwe": "yuma"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00179",
+    "translations": {
+      "en": "today",
+      "cokwe": "musono"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00180",
+    "translations": {
+      "en": "way",
+      "cokwe": "mba"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00181",
+    "translations": {
+      "en": "witnesses",
+      "cokwe": "yela"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00182",
+    "translations": {
+      "en": "world",
+      "cokwe": "hashi"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00183",
+    "translations": {
+      "en": "worship",
+      "cokwe": "uwayilo"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00184",
+    "translations": {
+      "en": "years",
+      "cokwe": "miaka"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "cokwe · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00111",
+    "translations": {
+      "en": "about",
+      "nyaneka": "konthele"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00112",
+    "translations": {
+      "en": "although",
+      "nyaneka": "namphila"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00113",
+    "translations": {
+      "en": "earth",
+      "nyaneka": "pano"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00114",
+    "translations": {
+      "en": "elders",
+      "nyaneka": "vewaneno"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00115",
+    "translations": {
+      "en": "good",
+      "nyaneka": "onongwa"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00116",
+    "translations": {
+      "en": "help",
+      "nyaneka": "vewaneno"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00117",
+    "translations": {
+      "en": "love",
+      "nyaneka": "ohole"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00118",
+    "translations": {
+      "en": "meetings",
+      "nyaneka": "vala"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00119",
+    "translations": {
+      "en": "name",
+      "nyaneka": "lia"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00120",
+    "translations": {
+      "en": "serving",
+      "nyaneka": "okuumbila"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00121",
+    "translations": {
+      "en": "suffering",
+      "nyaneka": "ononkhumbi"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00122",
+    "translations": {
+      "en": "witnesses",
+      "nyaneka": "onombangi"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00123",
+    "translations": {
+      "en": "words",
+      "nyaneka": "onondaka"
+    },
+    "context": "Correspondência lexical candidata obtida de frases paralelas; o sentido pode depender do contexto.",
+    "variant": "nyaneka · alinhamento estatístico MT560 (amostra adicional)",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
+    }
   }
 ]
