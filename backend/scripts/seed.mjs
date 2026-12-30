@@ -8,9 +8,10 @@ try {
   const raw=await read('dictionary.json');
   const entries=Array.isArray(raw)?raw:(raw.entries??[]);
   let imported=0, skipped=0;
+  const candidates=entries.filter(entry=>entry.status==='proposed').length;
   for(const entry of entries){
     if(await repo.insertEntryIfMissing(entry)) imported++;
     else skipped++;
   }
-  console.log(`Importados/actualizados ${languages.length} idiomas; ${imported} novas entradas; ${skipped} já existentes preservadas.`);
+  console.log(`Importados/actualizados ${languages.length} idiomas; ${imported} novas entradas; ${skipped} já existentes preservadas; ${candidates} candidatos de tradução disponíveis para revisão.`);
 } finally { await repo.close(); }
