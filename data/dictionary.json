@@ -12696,5 +12696,4163 @@
       "reviewedBy": [],
       "notes": "Registo inicial para pesquisa. Confirmar uso, género, número e contexto antes de validação linguística."
     }
+  },
+  {
+    "id": "mt560-umb-00001",
+    "translations": {
+      "en": "jehovah",
+      "umbundu": "yehova"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 122 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00002",
+    "translations": {
+      "en": "god",
+      "umbundu": "suku"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 98 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00003",
+    "translations": {
+      "en": "jesus",
+      "umbundu": "yesu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 56 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00004",
+    "translations": {
+      "en": "us",
+      "umbundu": "tu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 47 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00005",
+    "translations": {
+      "en": "people",
+      "umbundu": "omanu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 26 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00006",
+    "translations": {
+      "en": "bible",
+      "umbundu": "embimbiliya"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 23 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00007",
+    "translations": {
+      "en": "help",
+      "umbundu": "kuatisa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 17 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00008",
+    "translations": {
+      "en": "paul",
+      "umbundu": "paulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 16 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00009",
+    "translations": {
+      "en": "read",
+      "umbundu": "tanga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 16 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00010",
+    "translations": {
+      "en": "children",
+      "umbundu": "omala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 15 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00011",
+    "translations": {
+      "en": "christ",
+      "umbundu": "kristu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 15 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00012",
+    "translations": {
+      "en": "satan",
+      "umbundu": "satana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 14 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00013",
+    "translations": {
+      "en": "christians",
+      "umbundu": "akristao"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 14 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00014",
+    "translations": {
+      "en": "need",
+      "umbundu": "sukila"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 13 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00015",
+    "translations": {
+      "en": "love",
+      "umbundu": "ocisola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 12 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00016",
+    "translations": {
+      "en": "time",
+      "umbundu": "otembo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 12 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00017",
+    "translations": {
+      "en": "moses",
+      "umbundu": "mose"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 11 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00018",
+    "translations": {
+      "en": "congregation",
+      "umbundu": "vekongelo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 11 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00019",
+    "translations": {
+      "en": "john",
+      "umbundu": "yoano"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 10 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00020",
+    "translations": {
+      "en": "david",
+      "umbundu": "daviti"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 10 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00021",
+    "translations": {
+      "en": "learn",
+      "umbundu": "lilongisa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 10 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00022",
+    "translations": {
+      "en": "says",
+      "umbundu": "popia"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 10 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00023",
+    "translations": {
+      "en": "elders",
+      "umbundu": "akulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 10 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00024",
+    "translations": {
+      "en": "him",
+      "umbundu": "kokuaye"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00025",
+    "translations": {
+      "en": "spirit",
+      "umbundu": "espiritu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00026",
+    "translations": {
+      "en": "even",
+      "umbundu": "ndano"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00027",
+    "translations": {
+      "en": "israel",
+      "umbundu": "isareli"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00028",
+    "translations": {
+      "en": "preaching",
+      "umbundu": "kunda"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00029",
+    "translations": {
+      "en": "said",
+      "umbundu": "popia"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00030",
+    "translations": {
+      "en": "king",
+      "umbundu": "soma"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00031",
+    "translations": {
+      "en": "relationship",
+      "umbundu": "ukamba"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00032",
+    "translations": {
+      "en": "faith",
+      "umbundu": "ekolelo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00033",
+    "translations": {
+      "en": "brothers",
+      "umbundu": "vamanji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00034",
+    "translations": {
+      "en": "psalm",
+      "umbundu": "osamo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00035",
+    "translations": {
+      "en": "one",
+      "umbundu": "pokati"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00036",
+    "translations": {
+      "en": "brother",
+      "umbundu": "manji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00037",
+    "translations": {
+      "en": "person",
+      "umbundu": "omunu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00038",
+    "translations": {
+      "en": "peter",
+      "umbundu": "petulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00039",
+    "translations": {
+      "en": "counsel",
+      "umbundu": "elungulo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00040",
+    "translations": {
+      "en": "questions",
+      "umbundu": "apulilo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00041",
+    "translations": {
+      "en": "truth",
+      "umbundu": "ocili"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00042",
+    "translations": {
+      "en": "years",
+      "umbundu": "kanyamo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00043",
+    "translations": {
+      "en": "jerusalem",
+      "umbundu": "yerusalai"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00044",
+    "translations": {
+      "en": "book",
+      "umbundu": "elivulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00045",
+    "translations": {
+      "en": "ministry",
+      "umbundu": "kupange"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00046",
+    "translations": {
+      "en": "matthew",
+      "umbundu": "mateo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00047",
+    "translations": {
+      "en": "good",
+      "umbundu": "viwa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00048",
+    "translations": {
+      "en": "family",
+      "umbundu": "epata"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00049",
+    "translations": {
+      "en": "adam",
+      "umbundu": "adama"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00050",
+    "translations": {
+      "en": "anointed",
+      "umbundu": "olombuavekua"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00051",
+    "translations": {
+      "en": "daniel",
+      "umbundu": "daniele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00052",
+    "translations": {
+      "en": "example",
+      "umbundu": "ongangu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00053",
+    "translations": {
+      "en": "other",
+      "umbundu": "vikuavo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00054",
+    "translations": {
+      "en": "job",
+      "umbundu": "yovi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00055",
+    "translations": {
+      "en": "benefit",
+      "umbundu": "kuatisiwa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00056",
+    "translations": {
+      "en": "abraham",
+      "umbundu": "avirahama"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00057",
+    "translations": {
+      "en": "apostle",
+      "umbundu": "upostolo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00058",
+    "translations": {
+      "en": "witnesses",
+      "umbundu": "olombangi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00059",
+    "translations": {
+      "en": "peace",
+      "umbundu": "ombembua"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00060",
+    "translations": {
+      "en": "heaven",
+      "umbundu": "kilu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00061",
+    "translations": {
+      "en": "isaiah",
+      "umbundu": "isaya"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00062",
+    "translations": {
+      "en": "james",
+      "umbundu": "tiago"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00063",
+    "translations": {
+      "en": "words",
+      "umbundu": "olondaka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00064",
+    "translations": {
+      "en": "way",
+      "umbundu": "onjila"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00065",
+    "translations": {
+      "en": "noah",
+      "umbundu": "noha"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00066",
+    "translations": {
+      "en": "hope",
+      "umbundu": "elavoko"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00067",
+    "translations": {
+      "en": "watchtower",
+      "umbundu": "wondavululi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00068",
+    "translations": {
+      "en": "disciples",
+      "umbundu": "olondonge"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00069",
+    "translations": {
+      "en": "obey",
+      "umbundu": "pokola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00070",
+    "translations": {
+      "en": "romans",
+      "umbundu": "roma"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00071",
+    "translations": {
+      "en": "corinthians",
+      "umbundu": "korindo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00072",
+    "translations": {
+      "en": "teach",
+      "umbundu": "longisa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00073",
+    "translations": {
+      "en": "news",
+      "umbundu": "viwa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00074",
+    "translations": {
+      "en": "solomon",
+      "umbundu": "salomone"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00075",
+    "translations": {
+      "en": "trust",
+      "umbundu": "kolela"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00076",
+    "translations": {
+      "en": "understand",
+      "umbundu": "elomboloko"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00077",
+    "translations": {
+      "en": "page",
+      "umbundu": "kemela"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00078",
+    "translations": {
+      "en": "israelites",
+      "umbundu": "isareli"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00079",
+    "translations": {
+      "en": "tells",
+      "umbundu": "embimbiliya"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00080",
+    "translations": {
+      "en": "lord",
+      "umbundu": "nala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00081",
+    "translations": {
+      "en": "remember",
+      "umbundu": "ivaluka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00082",
+    "translations": {
+      "en": "joseph",
+      "umbundu": "yosefe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00083",
+    "translations": {
+      "en": "parents",
+      "umbundu": "olonjali"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00084",
+    "translations": {
+      "en": "let",
+      "umbundu": "konomuisi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00085",
+    "translations": {
+      "en": "father",
+      "umbundu": "isiaye"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00086",
+    "translations": {
+      "en": "righteousness",
+      "umbundu": "esunga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00087",
+    "translations": {
+      "en": "received",
+      "umbundu": "tambula"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00088",
+    "translations": {
+      "en": "name",
+      "umbundu": "onduko"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00089",
+    "translations": {
+      "en": "forever",
+      "umbundu": "pui"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00090",
+    "translations": {
+      "en": "revelation",
+      "umbundu": "esituluilo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00091",
+    "translations": {
+      "en": "dead",
+      "umbundu": "fa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00092",
+    "translations": {
+      "en": "deuteronomy",
+      "umbundu": "esinumuilo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00093",
+    "translations": {
+      "en": "see",
+      "umbundu": "kemela"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00094",
+    "translations": {
+      "en": "jeremiah",
+      "umbundu": "yeremiya"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00095",
+    "translations": {
+      "en": "real",
+      "umbundu": "wocili"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00096",
+    "translations": {
+      "en": "wife",
+      "umbundu": "lukai"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00097",
+    "translations": {
+      "en": "future",
+      "umbundu": "kovaso"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00098",
+    "translations": {
+      "en": "reading",
+      "umbundu": "tanga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00099",
+    "translations": {
+      "en": "near",
+      "umbundu": "ocipepi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00100",
+    "translations": {
+      "en": "young",
+      "umbundu": "amalehe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00101",
+    "translations": {
+      "en": "serving",
+      "umbundu": "vumba"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00102",
+    "translations": {
+      "en": "only",
+      "umbundu": "lika"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00103",
+    "translations": {
+      "en": "close",
+      "umbundu": "ukamba"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00104",
+    "translations": {
+      "en": "publications",
+      "umbundu": "alivulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00105",
+    "translations": {
+      "en": "responsibilities",
+      "umbundu": "ovikele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00106",
+    "translations": {
+      "en": "study",
+      "umbundu": "elilongiso"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00107",
+    "translations": {
+      "en": "told",
+      "umbundu": "sapuila"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00108",
+    "translations": {
+      "en": "man",
+      "umbundu": "ulume"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00109",
+    "translations": {
+      "en": "older",
+      "umbundu": "akulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00110",
+    "translations": {
+      "en": "kindness",
+      "umbundu": "ohenda"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00111",
+    "translations": {
+      "en": "events",
+      "umbundu": "pita"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00112",
+    "translations": {
+      "en": "began",
+      "umbundu": "fetika"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00113",
+    "translations": {
+      "en": "three",
+      "umbundu": "vitatu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00114",
+    "translations": {
+      "en": "memorial",
+      "umbundu": "conjivaluko"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00115",
+    "translations": {
+      "en": "priest",
+      "umbundu": "ocitunda"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00116",
+    "translations": {
+      "en": "last",
+      "umbundu": "sulako"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00117",
+    "translations": {
+      "en": "realize",
+      "umbundu": "limbuka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00118",
+    "translations": {
+      "en": "word",
+      "umbundu": "ondaka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00119",
+    "translations": {
+      "en": "prophecy",
+      "umbundu": "ocitumasuku"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00120",
+    "translations": {
+      "en": "light",
+      "umbundu": "ocinyi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00121",
+    "translations": {
+      "en": "helper",
+      "umbundu": "onuatisi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00122",
+    "translations": {
+      "en": "angels",
+      "umbundu": "ovangelo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00123",
+    "translations": {
+      "en": "great",
+      "umbundu": "wakahandangala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00124",
+    "translations": {
+      "en": "crowd",
+      "umbundu": "wakahandangala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00125",
+    "translations": {
+      "en": "apply",
+      "umbundu": "kapako"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00126",
+    "translations": {
+      "en": "ourselves",
+      "umbundu": "olondaka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00127",
+    "translations": {
+      "en": "avoid",
+      "umbundu": "yuvula"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00128",
+    "translations": {
+      "en": "circumstances",
+      "umbundu": "ekalo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00129",
+    "translations": {
+      "en": "sister",
+      "umbundu": "manji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00130",
+    "translations": {
+      "en": "times",
+      "umbundu": "olonjanja"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00131",
+    "translations": {
+      "en": "spirituality",
+      "umbundu": "kespiritu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00132",
+    "translations": {
+      "en": "death",
+      "umbundu": "okufa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00133",
+    "translations": {
+      "en": "never",
+      "umbundu": "eteke"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00134",
+    "translations": {
+      "en": "wisdom",
+      "umbundu": "lolondunge"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00135",
+    "translations": {
+      "en": "live",
+      "umbundu": "isaya"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00136",
+    "translations": {
+      "en": "paradise",
+      "umbundu": "luokaliye"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00137",
+    "translations": {
+      "en": "jews",
+      "umbundu": "yudea"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00138",
+    "translations": {
+      "en": "elderly",
+      "umbundu": "kuka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00139",
+    "translations": {
+      "en": "rule",
+      "umbundu": "viala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00140",
+    "translations": {
+      "en": "upon",
+      "umbundu": "viavo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00141",
+    "translations": {
+      "en": "give",
+      "umbundu": "iha"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00142",
+    "translations": {
+      "en": "luke",
+      "umbundu": "luka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00143",
+    "translations": {
+      "en": "receive",
+      "umbundu": "pokola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00144",
+    "translations": {
+      "en": "two",
+      "umbundu": "avali"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00145",
+    "translations": {
+      "en": "money",
+      "umbundu": "olombongo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00146",
+    "translations": {
+      "en": "habit",
+      "umbundu": "ocituwa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00147",
+    "translations": {
+      "en": "faithful",
+      "umbundu": "lukuenje"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00148",
+    "translations": {
+      "en": "men",
+      "umbundu": "alume"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00149",
+    "translations": {
+      "en": "different",
+      "umbundu": "litepele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00150",
+    "translations": {
+      "en": "true",
+      "umbundu": "vocili"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00151",
+    "translations": {
+      "en": "focus",
+      "umbundu": "utima"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00152",
+    "translations": {
+      "en": "benefits",
+      "umbundu": "asumuluho"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00153",
+    "translations": {
+      "en": "willing",
+      "umbundu": "ecela"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00154",
+    "translations": {
+      "en": "follow",
+      "umbundu": "paulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00155",
+    "translations": {
+      "en": "consider",
+      "umbundu": "konomuisi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00156",
+    "translations": {
+      "en": "servants",
+      "umbundu": "afendeli"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00157",
+    "translations": {
+      "en": "knowledge",
+      "umbundu": "ukulihiso"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00158",
+    "translations": {
+      "en": "choose",
+      "umbundu": "ove"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00159",
+    "translations": {
+      "en": "sacrifice",
+      "umbundu": "ocilumba"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00160",
+    "translations": {
+      "en": "everlasting",
+      "umbundu": "pui"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00161",
+    "translations": {
+      "en": "worship",
+      "umbundu": "efendelo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00162",
+    "translations": {
+      "en": "acts",
+      "umbundu": "ovil"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00163",
+    "translations": {
+      "en": "holy",
+      "umbundu": "sandu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00164",
+    "translations": {
+      "en": "role",
+      "umbundu": "ocikele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00165",
+    "translations": {
+      "en": "change",
+      "umbundu": "apongoloko"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00166",
+    "translations": {
+      "en": "died",
+      "umbundu": "fa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00167",
+    "translations": {
+      "en": "easy",
+      "umbundu": "lelukile"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00168",
+    "translations": {
+      "en": "needed",
+      "umbundu": "sukilile"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00169",
+    "translations": {
+      "en": "ransom",
+      "umbundu": "ocisembi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00170",
+    "translations": {
+      "en": "perfect",
+      "umbundu": "lipua"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00171",
+    "translations": {
+      "en": "sins",
+      "umbundu": "akandu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00172",
+    "translations": {
+      "en": "similarly",
+      "umbundu": "cimuamue"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00173",
+    "translations": {
+      "en": "believers",
+      "umbundu": "vekongelo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00174",
+    "translations": {
+      "en": "answer",
+      "umbundu": "etambululo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00175",
+    "translations": {
+      "en": "think",
+      "umbundu": "sokolola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00176",
+    "translations": {
+      "en": "old",
+      "umbundu": "kanyamo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00177",
+    "translations": {
+      "en": "now",
+      "umbundu": "cilo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00178",
+    "translations": {
+      "en": "mate",
+      "umbundu": "ohueli"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00179",
+    "translations": {
+      "en": "roman",
+      "umbundu": "roma"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00180",
+    "translations": {
+      "en": "resurrection",
+      "umbundu": "epinduko"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00181",
+    "translations": {
+      "en": "used",
+      "umbundu": "satana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00182",
+    "translations": {
+      "en": "vision",
+      "umbundu": "vocinjonde"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00183",
+    "translations": {
+      "en": "women",
+      "umbundu": "akai"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00184",
+    "translations": {
+      "en": "spiritual",
+      "umbundu": "kespiritu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00185",
+    "translations": {
+      "en": "preach",
+      "umbundu": "kunda"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00186",
+    "translations": {
+      "en": "kings",
+      "umbundu": "olosoma"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00187",
+    "translations": {
+      "en": "woman",
+      "umbundu": "ukai"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00188",
+    "translations": {
+      "en": "tried",
+      "umbundu": "seteka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00189",
+    "translations": {
+      "en": "both",
+      "umbundu": "ulume"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00190",
+    "translations": {
+      "en": "heavens",
+      "umbundu": "kilu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00191",
+    "translations": {
+      "en": "states",
+      "umbundu": "elivulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00192",
+    "translations": {
+      "en": "micah",
+      "umbundu": "mika"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00193",
+    "translations": {
+      "en": "possible",
+      "umbundu": "ukamba"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00194",
+    "translations": {
+      "en": "child",
+      "umbundu": "omola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00195",
+    "translations": {
+      "en": "learned",
+      "umbundu": "lilongisa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00196",
+    "translations": {
+      "en": "knew",
+      "umbundu": "kulihile"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00197",
+    "translations": {
+      "en": "question",
+      "umbundu": "epulilo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00198",
+    "translations": {
+      "en": "teachings",
+      "umbundu": "vakuavo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00199",
+    "translations": {
+      "en": "courage",
+      "umbundu": "utoi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00200",
+    "translations": {
+      "en": "prayed",
+      "umbundu": "likutilila"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00201",
+    "translations": {
+      "en": "including",
+      "umbundu": "kongelamo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00202",
+    "translations": {
+      "en": "jewish",
+      "umbundu": "yudea"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00203",
+    "translations": {
+      "en": "followers",
+      "umbundu": "olondonge"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00204",
+    "translations": {
+      "en": "languages",
+      "umbundu": "kalimi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00205",
+    "translations": {
+      "en": "esau",
+      "umbundu": "esau"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00206",
+    "translations": {
+      "en": "challenge",
+      "umbundu": "pokola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00207",
+    "translations": {
+      "en": "part",
+      "umbundu": "toke"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00208",
+    "translations": {
+      "en": "saul",
+      "umbundu": "saulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00209",
+    "translations": {
+      "en": "imitate",
+      "umbundu": "ongangu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00210",
+    "translations": {
+      "en": "philippians",
+      "umbundu": "filipoi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00211",
+    "translations": {
+      "en": "humility",
+      "umbundu": "umbombe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00212",
+    "translations": {
+      "en": "high",
+      "umbundu": "ocitunda"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00213",
+    "translations": {
+      "en": "happy",
+      "umbundu": "esanju"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00214",
+    "translations": {
+      "en": "prophet",
+      "umbundu": "uprofeto"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00215",
+    "translations": {
+      "en": "training",
+      "umbundu": "pindisa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00216",
+    "translations": {
+      "en": "pages",
+      "umbundu": "kemela"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00217",
+    "translations": {
+      "en": "want",
+      "umbundu": "yongola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00218",
+    "translations": {
+      "en": "ask",
+      "umbundu": "pula"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00219",
+    "translations": {
+      "en": "lives",
+      "umbundu": "wavo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00220",
+    "translations": {
+      "en": "find",
+      "umbundu": "vamue"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00221",
+    "translations": {
+      "en": "spend",
+      "umbundu": "pesila"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00222",
+    "translations": {
+      "en": "view",
+      "umbundu": "tunda"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00223",
+    "translations": {
+      "en": "inspired",
+      "umbundu": "sangiwa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00224",
+    "translations": {
+      "en": "chapter",
+      "umbundu": "kocipama"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00225",
+    "translations": {
+      "en": "bad",
+      "umbundu": "civi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00226",
+    "translations": {
+      "en": "saw",
+      "umbundu": "mola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00227",
+    "translations": {
+      "en": "samuel",
+      "umbundu": "samuele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00228",
+    "translations": {
+      "en": "slave",
+      "umbundu": "lukuenje"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00229",
+    "translations": {
+      "en": "strong",
+      "umbundu": "pamisa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00230",
+    "translations": {
+      "en": "thought",
+      "umbundu": "paulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00231",
+    "translations": {
+      "en": "explains",
+      "umbundu": "lombolola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Umbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
+    }
   }
 ]
