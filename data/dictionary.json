@@ -21228,5 +21228,2417 @@
       "reviewedBy": [],
       "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
     }
+  },
+  {
+    "id": "mt560-cjk-00001",
+    "translations": {
+      "en": "jehovah",
+      "cokwe": "yehova"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 86 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00002",
+    "translations": {
+      "en": "god",
+      "cokwe": "zambi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 45 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00003",
+    "translations": {
+      "en": "jesus",
+      "cokwe": "yesu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 26 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00004",
+    "translations": {
+      "en": "bible",
+      "cokwe": "mbimbiliya"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 24 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00005",
+    "translations": {
+      "en": "people",
+      "cokwe": "atu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 21 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00006",
+    "translations": {
+      "en": "article",
+      "cokwe": "mutwe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 13 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00007",
+    "translations": {
+      "en": "years",
+      "cokwe": "miaka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 13 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00008",
+    "translations": {
+      "en": "brothers",
+      "cokwe": "mandumbu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 12 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00009",
+    "translations": {
+      "en": "things",
+      "cokwe": "yuma"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00010",
+    "translations": {
+      "en": "congregation",
+      "cokwe": "chikungulwila"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00011",
+    "translations": {
+      "en": "king",
+      "cokwe": "mwanangana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00012",
+    "translations": {
+      "en": "read",
+      "cokwe": "tanga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00013",
+    "translations": {
+      "en": "satan",
+      "cokwe": "satana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00014",
+    "translations": {
+      "en": "love",
+      "cokwe": "zango"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00015",
+    "translations": {
+      "en": "today",
+      "cokwe": "musono"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00016",
+    "translations": {
+      "en": "kingdom",
+      "cokwe": "wanangana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00017",
+    "translations": {
+      "en": "person",
+      "cokwe": "mutu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00018",
+    "translations": {
+      "en": "servants",
+      "cokwe": "tuvumbi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00019",
+    "translations": {
+      "en": "others",
+      "cokwe": "akwetu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00020",
+    "translations": {
+      "en": "parents",
+      "cokwe": "yisemi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00021",
+    "translations": {
+      "en": "work",
+      "cokwe": "mulimo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00022",
+    "translations": {
+      "en": "peter",
+      "cokwe": "petulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00023",
+    "translations": {
+      "en": "children",
+      "cokwe": "ana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00024",
+    "translations": {
+      "en": "christians",
+      "cokwe": "kristu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00025",
+    "translations": {
+      "en": "david",
+      "cokwe": "ndawichi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00026",
+    "translations": {
+      "en": "faith",
+      "cokwe": "ufulielo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00027",
+    "translations": {
+      "en": "psalm",
+      "cokwe": "samu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00028",
+    "translations": {
+      "en": "witnesses",
+      "cokwe": "yela"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00029",
+    "translations": {
+      "en": "jews",
+      "cokwe": "yunda"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00030",
+    "translations": {
+      "en": "help",
+      "cokwe": "kukwasa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00031",
+    "translations": {
+      "en": "only",
+      "cokwe": "wika"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00032",
+    "translations": {
+      "en": "word",
+      "cokwe": "liji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00033",
+    "translations": {
+      "en": "even",
+      "cokwe": "chipwe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00034",
+    "translations": {
+      "en": "abraham",
+      "cokwe": "apalahama"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00035",
+    "translations": {
+      "en": "other",
+      "cokwe": "akwo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00036",
+    "translations": {
+      "en": "peace",
+      "cokwe": "sambukila"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00037",
+    "translations": {
+      "en": "christian",
+      "cokwe": "kristu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00038",
+    "translations": {
+      "en": "qualities",
+      "cokwe": "yitanga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00039",
+    "translations": {
+      "en": "time",
+      "cokwe": "shimbu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00040",
+    "translations": {
+      "en": "paul",
+      "cokwe": "paulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00041",
+    "translations": {
+      "en": "wise",
+      "cokwe": "mana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00042",
+    "translations": {
+      "en": "said",
+      "cokwe": "yamba"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00043",
+    "translations": {
+      "en": "brother",
+      "cokwe": "ndumbu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00044",
+    "translations": {
+      "en": "first",
+      "cokwe": "chitangu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00045",
+    "translations": {
+      "en": "heart",
+      "cokwe": "mbunge"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00046",
+    "translations": {
+      "en": "show",
+      "cokwe": "kusolola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00047",
+    "translations": {
+      "en": "one",
+      "cokwe": "umwe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00048",
+    "translations": {
+      "en": "understand",
+      "cokwe": "kunyingika"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00049",
+    "translations": {
+      "en": "know",
+      "cokwe": "kunyingika"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00050",
+    "translations": {
+      "en": "way",
+      "cokwe": "chize"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00051",
+    "translations": {
+      "en": "life",
+      "cokwe": "mwono"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00052",
+    "translations": {
+      "en": "learn",
+      "cokwe": "mutulilongesa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00053",
+    "translations": {
+      "en": "son",
+      "cokwe": "iye"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00054",
+    "translations": {
+      "en": "john",
+      "cokwe": "yoano"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00055",
+    "translations": {
+      "en": "disciples",
+      "cokwe": "tumbaji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00056",
+    "translations": {
+      "en": "matthew",
+      "cokwe": "mateu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00057",
+    "translations": {
+      "en": "daniel",
+      "cokwe": "daniele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00058",
+    "translations": {
+      "en": "zechariah",
+      "cokwe": "zekaria"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00059",
+    "translations": {
+      "en": "preaching",
+      "cokwe": "kwambujola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00060",
+    "translations": {
+      "en": "solomon",
+      "cokwe": "solomone"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00061",
+    "translations": {
+      "en": "father",
+      "cokwe": "tata"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00062",
+    "translations": {
+      "en": "imitate",
+      "cokwe": "kwimbulula"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00063",
+    "translations": {
+      "en": "problems",
+      "cokwe": "yipikalo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00064",
+    "translations": {
+      "en": "group",
+      "cokwe": "chizavu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00065",
+    "translations": {
+      "en": "jerusalem",
+      "cokwe": "yerusaleme"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00066",
+    "translations": {
+      "en": "truth",
+      "cokwe": "umwenemwene"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00067",
+    "translations": {
+      "en": "angels",
+      "cokwe": "angelo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00068",
+    "translations": {
+      "en": "important",
+      "cokwe": "chilemu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00069",
+    "translations": {
+      "en": "holy",
+      "cokwe": "yisandu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00070",
+    "translations": {
+      "en": "city",
+      "cokwe": "mbonge"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00071",
+    "translations": {
+      "en": "need",
+      "cokwe": "twatamba"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00072",
+    "translations": {
+      "en": "courage",
+      "cokwe": "hamu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00073",
+    "translations": {
+      "en": "wants",
+      "cokwe": "kanazange"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00074",
+    "translations": {
+      "en": "happy",
+      "cokwe": "chinji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00075",
+    "translations": {
+      "en": "songs",
+      "cokwe": "miaso"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00076",
+    "translations": {
+      "en": "song",
+      "cokwe": "mwaso"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00077",
+    "translations": {
+      "en": "lord",
+      "cokwe": "mwene"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00078",
+    "translations": {
+      "en": "christ",
+      "cokwe": "yesu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00079",
+    "translations": {
+      "en": "hope",
+      "cokwe": "kutalatala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00080",
+    "translations": {
+      "en": "both",
+      "cokwe": "aali"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00081",
+    "translations": {
+      "en": "someone",
+      "cokwe": "mutu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00082",
+    "translations": {
+      "en": "wine",
+      "cokwe": "vinyu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00083",
+    "translations": {
+      "en": "new",
+      "cokwe": "waha"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00084",
+    "translations": {
+      "en": "reason",
+      "cokwe": "chitela"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00085",
+    "translations": {
+      "en": "husband",
+      "cokwe": "lunga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00086",
+    "translations": {
+      "en": "reading",
+      "cokwe": "kutanga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00087",
+    "translations": {
+      "en": "woman",
+      "cokwe": "pwo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00088",
+    "translations": {
+      "en": "heaven",
+      "cokwe": "malilu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00089",
+    "translations": {
+      "en": "war",
+      "cokwe": "jita"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00090",
+    "translations": {
+      "en": "study",
+      "cokwe": "kulilongesa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00091",
+    "translations": {
+      "en": "questions",
+      "cokwe": "yihula"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00092",
+    "translations": {
+      "en": "hebrew",
+      "cokwe": "hepreu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00093",
+    "translations": {
+      "en": "scriptures",
+      "cokwe": "yisoneko"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00094",
+    "translations": {
+      "en": "school",
+      "cokwe": "shikola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00095",
+    "translations": {
+      "en": "mind",
+      "cokwe": "manyonga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00096",
+    "translations": {
+      "en": "counsel",
+      "cokwe": "chiyulo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00097",
+    "translations": {
+      "en": "ago",
+      "cokwe": "miaka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00098",
+    "translations": {
+      "en": "friends",
+      "cokwe": "masepa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00099",
+    "translations": {
+      "en": "next",
+      "cokwe": "muusulaho"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00100",
+    "translations": {
+      "en": "day",
+      "cokwe": "tangwa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00101",
+    "translations": {
+      "en": "mary",
+      "cokwe": "maria"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00102",
+    "translations": {
+      "en": "near",
+      "cokwe": "hakamwihi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00103",
+    "translations": {
+      "en": "says",
+      "cokwe": "yamba"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00104",
+    "translations": {
+      "en": "older",
+      "cokwe": "makulwana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00105",
+    "translations": {
+      "en": "young",
+      "cokwe": "mukweze"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00106",
+    "translations": {
+      "en": "benefit",
+      "cokwe": "hamwe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00107",
+    "translations": {
+      "en": "such",
+      "cokwe": "amu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00108",
+    "translations": {
+      "en": "congregations",
+      "cokwe": "yikungulwila"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00109",
+    "translations": {
+      "en": "whom",
+      "cokwe": "eswe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00110",
+    "translations": {
+      "en": "examples",
+      "cokwe": "yilweza"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00111",
+    "translations": {
+      "en": "book",
+      "cokwe": "mukanda"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00112",
+    "translations": {
+      "en": "money",
+      "cokwe": "mbongo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00113",
+    "translations": {
+      "en": "doing",
+      "cokwe": "kulinga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00114",
+    "translations": {
+      "en": "samuel",
+      "cokwe": "samuele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00115",
+    "translations": {
+      "en": "prophecy",
+      "cokwe": "uprofeto"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00116",
+    "translations": {
+      "en": "apostle",
+      "cokwe": "postolo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00117",
+    "translations": {
+      "en": "last",
+      "cokwe": "akusula"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00118",
+    "translations": {
+      "en": "days",
+      "cokwe": "akusula"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00119",
+    "translations": {
+      "en": "consider",
+      "cokwe": "mutwe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00120",
+    "translations": {
+      "en": "spiritual",
+      "cokwe": "spiritu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00121",
+    "translations": {
+      "en": "organization",
+      "cokwe": "ululikiso"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00122",
+    "translations": {
+      "en": "strong",
+      "cokwe": "ufulielo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00123",
+    "translations": {
+      "en": "pray",
+      "cokwe": "kulemba"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00124",
+    "translations": {
+      "en": "resurrection",
+      "cokwe": "uhindukilo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00125",
+    "translations": {
+      "en": "romans",
+      "cokwe": "roma"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00126",
+    "translations": {
+      "en": "always",
+      "cokwe": "mashimbu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00127",
+    "translations": {
+      "en": "temple",
+      "cokwe": "tembele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00128",
+    "translations": {
+      "en": "end",
+      "cokwe": "songo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00129",
+    "translations": {
+      "en": "times",
+      "cokwe": "mashimbu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00130",
+    "translations": {
+      "en": "old",
+      "cokwe": "miaka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00131",
+    "translations": {
+      "en": "israelites",
+      "cokwe": "izalele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00132",
+    "translations": {
+      "en": "teach",
+      "cokwe": "kulongesa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00133",
+    "translations": {
+      "en": "luke",
+      "cokwe": "luka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00134",
+    "translations": {
+      "en": "right",
+      "cokwe": "liji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Cokwe · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
+    }
   }
 ]
