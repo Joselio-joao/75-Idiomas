@@ -16854,5 +16854,4379 @@
       "reviewedBy": [],
       "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Umbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Umbundu MT560; corpus original OPUS MT560."
     }
+  },
+  {
+    "id": "mt560-kmb-00001",
+    "translations": {
+      "en": "jehovah",
+      "kimbundu": "jihova"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 150 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00002",
+    "translations": {
+      "en": "god",
+      "kimbundu": "nzambi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 109 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00003",
+    "translations": {
+      "en": "jesus",
+      "kimbundu": "jezu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 76 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00004",
+    "translations": {
+      "en": "us",
+      "kimbundu": "tu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 69 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00005",
+    "translations": {
+      "en": "bible",
+      "kimbundu": "bibidia"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 54 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00006",
+    "translations": {
+      "en": "people",
+      "kimbundu": "athu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 35 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00007",
+    "translations": {
+      "en": "him",
+      "kimbundu": "muene"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 27 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00008",
+    "translations": {
+      "en": "help",
+      "kimbundu": "kuatekesa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 27 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00009",
+    "translations": {
+      "en": "brothers",
+      "kimbundu": "jiphange"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 26 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00010",
+    "translations": {
+      "en": "read",
+      "kimbundu": "tanga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 25 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00011",
+    "translations": {
+      "en": "life",
+      "kimbundu": "muenhu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 23 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00012",
+    "translations": {
+      "en": "paul",
+      "kimbundu": "phaulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 22 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00013",
+    "translations": {
+      "en": "world",
+      "kimbundu": "mundu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 19 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00014",
+    "translations": {
+      "en": "love",
+      "kimbundu": "henda"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 19 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00015",
+    "translations": {
+      "en": "christians",
+      "kimbundu": "jikidista"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 19 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00016",
+    "translations": {
+      "en": "family",
+      "kimbundu": "muiji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 17 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00017",
+    "translations": {
+      "en": "faith",
+      "kimbundu": "kixikanu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 16 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00018",
+    "translations": {
+      "en": "things",
+      "kimbundu": "ima"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 16 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00019",
+    "translations": {
+      "en": "parents",
+      "kimbundu": "jitata"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 16 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00020",
+    "translations": {
+      "en": "others",
+      "kimbundu": "akuetu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 14 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00021",
+    "translations": {
+      "en": "holy",
+      "kimbundu": "ikola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 13 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00022",
+    "translations": {
+      "en": "person",
+      "kimbundu": "muthu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 13 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00023",
+    "translations": {
+      "en": "christ",
+      "kimbundu": "kristu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 12 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00024",
+    "translations": {
+      "en": "time",
+      "kimbundu": "thembu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 12 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00025",
+    "translations": {
+      "en": "first",
+      "kimbundu": "dianga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 12 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00026",
+    "translations": {
+      "en": "today",
+      "kimbundu": "lelu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 12 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00027",
+    "translations": {
+      "en": "king",
+      "kimbundu": "sobha"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 12 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00028",
+    "translations": {
+      "en": "heart",
+      "kimbundu": "muxima"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 11 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00029",
+    "translations": {
+      "en": "satan",
+      "kimbundu": "satanaji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 11 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00030",
+    "translations": {
+      "en": "earth",
+      "kimbundu": "ixi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 11 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00031",
+    "translations": {
+      "en": "day",
+      "kimbundu": "kizuua"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 11 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00032",
+    "translations": {
+      "en": "only",
+      "kimbundu": "ngo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 11 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00033",
+    "translations": {
+      "en": "kingdom",
+      "kimbundu": "utuminu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 11 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00034",
+    "translations": {
+      "en": "news",
+      "kimbundu": "njimbu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 10 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00035",
+    "translations": {
+      "en": "book",
+      "kimbundu": "divulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 10 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00036",
+    "translations": {
+      "en": "work",
+      "kimbundu": "kikalakalu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 10 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00037",
+    "translations": {
+      "en": "witnesses",
+      "kimbundu": "jimbangi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 10 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00038",
+    "translations": {
+      "en": "even",
+      "kimbundu": "ne"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00039",
+    "translations": {
+      "en": "make",
+      "kimbundu": "kusola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00040",
+    "translations": {
+      "en": "learn",
+      "kimbundu": "longa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00041",
+    "translations": {
+      "en": "words",
+      "kimbundu": "izuelu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00042",
+    "translations": {
+      "en": "think",
+      "kimbundu": "xinganeka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00043",
+    "translations": {
+      "en": "know",
+      "kimbundu": "kuijiia"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00044",
+    "translations": {
+      "en": "name",
+      "kimbundu": "dijina"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00045",
+    "translations": {
+      "en": "years",
+      "kimbundu": "mivu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00046",
+    "translations": {
+      "en": "congregation",
+      "kimbundu": "kilunga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00047",
+    "translations": {
+      "en": "one",
+      "kimbundu": "sai"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 9 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00048",
+    "translations": {
+      "en": "apostle",
+      "kimbundu": "poxolo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00049",
+    "translations": {
+      "en": "david",
+      "kimbundu": "davidi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00050",
+    "translations": {
+      "en": "great",
+      "kimbundu": "dikota"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00051",
+    "translations": {
+      "en": "psalm",
+      "kimbundu": "jisalamu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00052",
+    "translations": {
+      "en": "wanted",
+      "kimbundu": "mesenene"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00053",
+    "translations": {
+      "en": "hope",
+      "kimbundu": "kidielelu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00054",
+    "translations": {
+      "en": "questions",
+      "kimbundu": "ibhuidisu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00055",
+    "translations": {
+      "en": "servants",
+      "kimbundu": "jiselevende"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00056",
+    "translations": {
+      "en": "moses",
+      "kimbundu": "moze"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00057",
+    "translations": {
+      "en": "children",
+      "kimbundu": "tuana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00058",
+    "translations": {
+      "en": "preaching",
+      "kimbundu": "kuboka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00059",
+    "translations": {
+      "en": "way",
+      "kimbundu": "ukexilu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00060",
+    "translations": {
+      "en": "law",
+      "kimbundu": "kitumu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00061",
+    "translations": {
+      "en": "service",
+      "kimbundu": "sidivisu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00062",
+    "translations": {
+      "en": "noah",
+      "kimbundu": "noue"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00063",
+    "translations": {
+      "en": "scriptures",
+      "kimbundu": "mikanda"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00064",
+    "translations": {
+      "en": "eve",
+      "kimbundu": "eva"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00065",
+    "translations": {
+      "en": "relationship",
+      "kimbundu": "ukamba"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00066",
+    "translations": {
+      "en": "son",
+      "kimbundu": "mon"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00067",
+    "translations": {
+      "en": "woman",
+      "kimbundu": "muhatu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00068",
+    "translations": {
+      "en": "wrote",
+      "kimbundu": "soneka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00069",
+    "translations": {
+      "en": "given",
+      "kimbundu": "bhana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00070",
+    "translations": {
+      "en": "lord",
+      "kimbundu": "ngana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00071",
+    "translations": {
+      "en": "corinthians",
+      "kimbundu": "kolindo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00072",
+    "translations": {
+      "en": "want",
+      "kimbundu": "mesena"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00073",
+    "translations": {
+      "en": "heavenly",
+      "kimbundu": "diulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00074",
+    "translations": {
+      "en": "disciples",
+      "kimbundu": "maxibulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00075",
+    "translations": {
+      "en": "prayers",
+      "kimbundu": "misambu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00076",
+    "translations": {
+      "en": "situation",
+      "kimbundu": "maka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00077",
+    "translations": {
+      "en": "live",
+      "kimbundu": "muenhu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00078",
+    "translations": {
+      "en": "wants",
+      "kimbundu": "mesena"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00079",
+    "translations": {
+      "en": "faithful",
+      "kimbundu": "fiiele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00080",
+    "translations": {
+      "en": "apostles",
+      "kimbundu": "jipoxolo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00081",
+    "translations": {
+      "en": "perhaps",
+      "kimbundu": "nange"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00082",
+    "translations": {
+      "en": "christian",
+      "kimbundu": "jikidista"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00083",
+    "translations": {
+      "en": "freedom",
+      "kimbundu": "ufolo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00084",
+    "translations": {
+      "en": "conscience",
+      "kimbundu": "kitongoluelu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00085",
+    "translations": {
+      "en": "israel",
+      "kimbundu": "izalaiele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00086",
+    "translations": {
+      "en": "answer",
+      "kimbundu": "tambuijila"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00087",
+    "translations": {
+      "en": "show",
+      "kimbundu": "kulondekesa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00088",
+    "translations": {
+      "en": "elder",
+      "kimbundu": "kafunga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00089",
+    "translations": {
+      "en": "happened",
+      "kimbundu": "bhiti"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00090",
+    "translations": {
+      "en": "consider",
+      "kimbundu": "longa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00091",
+    "translations": {
+      "en": "century",
+      "kimbundu": "hama"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00092",
+    "translations": {
+      "en": "keep",
+      "kimbundu": "kolokota"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00093",
+    "translations": {
+      "en": "learned",
+      "kimbundu": "longo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00094",
+    "translations": {
+      "en": "abraham",
+      "kimbundu": "mbalahamu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00095",
+    "translations": {
+      "en": "flesh",
+      "kimbundu": "xitu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00096",
+    "translations": {
+      "en": "john",
+      "kimbundu": "nzua"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00097",
+    "translations": {
+      "en": "choose",
+      "kimbundu": "sola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00098",
+    "translations": {
+      "en": "heaven",
+      "kimbundu": "diulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00099",
+    "translations": {
+      "en": "trust",
+      "kimbundu": "dielela"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00100",
+    "translations": {
+      "en": "jews",
+      "kimbundu": "jijude"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00101",
+    "translations": {
+      "en": "wife",
+      "kimbundu": "muhatu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00102",
+    "translations": {
+      "en": "sin",
+      "kimbundu": "kituxi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00103",
+    "translations": {
+      "en": "said",
+      "kimbundu": "uambe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00104",
+    "translations": {
+      "en": "matthew",
+      "kimbundu": "matesu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00105",
+    "translations": {
+      "en": "loyal",
+      "kimbundu": "ufiiele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00106",
+    "translations": {
+      "en": "message",
+      "kimbundu": "njimbu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00107",
+    "translations": {
+      "en": "gift",
+      "kimbundu": "ujitu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00108",
+    "translations": {
+      "en": "baptized",
+      "kimbundu": "batizala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00109",
+    "translations": {
+      "en": "decisions",
+      "kimbundu": "kusola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00110",
+    "translations": {
+      "en": "timothy",
+      "kimbundu": "timote"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00111",
+    "translations": {
+      "en": "always",
+      "kimbundu": "ithangana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00112",
+    "translations": {
+      "en": "self",
+      "kimbundu": "jihanji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00113",
+    "translations": {
+      "en": "control",
+      "kimbundu": "jihanji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00114",
+    "translations": {
+      "en": "loved",
+      "kimbundu": "zolele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00115",
+    "translations": {
+      "en": "need",
+      "kimbundu": "bhindamena"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00116",
+    "translations": {
+      "en": "forgive",
+      "kimbundu": "kuloloka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00117",
+    "translations": {
+      "en": "among",
+      "kimbundu": "kaxi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00118",
+    "translations": {
+      "en": "something",
+      "kimbundu": "tangela"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00119",
+    "translations": {
+      "en": "trials",
+      "kimbundu": "ibhidi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00120",
+    "translations": {
+      "en": "marriage",
+      "kimbundu": "ukaza"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00121",
+    "translations": {
+      "en": "remember",
+      "kimbundu": "lembalala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00122",
+    "translations": {
+      "en": "worship",
+      "kimbundu": "ubhezelu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00123",
+    "translations": {
+      "en": "move",
+      "kimbundu": "kuia"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00124",
+    "translations": {
+      "en": "new",
+      "kimbundu": "ubhe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00125",
+    "translations": {
+      "en": "still",
+      "kimbundu": "hanji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00126",
+    "translations": {
+      "en": "end",
+      "kimbundu": "dizubhilu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00127",
+    "translations": {
+      "en": "strength",
+      "kimbundu": "nguzu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00128",
+    "translations": {
+      "en": "knowledge",
+      "kimbundu": "kuijiia"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00129",
+    "translations": {
+      "en": "overseer",
+      "kimbundu": "kafunga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00130",
+    "translations": {
+      "en": "sent",
+      "kimbundu": "tumikisa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00131",
+    "translations": {
+      "en": "judah",
+      "kimbundu": "juda"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00132",
+    "translations": {
+      "en": "let",
+      "kimbundu": "phe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00133",
+    "translations": {
+      "en": "question",
+      "kimbundu": "kibhuidisu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00134",
+    "translations": {
+      "en": "spiritual",
+      "kimbundu": "nzumbi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00135",
+    "translations": {
+      "en": "knows",
+      "kimbundu": "uejiia"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00136",
+    "translations": {
+      "en": "joseph",
+      "kimbundu": "zuze"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00137",
+    "translations": {
+      "en": "romans",
+      "kimbundu": "loma"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00138",
+    "translations": {
+      "en": "daughter",
+      "kimbundu": "mon"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00139",
+    "translations": {
+      "en": "draw",
+      "kimbundu": "zukama"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00140",
+    "translations": {
+      "en": "got",
+      "kimbundu": "batizala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00141",
+    "translations": {
+      "en": "sons",
+      "kimbundu": "an"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00142",
+    "translations": {
+      "en": "change",
+      "kimbundu": "ukexilu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00143",
+    "translations": {
+      "en": "preach",
+      "kimbundu": "boka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00144",
+    "translations": {
+      "en": "second",
+      "kimbundu": "kaiadi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00145",
+    "translations": {
+      "en": "man",
+      "kimbundu": "diiala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00146",
+    "translations": {
+      "en": "happy",
+      "kimbundu": "zediua"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00147",
+    "translations": {
+      "en": "therefore",
+      "kimbundu": "kienhiki"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00148",
+    "translations": {
+      "en": "place",
+      "kimbundu": "kididi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00149",
+    "translations": {
+      "en": "clean",
+      "kimbundu": "kukala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00150",
+    "translations": {
+      "en": "husband",
+      "kimbundu": "muadi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00151",
+    "translations": {
+      "en": "prayer",
+      "kimbundu": "ietu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00152",
+    "translations": {
+      "en": "tells",
+      "kimbundu": "tangela"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00153",
+    "translations": {
+      "en": "yourself",
+      "kimbundu": "dibhuidise"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00154",
+    "translations": {
+      "en": "exodus",
+      "kimbundu": "makatukilu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00155",
+    "translations": {
+      "en": "sarah",
+      "kimbundu": "sala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00156",
+    "translations": {
+      "en": "ourselves",
+      "kimbundu": "sola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00157",
+    "translations": {
+      "en": "mark",
+      "kimbundu": "marku"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00158",
+    "translations": {
+      "en": "whether",
+      "kimbundu": "kana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00159",
+    "translations": {
+      "en": "peter",
+      "kimbundu": "phetele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00160",
+    "translations": {
+      "en": "next",
+      "kimbundu": "kaiela"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00161",
+    "translations": {
+      "en": "priest",
+      "kimbundu": "mukunji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00162",
+    "translations": {
+      "en": "rather",
+      "kimbundu": "veji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00163",
+    "translations": {
+      "en": "young",
+      "kimbundu": "munzangala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00164",
+    "translations": {
+      "en": "decision",
+      "kimbundu": "kusola"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00165",
+    "translations": {
+      "en": "own",
+      "kimbundu": "zolele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00166",
+    "translations": {
+      "en": "ps",
+      "kimbundu": "jisa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00167",
+    "translations": {
+      "en": "answered",
+      "kimbundu": "tambuijile"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00168",
+    "translations": {
+      "en": "pioneer",
+      "kimbundu": "muboki"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00169",
+    "translations": {
+      "en": "organization",
+      "kimbundu": "kilunga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00170",
+    "translations": {
+      "en": "friend",
+      "kimbundu": "kamba"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00171",
+    "translations": {
+      "en": "created",
+      "kimbundu": "bhange"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00172",
+    "translations": {
+      "en": "beginning",
+      "kimbundu": "dimatekenu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00173",
+    "translations": {
+      "en": "student",
+      "kimbundu": "dixibulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00174",
+    "translations": {
+      "en": "believe",
+      "kimbundu": "xikina"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00175",
+    "translations": {
+      "en": "devil",
+      "kimbundu": "diabhu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00176",
+    "translations": {
+      "en": "ministry",
+      "kimbundu": "thembu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00177",
+    "translations": {
+      "en": "together",
+      "kimbundu": "kumoxi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00178",
+    "translations": {
+      "en": "pentecost",
+      "kimbundu": "pendekoxi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00179",
+    "translations": {
+      "en": "examples",
+      "kimbundu": "phangu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00180",
+    "translations": {
+      "en": "prepare",
+      "kimbundu": "pelepalala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00181",
+    "translations": {
+      "en": "prove",
+      "kimbundu": "londekesa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00182",
+    "translations": {
+      "en": "begin",
+      "kimbundu": "mateka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00183",
+    "translations": {
+      "en": "likewise",
+      "kimbundu": "kimoxi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00184",
+    "translations": {
+      "en": "same",
+      "kimbundu": "kimoxi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00185",
+    "translations": {
+      "en": "accepted",
+      "kimbundu": "xikina"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00186",
+    "translations": {
+      "en": "passover",
+      "kimbundu": "phasu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00187",
+    "translations": {
+      "en": "closer",
+      "kimbundu": "zukama"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00188",
+    "translations": {
+      "en": "hear",
+      "kimbundu": "uivua"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00189",
+    "translations": {
+      "en": "religious",
+      "kimbundu": "jingeleja"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00190",
+    "translations": {
+      "en": "wisdom",
+      "kimbundu": "unjimu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00191",
+    "translations": {
+      "en": "continue",
+      "kimbundu": "suluka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00192",
+    "translations": {
+      "en": "governing",
+      "kimbundu": "kibuka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00193",
+    "translations": {
+      "en": "body",
+      "kimbundu": "kibuka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00194",
+    "translations": {
+      "en": "problems",
+      "kimbundu": "moneka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00195",
+    "translations": {
+      "en": "challenges",
+      "kimbundu": "ibhidi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00196",
+    "translations": {
+      "en": "paragraph",
+      "kimbundu": "tala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00197",
+    "translations": {
+      "en": "publications",
+      "kimbundu": "madivulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00198",
+    "translations": {
+      "en": "temple",
+      "kimbundu": "tembulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00199",
+    "translations": {
+      "en": "field",
+      "kimbundu": "boka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00200",
+    "translations": {
+      "en": "meditate",
+      "kimbundu": "kuxinganeka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00201",
+    "translations": {
+      "en": "men",
+      "kimbundu": "maiala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00202",
+    "translations": {
+      "en": "promised",
+      "kimbundu": "kanena"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00203",
+    "translations": {
+      "en": "seed",
+      "kimbundu": "mbutu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00204",
+    "translations": {
+      "en": "receive",
+      "kimbundu": "tambula"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00205",
+    "translations": {
+      "en": "now",
+      "kimbundu": "tunde"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00206",
+    "translations": {
+      "en": "proverbs",
+      "kimbundu": "jisabhu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00207",
+    "translations": {
+      "en": "future",
+      "kimbundu": "hadia"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00208",
+    "translations": {
+      "en": "article",
+      "kimbundu": "milongi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00209",
+    "translations": {
+      "en": "understanding",
+      "kimbundu": "kilunji"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00210",
+    "translations": {
+      "en": "endure",
+      "kimbundu": "kolokota"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00211",
+    "translations": {
+      "en": "hour",
+      "kimbundu": "kithangana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00212",
+    "translations": {
+      "en": "began",
+      "kimbundu": "mateka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00213",
+    "translations": {
+      "en": "rule",
+      "kimbundu": "tumina"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00214",
+    "translations": {
+      "en": "used",
+      "kimbundu": "dimi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00215",
+    "translations": {
+      "en": "care",
+      "kimbundu": "langa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00216",
+    "translations": {
+      "en": "anointed",
+      "kimbundu": "undu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00217",
+    "translations": {
+      "en": "roman",
+      "kimbundu": "loma"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00218",
+    "translations": {
+      "en": "three",
+      "kimbundu": "itatu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00219",
+    "translations": {
+      "en": "circuit",
+      "kimbundu": "ilunga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00220",
+    "translations": {
+      "en": "parent",
+      "kimbundu": "tata"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00221",
+    "translations": {
+      "en": "solomon",
+      "kimbundu": "soloma"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00222",
+    "translations": {
+      "en": "easy",
+      "kimbundu": "bhonzele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00223",
+    "translations": {
+      "en": "zechariah",
+      "kimbundu": "zakadiia"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00224",
+    "translations": {
+      "en": "hezekiah",
+      "kimbundu": "ezekiia"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00225",
+    "translations": {
+      "en": "mother",
+      "kimbundu": "manh"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00226",
+    "translations": {
+      "en": "james",
+      "kimbundu": "tiiaku"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00227",
+    "translations": {
+      "en": "gives",
+      "kimbundu": "ujitu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00228",
+    "translations": {
+      "en": "take",
+      "kimbundu": "langa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00229",
+    "translations": {
+      "en": "sister",
+      "kimbundu": "phange"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00230",
+    "translations": {
+      "en": "listening",
+      "kimbundu": "kuivua"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00231",
+    "translations": {
+      "en": "look",
+      "kimbundu": "tala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00232",
+    "translations": {
+      "en": "endurance",
+      "kimbundu": "kukolokota"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00233",
+    "translations": {
+      "en": "feel",
+      "kimbundu": "divua"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00234",
+    "translations": {
+      "en": "zealously",
+      "kimbundu": "njimbu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00235",
+    "translations": {
+      "en": "articles",
+      "kimbundu": "milongi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00236",
+    "translations": {
+      "en": "glory",
+      "kimbundu": "fuma"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00237",
+    "translations": {
+      "en": "genesis",
+      "kimbundu": "dimatekenu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00238",
+    "translations": {
+      "en": "taught",
+      "kimbundu": "longo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00239",
+    "translations": {
+      "en": "put",
+      "kimbundu": "ta"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00240",
+    "translations": {
+      "en": "two",
+      "kimbundu": "jiiadi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00241",
+    "translations": {
+      "en": "knew",
+      "kimbundu": "uejidile"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00242",
+    "translations": {
+      "en": "use",
+      "kimbundu": "tumbula"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00243",
+    "translations": {
+      "en": "better",
+      "kimbundu": "kota"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Kimbundu · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Kimbundu. Fonte CC BY 4.0: Mich-Seth Owusu, English-Kimbundu MT560; corpus original OPUS MT560."
+    }
   }
 ]
