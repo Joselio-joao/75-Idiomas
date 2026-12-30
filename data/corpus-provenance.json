@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Provenance for automatically aligned lexical candidates in the 75 Línguas dictionary. This file is metadata; it is not shown as UI copy.",
+  "extractionMethod": {
+    "type": "sentence-level co-occurrence alignment",
+    "description": "English and national-language tokens were compared across parallel sentence pairs. Candidate pairs require repeated co-occurrence, a minimum Dice score, and a margin over the second candidate.",
+    "validation": "All generated records are status=proposed and require review by fluent speakers. These are not validated translations.",
+    "caveat": "The sampled MT560 material is domain-skewed and includes religious text. It should be supplemented with everyday, educational, health, agriculture and public-service language sources."
+  },
+  "attribution": {
+    "datasetPublisher": "Mich-Seth Owusu",
+    "collection": "OPUS MT560",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attributionNote": "Mich-Seth Owusu, English–Angolan-language sentence-pair datasets (MT560), based on OPUS MT560. CC BY 4.0. Adapted into candidate lexical pairs by 75 Línguas; changes include tokenization, statistical alignment, filtering and normalization."
+  },
+  "datasets": [
+    {
+      "language": "Umbundu",
+      "code": "umbundu",
+      "dataset": "michsethowusu/english-umbundu_sentence-pairs_mt560",
+      "url": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560",
+      "availableRows": 212228,
+      "sampledRows": 1000,
+      "candidatesAdded": 231
+    },
+    {
+      "language": "Kimbundu",
+      "code": "kimbundu",
+      "dataset": "michsethowusu/english-kimbundu_sentence-pairs_mt560",
+      "url": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560",
+      "availableRows": 90341,
+      "sampledRows": 1000,
+      "candidatesAdded": 243
+    },
+    {
+      "language": "Cokwe",
+      "code": "cokwe",
+      "dataset": "michsethowusu/english-chokwe_sentence-pairs_mt560",
+      "url": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560",
+      "availableRows": 35767,
+      "sampledRows": 500,
+      "candidatesAdded": 134
+    },
+    {
+      "language": "Nyaneka",
+      "code": "nyaneka",
+      "dataset": "michsethowusu/english-nyaneka_sentence-pairs_mt560",
+      "url": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560",
+      "availableRows": 116364,
+      "sampledRows": 500,
+      "candidatesAdded": 110
+    }
+  ],
+  "totals": {
+    "sampledSentencePairs": 3000,
+    "candidateLexicalPairsAdded": 718
+  }
+}
