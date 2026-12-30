@@ -53,7 +53,25 @@
     }
   ],
   "totals": {
-    "sampledSentencePairs": 3800,
-    "candidateLexicalPairsAdded": 814
+    "sampledSentencePairs": 4800,
+    "candidateLexicalPairsAdded": 843
+  },
+  "thematicExpansion": {
+    "date": "2026-12-30",
+    "sampleRows": {
+      "umbundu": 300,
+      "kimbundu": 300,
+      "cokwe": 100,
+      "nyaneka": 300
+    },
+    "candidatePairsAdded": 29,
+    "categories": [
+      "everyday",
+      "education",
+      "health",
+      "agriculture"
+    ],
+    "method": "Filtered parallel sentence pairs by English domain terms, then generated conservative statistical word-alignment candidates using co-occurrence and Dice scores. All records remain proposed.",
+    "caveat": "The source corpus is still heavily translated religious material. Domain filters only select sentences containing relevant terms; they do not make the corpus a balanced domain-specific dataset. Agriculture coverage in this sample was especially sparse. Human review by fluent speakers remains required."
   }
 }
