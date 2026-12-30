@@ -3,7 +3,7 @@
   "purpose": "Provenance for automatically aligned lexical candidates in the 75 Línguas dictionary. This file is metadata; it is not shown as UI copy.",
   "extractionMethod": {
     "type": "sentence-level co-occurrence alignment",
-    "description": "English and national-language tokens were compared across parallel sentence pairs. Candidate pairs require repeated co-occurrence, a minimum Dice score, and a margin over the second candidate.",
+    "description": "English and national-language tokens were compared across parallel sentence pairs. Candidate pairs require repeated co-occurrence, a minimum Dice score, and a margin over the second candidate. The second expansion added further samples at offsets 5,000 and 10,000.",
     "validation": "All generated records are status=proposed and require review by fluent speakers. These are not validated translations.",
     "caveat": "The sampled MT560 material is domain-skewed and includes religious text. It should be supplemented with everyday, educational, health, agriculture and public-service language sources."
   },
@@ -21,8 +21,8 @@
       "dataset": "michsethowusu/english-umbundu_sentence-pairs_mt560",
       "url": "https://huggingface.co/datasets/michsethowusu/english-umbundu_sentence-pairs_mt560",
       "availableRows": 212228,
-      "sampledRows": 1000,
-      "candidatesAdded": 231
+      "sampledRows": 1200,
+      "candidatesAdded": 245
     },
     {
       "language": "Kimbundu",
@@ -30,8 +30,8 @@
       "dataset": "michsethowusu/english-kimbundu_sentence-pairs_mt560",
       "url": "https://huggingface.co/datasets/michsethowusu/english-kimbundu_sentence-pairs_mt560",
       "availableRows": 90341,
-      "sampledRows": 1000,
-      "candidatesAdded": 243
+      "sampledRows": 1200,
+      "candidatesAdded": 262
     },
     {
       "language": "Cokwe",
@@ -39,8 +39,8 @@
       "dataset": "michsethowusu/english-chokwe_sentence-pairs_mt560",
       "url": "https://huggingface.co/datasets/michsethowusu/english-chokwe_sentence-pairs_mt560",
       "availableRows": 35767,
-      "sampledRows": 500,
-      "candidatesAdded": 134
+      "sampledRows": 700,
+      "candidatesAdded": 184
     },
     {
       "language": "Nyaneka",
@@ -48,12 +48,12 @@
       "dataset": "michsethowusu/english-nyaneka_sentence-pairs_mt560",
       "url": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560",
       "availableRows": 116364,
-      "sampledRows": 500,
-      "candidatesAdded": 110
+      "sampledRows": 700,
+      "candidatesAdded": 123
     }
   ],
   "totals": {
-    "sampledSentencePairs": 3000,
-    "candidateLexicalPairsAdded": 718
+    "sampledSentencePairs": 3800,
+    "candidateLexicalPairsAdded": 814
   }
 }
