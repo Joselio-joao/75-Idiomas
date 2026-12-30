@@ -44,9 +44,10 @@
     "validationLabel": "Identificação por validar",
     "scope": "Angola",
     "availabilityStatus": "available",
-    "availabilityLabel": "Disponível · dados em revisão",
-    "corpusEntries": 119,
-    "availabilityNote": "Existem registos lexicais no catálogo, mas as traduções só ficam disponíveis após validação linguística."
+    "availabilityLabel": "Disponível · candidatos em revisão",
+    "corpusEntries": 350,
+    "availabilityNote": "michsethowusu/english-umbundu_sentence-pairs_mt560 · 1.000 frases paralelas consultadas · CC BY 4.0",
+    "candidateEntries": 350
   },
   {
     "code": "kimbundu",
@@ -59,9 +60,10 @@
     "validationLabel": "Identificação por validar",
     "scope": "Angola",
     "availabilityStatus": "available",
-    "availabilityLabel": "Disponível · dados em revisão",
-    "corpusEntries": 95,
-    "availabilityNote": "Existem registos lexicais no catálogo, mas as traduções só ficam disponíveis após validação linguística."
+    "availabilityLabel": "Disponível · candidatos em revisão",
+    "corpusEntries": 338,
+    "availabilityNote": "michsethowusu/english-kimbundu_sentence-pairs_mt560 · 1.000 frases paralelas consultadas · CC BY 4.0",
+    "candidateEntries": 338
   },
   {
     "code": "kikongo",
@@ -92,9 +94,10 @@
     "validationLabel": "Identificação por validar",
     "scope": "Angola",
     "availabilityStatus": "available",
-    "availabilityLabel": "Disponível · dados em revisão",
-    "corpusEntries": 71,
-    "availabilityNote": "Existem registos lexicais no catálogo, mas as traduções só ficam disponíveis após validação linguística."
+    "availabilityLabel": "Disponível · candidatos em revisão",
+    "corpusEntries": 205,
+    "availabilityNote": "michsethowusu/english-chokwe_sentence-pairs_mt560 · 500 frases paralelas consultadas · CC BY 4.0",
+    "candidateEntries": 205
   },
   {
     "code": "ngangela",
@@ -140,10 +143,11 @@
     "validationStatus": "candidate",
     "validationLabel": "Identificação por validar",
     "scope": "Angola",
-    "availabilityStatus": "preparing",
-    "availabilityLabel": "Em preparação",
-    "corpusEntries": 0,
-    "availabilityNote": "A recolha e a documentação desta língua ainda estão em preparação."
+    "availabilityStatus": "available",
+    "availabilityLabel": "Disponível · candidatos em revisão",
+    "corpusEntries": 110,
+    "availabilityNote": "michsethowusu/english-nyaneka_sentence-pairs_mt560 · 500 frases paralelas consultadas · CC BY 4.0",
+    "candidateEntries": 110
   },
   {
     "code": "fiote",
