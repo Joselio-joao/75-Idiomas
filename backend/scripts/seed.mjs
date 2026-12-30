@@ -15,3 +15,5 @@ try {
   }
   console.log(`Importados/actualizados ${languages.length} idiomas; ${imported} novas entradas; ${skipped} já existentes preservadas; ${candidates} candidatos de tradução disponíveis para revisão.`);
 } finally { await repo.close(); }
+
+// Vocabulary refresh: 2026-12-30 — re-seed the expanded MT560 candidate catalogue.
