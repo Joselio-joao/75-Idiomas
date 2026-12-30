@@ -45,9 +45,9 @@
     "scope": "Angola",
     "availabilityStatus": "available",
     "availabilityLabel": "Disponível · candidatos em revisão",
-    "corpusEntries": 350,
+    "corpusEntries": 364,
     "availabilityNote": "michsethowusu/english-umbundu_sentence-pairs_mt560 · 1.000 frases paralelas consultadas · CC BY 4.0",
-    "candidateEntries": 350
+    "candidateEntries": 245
   },
   {
     "code": "kimbundu",
@@ -61,9 +61,9 @@
     "scope": "Angola",
     "availabilityStatus": "available",
     "availabilityLabel": "Disponível · candidatos em revisão",
-    "corpusEntries": 338,
+    "corpusEntries": 357,
     "availabilityNote": "michsethowusu/english-kimbundu_sentence-pairs_mt560 · 1.000 frases paralelas consultadas · CC BY 4.0",
-    "candidateEntries": 338
+    "candidateEntries": 262
   },
   {
     "code": "kikongo",
@@ -95,9 +95,9 @@
     "scope": "Angola",
     "availabilityStatus": "available",
     "availabilityLabel": "Disponível · candidatos em revisão",
-    "corpusEntries": 205,
+    "corpusEntries": 255,
     "availabilityNote": "michsethowusu/english-chokwe_sentence-pairs_mt560 · 500 frases paralelas consultadas · CC BY 4.0",
-    "candidateEntries": 205
+    "candidateEntries": 184
   },
   {
     "code": "ngangela",
@@ -145,9 +145,9 @@
     "scope": "Angola",
     "availabilityStatus": "available",
     "availabilityLabel": "Disponível · candidatos em revisão",
-    "corpusEntries": 110,
+    "corpusEntries": 123,
     "availabilityNote": "michsethowusu/english-nyaneka_sentence-pairs_mt560 · 500 frases paralelas consultadas · CC BY 4.0",
-    "candidateEntries": 110
+    "candidateEntries": 123
   },
   {
     "code": "fiote",
