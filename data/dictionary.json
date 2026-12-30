@@ -27348,5 +27348,527 @@
       "reviewedBy": [],
       "notes": "Alinhamento estatístico por coocorrência/Dice em 200 frases adicionais; requer confirmação por falante competente. Dataset CC BY 4.0, baseado no OPUS MT560."
     }
+  },
+  {
+    "id": "mt560-umb-00246",
+    "translations": {
+      "en": "cause",
+      "umbundu": "okuti"
+    },
+    "context": "Candidato lexical associado ao domínio education; o significado depende do contexto.",
+    "variant": "umbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de education, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00247",
+    "translations": {
+      "en": "letter",
+      "umbundu": "ukanda"
+    },
+    "context": "Candidato lexical associado ao domínio education; o significado depende do contexto.",
+    "variant": "umbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de education, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00248",
+    "translations": {
+      "en": "started",
+      "umbundu": "tua"
+    },
+    "context": "Candidato lexical associado ao domínio education; o significado depende do contexto.",
+    "variant": "umbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de education, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00249",
+    "translations": {
+      "en": "land",
+      "umbundu": "oku"
+    },
+    "context": "Candidato lexical associado ao domínio agriculture; o significado depende do contexto.",
+    "variant": "umbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de agriculture, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00250",
+    "translations": {
+      "en": "against",
+      "umbundu": "vana"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "umbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00251",
+    "translations": {
+      "en": "judge",
+      "umbundu": "tetuluila"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "umbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00252",
+    "translations": {
+      "en": "year",
+      "umbundu": "kunyamo"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "umbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00253",
+    "translations": {
+      "en": "precious",
+      "umbundu": "linga"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "umbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-umb-00254",
+    "translations": {
+      "en": "spoken",
+      "umbundu": "enda"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "umbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-umbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00263",
+    "translations": {
+      "en": "illustration",
+      "kimbundu": "kifika"
+    },
+    "context": "Candidato lexical associado ao domínio education; o significado depende do contexto.",
+    "variant": "kimbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de education, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00264",
+    "translations": {
+      "en": "experience",
+      "kimbundu": "ihi"
+    },
+    "context": "Candidato lexical associado ao domínio education; o significado depende do contexto.",
+    "variant": "kimbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de education, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00265",
+    "translations": {
+      "en": "pain",
+      "kimbundu": "dia"
+    },
+    "context": "Candidato lexical associado ao domínio health; o significado depende do contexto.",
+    "variant": "kimbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de health, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00266",
+    "translations": {
+      "en": "emotions",
+      "kimbundu": "iibha"
+    },
+    "context": "Candidato lexical associado ao domínio health; o significado depende do contexto.",
+    "variant": "kimbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de health, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00267",
+    "translations": {
+      "en": "sit",
+      "kimbundu": "xikama"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "kimbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00268",
+    "translations": {
+      "en": "pharaoh",
+      "kimbundu": "falao"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "kimbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00269",
+    "translations": {
+      "en": "out",
+      "kimbundu": "uoso"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "kimbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00270",
+    "translations": {
+      "en": "mean",
+      "kimbundu": "kiki"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "kimbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00271",
+    "translations": {
+      "en": "making",
+      "kimbundu": "kubhanga"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "kimbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-kmb-00272",
+    "translations": {
+      "en": "try",
+      "kimbundu": "fikisa"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "kimbundu · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-kimbundu-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00185",
+    "translations": {
+      "en": "opening",
+      "cokwe": "chizulie"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "cokwe · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 100 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00186",
+    "translations": {
+      "en": "image",
+      "cokwe": "chizulie"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "cokwe · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 100 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00187",
+    "translations": {
+      "en": "respect",
+      "cokwe": "muze"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "cokwe · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 100 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-cjk-00188",
+    "translations": {
+      "en": "year",
+      "cokwe": "mwaka"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "cokwe · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-chokwe-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 100 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00124",
+    "translations": {
+      "en": "brought",
+      "nyaneka": "nombunga"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "nyaneka · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00125",
+    "translations": {
+      "en": "gods",
+      "nyaneka": "ono"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "nyaneka · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00126",
+    "translations": {
+      "en": "down",
+      "nyaneka": "ame"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "nyaneka · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00127",
+    "translations": {
+      "en": "long",
+      "nyaneka": "otyo"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "nyaneka · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00128",
+    "translations": {
+      "en": "like",
+      "nyaneka": "umwe"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "nyaneka · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00129",
+    "translations": {
+      "en": "neither",
+      "nyaneka": "tupu"
+    },
+    "context": "Candidato lexical associado ao domínio everyday; o significado depende do contexto.",
+    "variant": "nyaneka · vocabulário temático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka-sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Extraído de 300 frases paralelas adicionais, filtradas por vocabulário de everyday, alinhamento estatístico com limiar conservador. Requer validação por falante competente. Dataset CC BY 4.0, OPUS MT560."
+    }
   }
 ]
