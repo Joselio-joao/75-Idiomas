@@ -23640,5 +23640,1985 @@
       "reviewedBy": [],
       "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Cokwe. Fonte CC BY 4.0: Mich-Seth Owusu, English-Chokwe MT560; corpus original OPUS MT560."
     }
+  },
+  {
+    "id": "mt560-nyk-00001",
+    "translations": {
+      "en": "jehovah",
+      "nyaneka": "jeova"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 66 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00002",
+    "translations": {
+      "en": "god",
+      "nyaneka": "huku"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 63 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00003",
+    "translations": {
+      "en": "jesus",
+      "nyaneka": "jesus"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 37 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00004",
+    "translations": {
+      "en": "bible",
+      "nyaneka": "ombimbiliya"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 14 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00005",
+    "translations": {
+      "en": "people",
+      "nyaneka": "ovanthu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 11 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00006",
+    "translations": {
+      "en": "paul",
+      "nyaneka": "paulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 11 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00007",
+    "translations": {
+      "en": "christ",
+      "nyaneka": "kristu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 10 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00008",
+    "translations": {
+      "en": "today",
+      "nyaneka": "hono"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 10 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00009",
+    "translations": {
+      "en": "read",
+      "nyaneka": "tanga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 10 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00010",
+    "translations": {
+      "en": "years",
+      "nyaneka": "omanima"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 8 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00011",
+    "translations": {
+      "en": "spirit",
+      "nyaneka": "ospilitu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00012",
+    "translations": {
+      "en": "word",
+      "nyaneka": "ondaka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00013",
+    "translations": {
+      "en": "world",
+      "nyaneka": "mouye"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00014",
+    "translations": {
+      "en": "matthew",
+      "nyaneka": "mateus"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00015",
+    "translations": {
+      "en": "john",
+      "nyaneka": "joao"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00016",
+    "translations": {
+      "en": "though",
+      "nyaneka": "namphila"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00017",
+    "translations": {
+      "en": "christians",
+      "nyaneka": "ovakristau"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 7 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00018",
+    "translations": {
+      "en": "way",
+      "nyaneka": "onkhalelo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00019",
+    "translations": {
+      "en": "elders",
+      "nyaneka": "ovakulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 6 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00020",
+    "translations": {
+      "en": "lord",
+      "nyaneka": "tatekulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00021",
+    "translations": {
+      "en": "abraham",
+      "nyaneka": "abraiau"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00022",
+    "translations": {
+      "en": "son",
+      "nyaneka": "omona"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00023",
+    "translations": {
+      "en": "sister",
+      "nyaneka": "omphange"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00024",
+    "translations": {
+      "en": "apostle",
+      "nyaneka": "apostolu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00025",
+    "translations": {
+      "en": "others",
+      "nyaneka": "vakuavo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00026",
+    "translations": {
+      "en": "now",
+      "nyaneka": "pahe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00027",
+    "translations": {
+      "en": "king",
+      "nyaneka": "ohamba"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00028",
+    "translations": {
+      "en": "name",
+      "nyaneka": "enyina"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00029",
+    "translations": {
+      "en": "well",
+      "nyaneka": "nawa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00030",
+    "translations": {
+      "en": "order",
+      "nyaneka": "opo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00031",
+    "translations": {
+      "en": "corinthians",
+      "nyaneka": "corintios"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00032",
+    "translations": {
+      "en": "example",
+      "nyaneka": "mongeleka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 5 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00033",
+    "translations": {
+      "en": "words",
+      "nyaneka": "ombo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00034",
+    "translations": {
+      "en": "christian",
+      "nyaneka": "ovakristau"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00035",
+    "translations": {
+      "en": "children",
+      "nyaneka": "ovana"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00036",
+    "translations": {
+      "en": "satan",
+      "nyaneka": "satanasi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00037",
+    "translations": {
+      "en": "learn",
+      "nyaneka": "oityi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00038",
+    "translations": {
+      "en": "make",
+      "nyaneka": "okulinga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00039",
+    "translations": {
+      "en": "only",
+      "nyaneka": "vala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00040",
+    "translations": {
+      "en": "jacob",
+      "nyaneka": "jako"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00041",
+    "translations": {
+      "en": "israel",
+      "nyaneka": "isilayeli"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00042",
+    "translations": {
+      "en": "life",
+      "nyaneka": "nomuenyo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00043",
+    "translations": {
+      "en": "recorded",
+      "nyaneka": "mu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00044",
+    "translations": {
+      "en": "heaven",
+      "nyaneka": "keulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00045",
+    "translations": {
+      "en": "peter",
+      "nyaneka": "petulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00046",
+    "translations": {
+      "en": "faith",
+      "nyaneka": "ekolelo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00047",
+    "translations": {
+      "en": "apostles",
+      "nyaneka": "apostolu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00048",
+    "translations": {
+      "en": "news",
+      "nyaneka": "onongwa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00049",
+    "translations": {
+      "en": "joseph",
+      "nyaneka": "jose"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00050",
+    "translations": {
+      "en": "adam",
+      "nyaneka": "andau"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00051",
+    "translations": {
+      "en": "congregation",
+      "nyaneka": "mewaneno"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00052",
+    "translations": {
+      "en": "different",
+      "nyaneka": "vala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00053",
+    "translations": {
+      "en": "system",
+      "nyaneka": "uno"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00054",
+    "translations": {
+      "en": "father",
+      "nyaneka": "tate"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00055",
+    "translations": {
+      "en": "holy",
+      "nyaneka": "sandu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 4 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00056",
+    "translations": {
+      "en": "heb",
+      "nyaneka": "hebreus"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00057",
+    "translations": {
+      "en": "refers",
+      "nyaneka": "wa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00058",
+    "translations": {
+      "en": "often",
+      "nyaneka": "ovinyingi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00059",
+    "translations": {
+      "en": "servants",
+      "nyaneka": "ovaumbili"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00060",
+    "translations": {
+      "en": "past",
+      "nyaneka": "kohale"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00061",
+    "translations": {
+      "en": "colossians",
+      "nyaneka": "colossenses"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00062",
+    "translations": {
+      "en": "temple",
+      "nyaneka": "ya"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00063",
+    "translations": {
+      "en": "two",
+      "nyaneka": "onombali"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00064",
+    "translations": {
+      "en": "family",
+      "nyaneka": "ombunga"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00065",
+    "translations": {
+      "en": "whether",
+      "nyaneka": "ine"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00066",
+    "translations": {
+      "en": "future",
+      "nyaneka": "komutwe"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00067",
+    "translations": {
+      "en": "information",
+      "nyaneka": "no"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00068",
+    "translations": {
+      "en": "bad",
+      "nyaneka": "ovivi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00069",
+    "translations": {
+      "en": "brother",
+      "nyaneka": "omukuatate"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00070",
+    "translations": {
+      "en": "romans",
+      "nyaneka": "romanos"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00071",
+    "translations": {
+      "en": "moses",
+      "nyaneka": "moisesi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00072",
+    "translations": {
+      "en": "elder",
+      "nyaneka": "omukulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00073",
+    "translations": {
+      "en": "see",
+      "nyaneka": "tala"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00074",
+    "translations": {
+      "en": "other",
+      "nyaneka": "ovikuavo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00075",
+    "translations": {
+      "en": "need",
+      "nyaneka": "tuesukisa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00076",
+    "translations": {
+      "en": "such",
+      "nyaneka": "ngotyo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00077",
+    "translations": {
+      "en": "sure",
+      "nyaneka": "yokuti"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00078",
+    "translations": {
+      "en": "help",
+      "nyaneka": "okukuatesako"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00079",
+    "translations": {
+      "en": "give",
+      "nyaneka": "konthele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00080",
+    "translations": {
+      "en": "freedom",
+      "nyaneka": "eyovo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00081",
+    "translations": {
+      "en": "really",
+      "nyaneka": "konthele"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00082",
+    "translations": {
+      "en": "rather",
+      "nyaneka": "anthi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00083",
+    "translations": {
+      "en": "devil",
+      "nyaneka": "eliapu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00084",
+    "translations": {
+      "en": "timothy",
+      "nyaneka": "timoteo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00085",
+    "translations": {
+      "en": "said",
+      "nyaneka": "anthi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00086",
+    "translations": {
+      "en": "righteous",
+      "nyaneka": "omuviuki"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00087",
+    "translations": {
+      "en": "husband",
+      "nyaneka": "omulume"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00088",
+    "translations": {
+      "en": "eve",
+      "nyaneka": "eva"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00089",
+    "translations": {
+      "en": "sacrifice",
+      "nyaneka": "otyilikutila"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00090",
+    "translations": {
+      "en": "page",
+      "nyaneka": "pefo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00091",
+    "translations": {
+      "en": "situation",
+      "nyaneka": "oityi"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00092",
+    "translations": {
+      "en": "prayers",
+      "nyaneka": "omalikuambelo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00093",
+    "translations": {
+      "en": "pioneer",
+      "nyaneka": "omukokoli"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00094",
+    "translations": {
+      "en": "meetings",
+      "nyaneka": "komaliongiyo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00095",
+    "translations": {
+      "en": "power",
+      "nyaneka": "epondolo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00096",
+    "translations": {
+      "en": "living",
+      "nyaneka": "omuenyo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00097",
+    "translations": {
+      "en": "himself",
+      "nyaneka": "muene"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00098",
+    "translations": {
+      "en": "preaching",
+      "nyaneka": "viokuivisa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00099",
+    "translations": {
+      "en": "understand",
+      "nyaneka": "okunongonoka"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00100",
+    "translations": {
+      "en": "ransom",
+      "nyaneka": "yeyovo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00101",
+    "translations": {
+      "en": "soon",
+      "nyaneka": "katutu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00102",
+    "translations": {
+      "en": "truth",
+      "nyaneka": "otyili"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00103",
+    "translations": {
+      "en": "study",
+      "nyaneka": "tulilongesa"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00104",
+    "translations": {
+      "en": "wife",
+      "nyaneka": "omukai"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00105",
+    "translations": {
+      "en": "prayer",
+      "nyaneka": "elikuambelo"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00106",
+    "translations": {
+      "en": "esau",
+      "nyaneka": "esau"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00107",
+    "translations": {
+      "en": "says",
+      "nyaneka": "yati"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00108",
+    "translations": {
+      "en": "first",
+      "nyaneka": "yotete"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00109",
+    "translations": {
+      "en": "fellow",
+      "nyaneka": "paulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
+  },
+  {
+    "id": "mt560-nyk-00110",
+    "translations": {
+      "en": "believers",
+      "nyaneka": "paulu"
+    },
+    "context": "Correspondência lexical candidata extraída de frases paralelas; o sentido depende do contexto.",
+    "variant": "Nyaneka · alinhamento automático MT560",
+    "source": {
+      "type": "parallel-corpus",
+      "reference": "https://huggingface.co/datasets/michsethowusu/english-nyaneka_sentence-pairs_mt560"
+    },
+    "status": "proposed",
+    "review": {
+      "reviewedBy": [],
+      "notes": "Alinhamento estatístico automático; coocorrência em 3 frases. Confirmar com falante de Nyaneka. Fonte CC BY 4.0: Mich-Seth Owusu, English-Nyaneka MT560; corpus original OPUS MT560."
+    }
   }
 ]
