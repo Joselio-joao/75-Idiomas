@@ -37,7 +37,7 @@ test("language names and aliases do not collide", () => {
   }
 });
 
-test("four national languages have corpus data and the remaining catalog languages are preparing", () => {
+test("national language availability matches its documented corpus state", () => {
   const national = languages.filter((language) => language.group === "national");
   const available = national.filter((language) => language.availabilityStatus === "available");
   const preparing = national.filter((language) => language.availabilityStatus === "preparing");
