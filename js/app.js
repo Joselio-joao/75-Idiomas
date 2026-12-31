@@ -555,57 +555,89 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
 
   async function loadDatabase() {
     const list = $("language-list");
+    const note = $("result-note");
+    if (note) note.textContent = "A carregar a base linguística…";
     try {
-      const [languageResponse, dictionaryResponse, ...candidateResponses] = await Promise.all([
-        fetch(DATA_PATH + "languages.json"),
-        fetch(DATA_PATH + "dictionary.json"),
-        fetch(DATA_PATH + "dictionary-candidates-1.txt"),
-        fetch(DATA_PATH + "dictionary-candidates-2.txt"),
-        fetch(DATA_PATH + "dictionary-candidates-3.txt"),
-        fetch(DATA_PATH + "dictionary-candidates-4.txt"),
-        fetch(DATA_PATH + "dictionary-candidates-5.txt")
+      const [languageResponse, dictionaryResponse] = await Promise.all([
+        fetch(DATA_PATH + "languages.json", { cache: "no-cache" }),
+        fetch(DATA_PATH + "dictionary.json", { cache: "no-cache" })
       ]);
-      if (!languageResponse.ok || !dictionaryResponse.ok || candidateResponses.some((response) => !response.ok)) {
-        throw new Error("Os ficheiros de dados incluídos na aplicação não estão disponíveis.");
+      if (!languageResponse.ok || !dictionaryResponse.ok) {
+        throw new Error("Não foi possível carregar o catálogo ou o dicionário principal.");
       }
       const localLanguages = await languageResponse.json();
       const dictionaryPayload = await dictionaryResponse.json();
-      const candidateText = await Promise.all(candidateResponses.map((response) => response.text()));
-      const candidateEntries = JSON.parse(candidateText.join("\n"));
       if (!Array.isArray(localLanguages) || !localLanguages.length) {
         throw new Error("O catálogo local está vazio ou tem um formato inválido.");
       }
-      languages = localLanguages;
       const existingEntries = Array.isArray(dictionaryPayload) ? dictionaryPayload : (dictionaryPayload.entries || []);
-      dictionary = existingEntries.concat(Array.isArray(candidateEntries) ? candidateEntries : []);
-      // Snapshot do backend próprio: guarda uma cópia local para uso offline.
+      if (!Array.isArray(existingEntries)) throw new Error("O dicionário principal tem um formato inválido.");
+
+      // O dicionário principal fica sempre disponível. Os ficheiros adicionais
+      // são carregados separadamente para que um ficheiro em falta não bloqueie
+      // toda a ferramenta de tradução.
+      const candidatePaths = [1, 2, 3, 4, 5].map((number) => DATA_PATH + "dictionary-candidates-" + number + ".txt");
+      const candidateResponses = await Promise.all(candidatePaths.map((path) =>
+        fetch(path, { cache: "no-cache" }).catch(() => null)
+      ));
+      const candidateTexts = await Promise.all(candidateResponses.map(async (response) =>
+        response && response.ok ? response.text() : ""
+      ));
+      let candidateEntries = [];
+      try {
+        const combined = JSON.parse(candidateTexts.join("\n"));
+        if (Array.isArray(combined)) candidateEntries = combined;
+      } catch (_) {
+        candidateEntries = [];
+        candidateTexts.forEach((source) => {
+          if (!source.trim()) return;
+          try {
+            const parsed = JSON.parse(source);
+            if (Array.isArray(parsed)) candidateEntries.push(...parsed);
+          } catch (_) {}
+        });
+      }
+
+      languages = localLanguages;
+      const byId = new Map();
+      existingEntries.concat(candidateEntries).forEach((entry, index) => {
+        if (!entry || typeof entry !== "object" || !entry.translations) return;
+        byId.set(entry.id || "local-" + index, entry);
+      });
+      dictionary = [...byId.values()];
+
       try {
         const saved = localStorage.getItem(SNAPSHOT_KEY);
         if (saved) {
           const snapshot = JSON.parse(saved);
           if (Array.isArray(snapshot.entries)) {
-            const byId = new Map(dictionary.map((entry, index) => [entry.id || "local-" + index, entry]));
-            snapshot.entries.forEach((entry) => byId.set(entry.id, entry));
+            snapshot.entries.forEach((entry, index) => {
+              if (entry && entry.translations) byId.set(entry.id || "snapshot-" + index, entry);
+            });
             dictionary = [...byId.values()];
           }
           if (Array.isArray(snapshot.languages)) {
-            const byCode = new Map(languages.map((item) => [item.code, item]));
-            snapshot.languages.forEach((item) => byCode.set(item.code, { ...(byCode.get(item.code) || {}), ...item, aliases: item.aliases || byCode.get(item.code)?.aliases || [] }));
-            languages = [...byCode.values()];
+            const languageMap = new Map(languages.map((item) => [item.code, item]));
+            snapshot.languages.forEach((item) => languageMap.set(item.code, {
+              ...(languageMap.get(item.code) || {}), ...item,
+              aliases: item.aliases || languageMap.get(item.code)?.aliases || []
+            }));
+            languages = [...languageMap.values()];
           }
         }
-      } catch (cacheError) { console.warn("Snapshot local indisponível:", cacheError); }
+      } catch (_) {}
+
       fillSelect("source-language", "pt");
       fillSelect("target-language", "kimbundu");
       fillSelect("proposal-source-language", "pt");
       fillSelect("proposal-target-language", "kimbundu");
       renderCatalog($("language-search")?.value || "");
-      const count = $("result-note");
-      if (count) count.textContent = "Base local carregada · " + dictionary.length + " registos disponíveis neste dispositivo.";
+      if (note) note.textContent = "Base local pronta · " + dictionary.length + " registos carregados. Podes traduzir.";
       syncServerSnapshot();
     } catch (error) {
       console.error("Falha ao carregar a base linguística incluída:", error);
-      if (list) list.textContent = "Não foi possível abrir a base linguística instalada. Reinstala ou actualiza a aplicação.";
+      if (note) note.textContent = "Erro ao carregar a base local. Tenta actualizar a página.";
+      if (list) list.textContent = "Não foi possível abrir a base linguística instalada.";
     }
   }
 
