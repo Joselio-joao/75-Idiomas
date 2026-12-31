@@ -405,7 +405,7 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     const targetCode = $("target-language").value;
     const input = $("source-text").value.trim();
     if (!input) {
-      renderMessage("Escreve algo para pesquisar.", "A pesquisa é feita exclusivamente na base instalada neste dispositivo.");
+      renderMessage("Escreve algo para pesquisar.", "Introduz uma palavra ou frase para consultar a base local.");
       return;
     }
     if (sourceCode === targetCode) {
@@ -413,39 +413,62 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       return;
     }
 
+    const usable = dictionary.filter((entry) => {
+      const t = entry.translations || {};
+      return entry.status !== "rejected" && String(t[sourceCode] || "").trim() && String(t[targetCode] || "").trim();
+    });
     const query = normalize(input);
-    const candidates = dictionary.filter((entry) => {
-      const translations = entry.translations || {};
-      const source = normalize(translations[sourceCode] || "");
-      return source && String(translations[targetCode] || "").trim()
-        && entry.status !== "rejected"
-        && (source === query || source.startsWith(query) || source.includes(query));
+    const exact = usable.filter((entry) => normalize(entry.translations[sourceCode]) === query);
+    const partial = usable.filter((entry) => {
+      const source = normalize(entry.translations[sourceCode]);
+      return source && (source.startsWith(query) || source.includes(query));
     });
-    const matches = candidates.sort((a, b) => {
-      const aExact = normalize(a.translations?.[sourceCode] || "") === query ? 0 : 1;
-      const bExact = normalize(b.translations?.[sourceCode] || "") === query ? 0 : 1;
-      return aExact - bExact;
+    const ranked = (items) => items.sort((a, b) => {
+      const rank = (entry) => entry.status === "validated" ? 0 : entry.status === "reviewed" ? 1 : 2;
+      return rank(a) - rank(b);
     });
+    let resultText = "";
+    let detail = "";
+    let resultState = "";
 
-    if (!matches.length) {
-      renderMessage("Tradução não encontrada na base local.", "A base instalada não encontrou uma correspondência exacta. A pesquisa complementar pode localizar documentos, mas não confirma traduções.");
+    if (exact.length) {
+      const result = ranked(exact)[0];
+      resultText = result.translations[targetCode];
+      detail = [result.context, result.variant ? "Variante: " + result.variant : "", result.source?.reference ? "Referência: " + result.source.reference : "", result.status === "validated" ? "Registo validado" : "Candidato por validar — confirme com um falante competente"].filter(Boolean).join(" · ");
+      resultState = result.status === "validated" ? "Tradução local" : "Candidato em revisão";
+    } else {
+      // Tradução de frases por segmentos: só apresenta o resultado se cada palavra
+      // tiver uma correspondência registada no mesmo par de idiomas.
+      const tokens = input.match(/[\\p{L}\\p{M}]+(?:['’][\\p{L}\\p{M}]+)?|[^\\p{L}\\p{M}]+/gu) || [];
+      const words = tokens.filter((token) => /[\\p{L}\\p{M}]/u.test(token));
+      if (words.length > 1) {
+        const translated = tokens.map((token) => {
+          if (!/[\\p{L}\\p{M}]/u.test(token)) return token;
+          const found = ranked(usable.filter((entry) => normalize(entry.translations[sourceCode]) === normalize(token)))[0];
+          return found ? found.translations[targetCode] : null;
+        });
+        if (translated.length && translated.every((part) => part !== null)) {
+          resultText = translated.join("");
+          detail = "Tradução composta a partir de correspondências lexicais registadas. A ordem e a gramática da frase podem precisar de revisão por um falante.";
+          resultState = "Tradução palavra a palavra";
+        }
+      }
+      if (!resultText && partial.length) {
+        const result = ranked(partial)[0];
+        resultText = result.translations[targetCode];
+        detail = "Correspondência parcial para “" + input + "”. Confirma o significado e o contexto antes de usar.";
+        resultState = "Correspondência aproximada";
+      }
+    }
+
+    if (!resultText) {
+      renderMessage("Tradução não encontrada na base local.", "Não existe uma correspondência registada para este texto neste par de idiomas. Podes tentar uma palavra isolada ou consultar a pesquisa independente.");
       searchIndependentIndex(input);
       return;
     }
-
-    const result = matches[0];
-    const isValidated = result.status === "validated";
-    const isExact = normalize(result.translations[sourceCode]) === query;
-    const details = [
-      result.context,
-      !isExact ? "Correspondência parcial — confirma o contexto" : "",
-      result.variant ? "Variante: " + result.variant : "",
-      result.source?.reference ? "Referência: " + result.source.reference : "",
-      isValidated ? "Registo validado" : "Candidato por validar — confirme com um falante competente"
-    ];
-    renderMessage(result.translations[targetCode], details.filter(Boolean).join(" · "));
+    renderMessage(resultText, detail || "Correspondência encontrada na base local.");
     const state = $("translation-state");
-    if (state) state.textContent = !isExact ? "Correspondência aproximada" : (isValidated ? "Tradução local" : "Candidato em revisão");
+    if (state) state.textContent = resultState;
     searchIndependentIndex(input);
   }
 
