@@ -417,52 +417,64 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
       const t = entry.translations || {};
       return entry.status !== "rejected" && String(t[sourceCode] || "").trim() && String(t[targetCode] || "").trim();
     });
-    const query = normalize(input);
-    const exact = usable.filter((entry) => normalize(entry.translations[sourceCode]) === query);
-    const partial = usable.filter((entry) => {
-      const source = normalize(entry.translations[sourceCode]);
-      return source && (source.startsWith(query) || source.includes(query));
-    });
-    const ranked = (items) => items.sort((a, b) => {
+    const ranked = (items) => [...items].sort((a, b) => {
       const rank = (entry) => entry.status === "validated" ? 0 : entry.status === "reviewed" ? 1 : 2;
       return rank(a) - rank(b);
     });
+    const findExact = (term) => ranked(usable.filter((entry) =>
+      normalize(entry.translations[sourceCode]) === normalize(term)
+    ))[0] || null;
+
     let resultText = "";
     let detail = "";
     let resultState = "";
+    const exact = findExact(input);
 
-    if (exact.length) {
-      const result = ranked(exact)[0];
-      resultText = result.translations[targetCode];
-      detail = [result.context, result.variant ? "Variante: " + result.variant : "", result.source?.reference ? "Referência: " + result.source.reference : "", result.status === "validated" ? "Registo validado" : "Candidato por validar — confirme com um falante competente"].filter(Boolean).join(" · ");
-      resultState = result.status === "validated" ? "Tradução local" : "Candidato em revisão";
+    if (exact) {
+      resultText = exact.translations[targetCode];
+      detail = [exact.context, exact.variant ? "Variante: " + exact.variant : "", exact.source?.reference ? "Referência: " + exact.source.reference : "", exact.status === "validated" ? "Registo validado" : "Registo por validar — confirme com um falante competente"].filter(Boolean).join(" · ");
+      resultState = exact.status === "validated" ? "Tradução local validada" : "Correspondência lexical em revisão";
     } else {
-      // Tradução de frases por segmentos: só apresenta o resultado se cada palavra
-      // tiver uma correspondência registada no mesmo par de idiomas.
-      const tokens = input.match(/[A-Za-zÀ-ÖØ-öø-ÿ]+(?:['’][A-Za-zÀ-ÖØ-öø-ÿ]+)?|[^A-Za-zÀ-ÖØ-öø-ÿ]+/g) || [];
-      const words = tokens.filter((token) => /[A-Za-zÀ-ÖØ-öø-ÿ]/.test(token));
-      if (words.length > 1) {
-        const translated = tokens.map((token) => {
-          if (!/[A-Za-zÀ-ÖØ-öø-ÿ]/.test(token)) return token;
-          const found = ranked(usable.filter((entry) => normalize(entry.translations[sourceCode]) === normalize(token)))[0];
-          return found ? found.translations[targetCode] : null;
-        });
-        if (translated.length && translated.every((part) => part !== null)) {
-          resultText = translated.join("");
-          detail = "Tradução composta a partir de correspondências lexicais registadas. A ordem e a gramática da frase podem precisar de revisão por um falante.";
-          resultState = "Tradução palavra a palavra";
+      // Correspondência composta por expressões mais longas primeiro. Mantém
+      // espaços e pontuação; nunca inventa uma palavra que não esteja registada.
+      const tokens = input.match(/[\\p{L}\\p{M}]+(?:['’][\\p{L}\\p{M}]+)*|[^\\p{L}\\p{M}]+/gu) || [];
+      const wordIndexes = tokens.map((token, index) => /[\\p{L}\\p{M}]/u.test(token) ? index : -1).filter((index) => index >= 0);
+      const translated = [];
+      let cursor = 0;
+      let complete = true;
+      while (cursor < wordIndexes.length) {
+        let match = null;
+        let matchEnd = cursor;
+        const maxWords = Math.min(6, wordIndexes.length - cursor);
+        for (let size = maxWords; size >= 1; size--) {
+          const firstIndex = wordIndexes[cursor];
+          const lastIndex = wordIndexes[cursor + size - 1];
+          const between = tokens.slice(firstIndex, lastIndex + 1).join("");
+          if (size > 1 && !/^[\\p{L}\\p{M}]+(?:['’][\\p{L}\\p{M}]+)*(?:\\s+[\\p{L}\\p{M}]+(?:['’][\\p{L}\\p{M}]+)*)+$/u.test(between)) continue;
+          match = findExact(between);
+          if (match) { matchEnd = cursor + size; break; }
         }
+        if (!match) { complete = false; break; }
+        translated.push({ start: wordIndexes[cursor], end: wordIndexes[matchEnd - 1], text: match.translations[targetCode] });
+        cursor = matchEnd;
       }
-      if (!resultText && partial.length) {
-        const result = ranked(partial)[0];
-        resultText = result.translations[targetCode];
-        detail = "Correspondência parcial para “" + input + "”. Confirma o significado e o contexto antes de usar.";
-        resultState = "Correspondência aproximada";
+      if (complete && translated.length) {
+        let assembled = "";
+        let tokenCursor = 0;
+        translated.forEach((part) => {
+          assembled += tokens.slice(tokenCursor, part.start).join("");
+          assembled += part.text;
+          tokenCursor = part.end + 1;
+        });
+        assembled += tokens.slice(tokenCursor).join("");
+        resultText = assembled;
+        detail = "Resultado composto por expressões registadas. A estrutura gramatical pode exigir revisão de um falante.";
+        resultState = "Tradução composta · em revisão";
       }
     }
 
     if (!resultText) {
-      renderMessage("Tradução não encontrada na base local.", "Não existe uma correspondência registada para este texto neste par de idiomas. Podes tentar uma palavra isolada ou consultar a pesquisa independente.");
+      renderMessage("Correspondência não encontrada.", "A base instalada não contém uma correspondência completa para este texto e par de idiomas. A pesquisa independente abaixo procura registos relacionados, mas não substitui uma tradução.");
       searchIndependentIndex(input);
       return;
     }
