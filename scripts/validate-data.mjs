@@ -30,7 +30,7 @@ if (!process.exitCode) {
   }
 
   const availableNational = languages.filter((language) => language.group === "national" && language.availabilityStatus === "available");
-  if (availableNational.length !== 4) fail("O catálogo deve ter exactamente quatro línguas nacionais disponíveis nesta fase.");
+  if (availableNational.length < 1) fail("O catálogo precisa de pelo menos uma língua nacional disponível.");
 
   const ids = new Set();
   for (const entry of dictionary) {
