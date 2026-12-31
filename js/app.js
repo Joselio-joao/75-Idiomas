@@ -439,11 +439,11 @@ import { createDirectionTracker } from "./navigation-logic.mjs";
     } else {
       // Tradução de frases por segmentos: só apresenta o resultado se cada palavra
       // tiver uma correspondência registada no mesmo par de idiomas.
-      const tokens = input.match(/[\\p{L}\\p{M}]+(?:['’][\\p{L}\\p{M}]+)?|[^\\p{L}\\p{M}]+/gu) || [];
-      const words = tokens.filter((token) => /[\\p{L}\\p{M}]/u.test(token));
+      const tokens = input.match(/[A-Za-zÀ-ÖØ-öø-ÿ]+(?:['’][A-Za-zÀ-ÖØ-öø-ÿ]+)?|[^A-Za-zÀ-ÖØ-öø-ÿ]+/g) || [];
+      const words = tokens.filter((token) => /[A-Za-zÀ-ÖØ-öø-ÿ]/.test(token));
       if (words.length > 1) {
         const translated = tokens.map((token) => {
-          if (!/[\\p{L}\\p{M}]/u.test(token)) return token;
+          if (!/[A-Za-zÀ-ÖØ-öø-ÿ]/.test(token)) return token;
           const found = ranked(usable.filter((entry) => normalize(entry.translations[sourceCode]) === normalize(token)))[0];
           return found ? found.translations[targetCode] : null;
         });
